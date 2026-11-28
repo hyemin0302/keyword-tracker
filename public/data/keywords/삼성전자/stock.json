@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:55:10.024Z",
+  "updatedAt": "2026-11-28T23:15:19.515Z",
   "data": {
     "AAPL": {
       "name": "애플",
@@ -66,36 +66,39 @@
       "investorFlow": null,
       "consensus": null
     },
-    "MU": {
-      "name": "마이크론",
-      "px": 646.95,
-      "dayChange": 7.6,
-      "periodChange": -34.2,
+    "000660": {
+      "name": "SK하이닉스",
+      "px": 1110000,
+      "dayChange": 6.42,
+      "periodChange": -17.23,
       "prices": [
-        983.23,
-        934.27,
-        884.74,
-        833.59,
-        855.1,
-        795.23,
-        656.39,
-        690,
-        733.15,
-        725.11,
-        811.3,
-        798.44,
-        778.31,
-        719.02,
-        712.42,
-        705.27,
-        690.44,
-        594.51,
-        707.7,
-        629.79,
-        601.25,
-        646.95
+        1341000,
+        1487000,
+        1526000,
+        1418000,
+        1472000,
+        1398000,
+        1396000,
+        1264000,
+        1132000,
+        1136000,
+        1212000,
+        1277000,
+        1254000,
+        1216000,
+        1120000,
+        1098000,
+        1144000,
+        1183000,
+        1113000,
+        1085000,
+        1158000,
+        1030000,
+        1053000,
+        1110000
       ],
       "dates": [
+        "2026-10-27",
         "2026-10-28",
         "2026-10-29",
         "2026-10-30",
@@ -117,26 +120,122 @@
         "2026-11-23",
         "2026-11-24",
         "2026-11-25",
+        "2026-11-26",
         "2026-11-27"
       ],
-      "volume": 26904909,
-      "currency": "USD",
+      "volume": 3299870,
+      "currency": "KRW",
       "state": "CLOSED",
-      "market": "US",
+      "market": "KR",
       "fundamentals": {
-        "high52w": 1255,
-        "low52w": 221.69,
-        "volume": 26904909
+        "marketCap": "785조 2,538억",
+        "per": "4.25배",
+        "pbr": "2.56배",
+        "cnsPer": "3.14배",
+        "divYield": "0.29%",
+        "foreignRatio": "49.23%",
+        "high52w": "3,002,000",
+        "low52w": "525,000",
+        "consensus": {
+          "targetMean": 2929091,
+          "targetHigh": null,
+          "targetLow": null,
+          "analysts": null,
+          "recommendation": "4.00",
+          "earningsDate": null,
+          "source": "naver"
+        }
       },
-      "investorFlow": null,
+      "investorFlow": {
+        "items": [
+          {
+            "date": "20261127",
+            "foreigner": 367865,
+            "institution": -240971,
+            "individual": -465786,
+            "foreignRatio": "49.28%"
+          },
+          {
+            "date": "20261126",
+            "foreigner": 296355,
+            "institution": -67805,
+            "individual": -567841,
+            "foreignRatio": "49.23%"
+          },
+          {
+            "date": "20261125",
+            "foreigner": -496448,
+            "institution": -13339,
+            "individual": 152556,
+            "foreignRatio": "49.25%"
+          },
+          {
+            "date": "20261124",
+            "foreigner": -118990,
+            "institution": -844,
+            "individual": -233523,
+            "foreignRatio": "49.32%"
+          },
+          {
+            "date": "20261123",
+            "foreigner": -168180,
+            "institution": -27323,
+            "individual": -156696,
+            "foreignRatio": "49.34%"
+          },
+          {
+            "date": "20261120",
+            "foreigner": -167982,
+            "institution": -235664,
+            "individual": 46433,
+            "foreignRatio": "49.38%"
+          },
+          {
+            "date": "20261119",
+            "foreigner": -49813,
+            "institution": -125618,
+            "individual": -173110,
+            "foreignRatio": "49.41%"
+          },
+          {
+            "date": "20261118",
+            "foreigner": -42531,
+            "institution": 27949,
+            "individual": -333230,
+            "foreignRatio": "49.41%"
+          },
+          {
+            "date": "20261117",
+            "foreigner": -399323,
+            "institution": 130072,
+            "individual": -75456,
+            "foreignRatio": "49.39%"
+          },
+          {
+            "date": "20261116",
+            "foreigner": -159701,
+            "institution": -694134,
+            "individual": 503628,
+            "foreignRatio": "47.85%"
+          }
+        ],
+        "sum5d": {
+          "foreigner": -119398,
+          "institution": -350282
+        },
+        "sum10d": {
+          "foreigner": -938748,
+          "institution": -1247677
+        }
+      },
       "consensus": {
-        "targetMean": 1529.6888,
-        "targetHigh": 3000,
-        "targetLow": 361,
-        "analysts": 45,
-        "recommendation": "strong_buy",
-        "earningsDate": "2026-12-17",
-        "source": "yahoo"
+        "targetMean": 2929091,
+        "targetHigh": null,
+        "targetLow": null,
+        "analysts": null,
+        "recommendation": "4.00",
+        "earningsDate": null,
+        "source": "naver"
       }
     },
     "TSM": {
@@ -384,39 +483,36 @@
         "source": "naver"
       }
     },
-    "000660": {
-      "name": "SK하이닉스",
-      "px": 1110000,
-      "dayChange": 6.42,
-      "periodChange": -17.23,
+    "MU": {
+      "name": "마이크론",
+      "px": 646.95,
+      "dayChange": 7.6,
+      "periodChange": -34.2,
       "prices": [
-        1341000,
-        1487000,
-        1526000,
-        1418000,
-        1472000,
-        1398000,
-        1396000,
-        1264000,
-        1132000,
-        1136000,
-        1212000,
-        1277000,
-        1254000,
-        1216000,
-        1120000,
-        1098000,
-        1144000,
-        1183000,
-        1113000,
-        1085000,
-        1158000,
-        1030000,
-        1053000,
-        1110000
+        983.23,
+        934.27,
+        884.74,
+        833.59,
+        855.1,
+        795.23,
+        656.39,
+        690,
+        733.15,
+        725.11,
+        811.3,
+        798.44,
+        778.31,
+        719.02,
+        712.42,
+        705.27,
+        690.44,
+        594.51,
+        707.7,
+        629.79,
+        601.25,
+        646.95
       ],
       "dates": [
-        "2026-10-27",
         "2026-10-28",
         "2026-10-29",
         "2026-10-30",
@@ -438,122 +534,26 @@
         "2026-11-23",
         "2026-11-24",
         "2026-11-25",
-        "2026-11-26",
         "2026-11-27"
       ],
-      "volume": 3299870,
-      "currency": "KRW",
+      "volume": 26904909,
+      "currency": "USD",
       "state": "CLOSED",
-      "market": "KR",
+      "market": "US",
       "fundamentals": {
-        "marketCap": "785조 2,538억",
-        "per": "4.25배",
-        "pbr": "2.56배",
-        "cnsPer": "3.14배",
-        "divYield": "0.29%",
-        "foreignRatio": "49.23%",
-        "high52w": "3,002,000",
-        "low52w": "525,000",
-        "consensus": {
-          "targetMean": 2929091,
-          "targetHigh": null,
-          "targetLow": null,
-          "analysts": null,
-          "recommendation": "4.00",
-          "earningsDate": null,
-          "source": "naver"
-        }
+        "high52w": 1255,
+        "low52w": 221.69,
+        "volume": 26904909
       },
-      "investorFlow": {
-        "items": [
-          {
-            "date": "20261127",
-            "foreigner": 367865,
-            "institution": -240971,
-            "individual": -465786,
-            "foreignRatio": "49.28%"
-          },
-          {
-            "date": "20261126",
-            "foreigner": 296355,
-            "institution": -67805,
-            "individual": -567841,
-            "foreignRatio": "49.23%"
-          },
-          {
-            "date": "20261125",
-            "foreigner": -496448,
-            "institution": -13339,
-            "individual": 152556,
-            "foreignRatio": "49.25%"
-          },
-          {
-            "date": "20261124",
-            "foreigner": -118990,
-            "institution": -844,
-            "individual": -233523,
-            "foreignRatio": "49.32%"
-          },
-          {
-            "date": "20261123",
-            "foreigner": -168180,
-            "institution": -27323,
-            "individual": -156696,
-            "foreignRatio": "49.34%"
-          },
-          {
-            "date": "20261120",
-            "foreigner": -167982,
-            "institution": -235664,
-            "individual": 46433,
-            "foreignRatio": "49.38%"
-          },
-          {
-            "date": "20261119",
-            "foreigner": -49813,
-            "institution": -125618,
-            "individual": -173110,
-            "foreignRatio": "49.41%"
-          },
-          {
-            "date": "20261118",
-            "foreigner": -42531,
-            "institution": 27949,
-            "individual": -333230,
-            "foreignRatio": "49.41%"
-          },
-          {
-            "date": "20261117",
-            "foreigner": -399323,
-            "institution": 130072,
-            "individual": -75456,
-            "foreignRatio": "49.39%"
-          },
-          {
-            "date": "20261116",
-            "foreigner": -159701,
-            "institution": -694134,
-            "individual": 503628,
-            "foreignRatio": "47.85%"
-          }
-        ],
-        "sum5d": {
-          "foreigner": -119398,
-          "institution": -350282
-        },
-        "sum10d": {
-          "foreigner": -938748,
-          "institution": -1247677
-        }
-      },
+      "investorFlow": null,
       "consensus": {
-        "targetMean": 2929091,
-        "targetHigh": null,
-        "targetLow": null,
-        "analysts": null,
-        "recommendation": "4.00",
-        "earningsDate": null,
-        "source": "naver"
+        "targetMean": 1529.6888,
+        "targetHigh": 3000,
+        "targetLow": 361,
+        "analysts": 45,
+        "recommendation": "strong_buy",
+        "earningsDate": "2026-12-17",
+        "source": "yahoo"
       }
     }
   },

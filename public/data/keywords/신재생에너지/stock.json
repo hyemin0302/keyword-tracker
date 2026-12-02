@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-01T21:53:11.770Z",
+  "updatedAt": "2026-12-02T17:16:51.117Z",
   "data": {
     "112610": {
       "name": "CSWIND",
-      "px": 41300,
-      "dayChange": 2.1,
+      "px": 41250,
+      "dayChange": -0.12,
       "periodChange": 0.49,
       "prices": [
         41100,
@@ -54,17 +54,17 @@
         "2026-11-30",
         "2026-12-01"
       ],
-      "volume": 0,
+      "volume": 334209,
       "currency": "KRW",
       "state": "CLOSED",
       "market": "KR",
       "fundamentals": {
-        "marketCap": "1조 7,733억",
+        "marketCap": "1조 7,585억",
         "per": "N/A",
-        "pbr": "1.47배",
-        "cnsPer": "10.04배",
-        "divYield": "2.47%",
-        "foreignRatio": "15.12%",
+        "pbr": "1.46배",
+        "cnsPer": "9.95배",
+        "divYield": "2.42%",
+        "foreignRatio": "15.20%",
         "high52w": "79,400",
         "low52w": "34,500",
         "consensus": {
@@ -80,11 +80,18 @@
       "investorFlow": {
         "items": [
           {
+            "date": "20261202",
+            "foreigner": 6246,
+            "institution": 15674,
+            "individual": -20934,
+            "foreignRatio": "15.22%"
+          },
+          {
             "date": "20261201",
             "foreigner": -1246,
             "institution": 13873,
             "individual": -10283,
-            "foreignRatio": "15.12%"
+            "foreignRatio": "15.20%"
           },
           {
             "date": "20261130",
@@ -141,30 +148,23 @@
             "institution": 25100,
             "individual": 13677,
             "foreignRatio": "15.40%"
-          },
-          {
-            "date": "20261118",
-            "foreigner": -8086,
-            "institution": -3489,
-            "individual": 11595,
-            "foreignRatio": "15.51%"
           }
         ],
         "sum5d": {
-          "foreigner": -51107,
-          "institution": -55767
+          "foreigner": -35056,
+          "institution": -38912
         },
         "sum10d": {
-          "foreigner": -226115,
-          "institution": -4629
+          "foreigner": -211783,
+          "institution": 14534
         }
       },
       "consensus": null
     },
     "267260": {
       "name": "HD현대일렉트릭",
-      "px": 480000,
-      "dayChange": 5.96,
+      "px": 493000,
+      "dayChange": 2.71,
       "periodChange": 7.5,
       "prices": [
         446500,
@@ -214,17 +214,17 @@
         "2026-11-30",
         "2026-12-01"
       ],
-      "volume": 0,
+      "volume": 294121,
       "currency": "KRW",
       "state": "CLOSED",
       "market": "KR",
       "fundamentals": {
-        "marketCap": "17조 7,532억",
-        "per": "21.06배",
-        "pbr": "7.69배",
-        "cnsPer": "20.47배",
-        "divYield": "2.01%",
-        "foreignRatio": "33.82%",
+        "marketCap": "17조 5,189억",
+        "per": "20.78배",
+        "pbr": "7.59배",
+        "cnsPer": "20.20배",
+        "divYield": "1.90%",
+        "foreignRatio": "33.87%",
         "high52w": "1,449,000",
         "low52w": "342,500",
         "consensus": {
@@ -240,11 +240,18 @@
       "investorFlow": {
         "items": [
           {
+            "date": "20261202",
+            "foreigner": 12004,
+            "institution": -14103,
+            "individual": 1339,
+            "foreignRatio": "33.91%"
+          },
+          {
             "date": "20261201",
             "foreigner": 6888,
             "institution": 15869,
             "individual": -22711,
-            "foreignRatio": "33.83%"
+            "foreignRatio": "33.87%"
           },
           {
             "date": "20261130",
@@ -301,31 +308,24 @@
             "institution": -2090,
             "individual": -15685,
             "foreignRatio": "33.91%"
-          },
-          {
-            "date": "20261118",
-            "foreigner": 10064,
-            "institution": -9805,
-            "individual": -287,
-            "foreignRatio": "33.85%"
           }
         ],
         "sum5d": {
-          "foreigner": 22629,
-          "institution": 31102
+          "foreigner": 28283,
+          "institution": 17645
         },
         "sum10d": {
-          "foreigner": -12712,
-          "institution": 84793
+          "foreigner": -10772,
+          "institution": 80495
         }
       },
       "consensus": null
     },
     "FSLR": {
       "name": "퍼스트솔라",
-      "px": 155.66,
-      "dayChange": 5.2,
-      "periodChange": -14.5,
+      "px": 153.444,
+      "dayChange": -1.42,
+      "periodChange": -15.72,
       "prices": [
         182.05,
         185.9,
@@ -347,7 +347,8 @@
         147.88,
         149.77,
         147.97,
-        155.66
+        155.66,
+        153.44
       ],
       "dates": [
         "2026-11-02",
@@ -370,25 +371,26 @@
         "2026-11-25",
         "2026-11-27",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ],
-      "volume": 3247450,
+      "volume": 742123,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 320.95,
         "low52w": 136.71,
-        "volume": 3247450
+        "volume": 742123
       },
       "investorFlow": null,
       "consensus": null
     },
     "ENPH": {
       "name": "엔페이즈에너지",
-      "px": 22.61,
-      "dayChange": 3.29,
-      "periodChange": -19.05,
+      "px": 22.115,
+      "dayChange": -2.19,
+      "periodChange": -20.84,
       "prices": [
         27.93,
         30.42,
@@ -410,7 +412,8 @@
         20.86,
         21.69,
         21.89,
-        22.61
+        22.61,
+        22.11
       ],
       "dates": [
         "2026-11-02",
@@ -433,25 +436,26 @@
         "2026-11-25",
         "2026-11-27",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ],
-      "volume": 4812920,
+      "volume": 822377,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 73.74,
         "low52w": 19.08,
-        "volume": 4812920
+        "volume": 822377
       },
       "investorFlow": null,
       "consensus": null
     },
     "NEE": {
       "name": "넥스트에라에너지",
-      "px": 85.73,
-      "dayChange": 0.86,
-      "periodChange": 0.82,
+      "px": 87.6,
+      "dayChange": 2.18,
+      "periodChange": 3.02,
       "prices": [
         85.03,
         84.33,
@@ -473,7 +477,8 @@
         85.41,
         84.95,
         85,
-        85.73
+        85.73,
+        87.6
       ],
       "dates": [
         "2026-11-02",
@@ -496,24 +501,25 @@
         "2026-11-25",
         "2026-11-27",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ],
-      "volume": 12763516,
+      "volume": 4798726,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 98.75,
         "low52w": 74.41,
-        "volume": 12763516
+        "volume": 4798726
       },
       "investorFlow": null,
       "consensus": null
     },
     "009830": {
       "name": "한화솔루션",
-      "px": 22250,
-      "dayChange": 2.54,
+      "px": 23300,
+      "dayChange": 4.72,
       "periodChange": -5.92,
       "prices": [
         23650,
@@ -563,7 +569,7 @@
         "2026-11-30",
         "2026-12-01"
       ],
-      "volume": 0,
+      "volume": 3117242,
       "currency": "KRW",
       "state": "CLOSED",
       "market": "KR",
@@ -573,7 +579,7 @@
         "pbr": "0.51배",
         "cnsPer": "22.71배",
         "divYield": "N/A",
-        "foreignRatio": "10.44%",
+        "foreignRatio": "10.75%",
         "high52w": "59,300",
         "low52w": "18,220",
         "consensus": {
@@ -589,11 +595,18 @@
       "investorFlow": {
         "items": [
           {
+            "date": "20261202",
+            "foreigner": 61219,
+            "institution": 436342,
+            "individual": -494438,
+            "foreignRatio": "10.77%"
+          },
+          {
             "date": "20261201",
             "foreigner": 212142,
             "institution": 290483,
             "individual": -468059,
-            "foreignRatio": "10.54%"
+            "foreignRatio": "10.75%"
           },
           {
             "date": "20261130",
@@ -650,22 +663,15 @@
             "institution": -148125,
             "individual": 230627,
             "foreignRatio": "9.81%"
-          },
-          {
-            "date": "20261118",
-            "foreigner": 99787,
-            "institution": -105568,
-            "individual": 19240,
-            "foreignRatio": "9.85%"
           }
         ],
         "sum5d": {
-          "foreigner": 535696,
-          "institution": 586804
+          "foreigner": 585470,
+          "institution": 1086454
         },
         "sum10d": {
-          "foreigner": 934453,
-          "institution": 221222
+          "foreigner": 895885,
+          "institution": 763132
         }
       },
       "consensus": null
@@ -693,7 +699,8 @@
       -13.43,
       -12.91,
       -10.04,
-      -6.85
+      -6.85,
+      -5.24
     ],
     "kospi": [
       0,
@@ -716,7 +723,8 @@
       -19.83,
       -19.59,
       -16.1,
-      -10.89
+      -10.89,
+      -9.81
     ],
     "sp500": [
       0,
@@ -739,15 +747,16 @@
       -4.76,
       -3.23,
       -2.61,
+      -1.82,
       -1.82
     ]
   },
   "etfs": {
     "TAN": {
       "name": "Invesco Solar ETF",
-      "px": 38.8,
-      "dayChange": 4.25,
-      "periodChange": -7.77,
+      "px": 38.77,
+      "dayChange": -0.08,
+      "periodChange": -7.84,
       "prices": [
         42.07,
         43.34,
@@ -769,7 +778,8 @@
         35.16,
         37.05,
         37.22,
-        38.8
+        38.8,
+        38.77
       ],
       "dates": [
         "2026-11-02",
@@ -792,25 +802,26 @@
         "2026-11-25",
         "2026-11-27",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ],
-      "volume": 1637160,
+      "volume": 720174,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 75.6,
         "low52w": 33.15,
-        "volume": 1637160
+        "volume": 720174
       },
       "investorFlow": null,
       "consensus": null
     },
     "ICLN": {
       "name": "iShares Global Clean Energy ETF",
-      "px": 15.39,
-      "dayChange": 3.36,
-      "periodChange": -2.16,
+      "px": 15.315,
+      "dayChange": -0.49,
+      "periodChange": -2.67,
       "prices": [
         15.73,
         16.11,
@@ -832,7 +843,8 @@
         14.2,
         14.75,
         14.89,
-        15.39
+        15.39,
+        15.31
       ],
       "dates": [
         "2026-11-02",
@@ -855,16 +867,17 @@
         "2026-11-25",
         "2026-11-27",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ],
-      "volume": 3576645,
+      "volume": 1718033,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 23.78,
         "low52w": 13.7,
-        "volume": 3576645
+        "volume": 1718033
       },
       "investorFlow": null,
       "consensus": null

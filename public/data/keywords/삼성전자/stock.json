@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-01T21:48:55.654Z",
+  "updatedAt": "2026-12-02T17:12:33.286Z",
   "data": {
     "AAPL": {
       "name": "애플",
-      "px": 351.19,
-      "dayChange": -0.79,
-      "periodChange": 3.8,
+      "px": 350.87,
+      "dayChange": -0.09,
+      "periodChange": 3.71,
       "prices": [
         338.32,
         331.9,
@@ -27,7 +27,8 @@
         355.58,
         358.54,
         354,
-        351.19
+        351.19,
+        350.87
       ],
       "dates": [
         "2026-11-02",
@@ -50,24 +51,98 @@
         "2026-11-25",
         "2026-11-27",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ],
-      "volume": 36859562,
+      "volume": 8896683,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 360.83,
         "low52w": 243.42,
-        "volume": 36859562
+        "volume": 8896683
       },
       "investorFlow": null,
       "consensus": null
     },
+    "TSM": {
+      "name": "TSMC",
+      "px": 371.285,
+      "dayChange": -1.86,
+      "periodChange": -6.86,
+      "prices": [
+        398.63,
+        404.8,
+        395.75,
+        353.1,
+        375.44,
+        388.62,
+        396.48,
+        413.35,
+        405.49,
+        398.73,
+        373.45,
+        359.69,
+        362.62,
+        352.09,
+        318.71,
+        363.6,
+        349.2,
+        342.34,
+        353.34,
+        365.37,
+        378.32,
+        371.29
+      ],
+      "dates": [
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02"
+      ],
+      "volume": 4029256,
+      "currency": "USD",
+      "state": "CLOSED",
+      "market": "US",
+      "fundamentals": {
+        "high52w": 487.47,
+        "low52w": 275.08,
+        "volume": 4029256
+      },
+      "investorFlow": null,
+      "consensus": {
+        "targetMean": 590.09296,
+        "targetHigh": 1000,
+        "targetLow": 440,
+        "analysts": 20,
+        "recommendation": "strong_buy",
+        "earningsDate": "2027-01-14",
+        "source": "yahoo"
+      }
+    },
     "MU": {
       "name": "마이크론",
       "px": 731.58,
-      "dayChange": 5.96,
+      "dayChange": 0,
       "periodChange": -12.24,
       "prices": [
         833.59,
@@ -90,6 +165,7 @@
         601.25,
         646.95,
         690.46,
+        731.58,
         731.58
       ],
       "dates": [
@@ -113,16 +189,17 @@
         "2026-11-25",
         "2026-11-27",
         "2026-11-30",
-        "2026-12-01"
+        "2026-12-01",
+        "2026-12-02"
       ],
-      "volume": 35503889,
+      "volume": 19206029,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 1255,
         "low52w": 221.69,
-        "volume": 35503889
+        "volume": 19206029
       },
       "investorFlow": null,
       "consensus": {
@@ -135,81 +212,10 @@
         "source": "yahoo"
       }
     },
-    "TSM": {
-      "name": "TSMC",
-      "px": 378.32,
-      "dayChange": 3.54,
-      "periodChange": -5.09,
-      "prices": [
-        398.63,
-        404.8,
-        395.75,
-        353.1,
-        375.44,
-        388.62,
-        396.48,
-        413.35,
-        405.49,
-        398.73,
-        373.45,
-        359.69,
-        362.62,
-        352.09,
-        318.71,
-        363.6,
-        349.2,
-        342.34,
-        353.34,
-        365.37,
-        378.32
-      ],
-      "dates": [
-        "2026-11-02",
-        "2026-11-03",
-        "2026-11-04",
-        "2026-11-05",
-        "2026-11-06",
-        "2026-11-09",
-        "2026-11-10",
-        "2026-11-11",
-        "2026-11-12",
-        "2026-11-13",
-        "2026-11-16",
-        "2026-11-17",
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-20",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-27",
-        "2026-11-30",
-        "2026-12-01"
-      ],
-      "volume": 13598719,
-      "currency": "USD",
-      "state": "CLOSED",
-      "market": "US",
-      "fundamentals": {
-        "high52w": 487.47,
-        "low52w": 275.08,
-        "volume": 13598719
-      },
-      "investorFlow": null,
-      "consensus": {
-        "targetMean": 590.09296,
-        "targetHigh": 1000,
-        "targetLow": 440,
-        "analysts": 20,
-        "recommendation": "strong_buy",
-        "earningsDate": "2027-01-14",
-        "source": "yahoo"
-      }
-    },
     "005930": {
       "name": "삼성전자",
-      "px": 193200,
-      "dayChange": 0.78,
+      "px": 195500,
+      "dayChange": 1.19,
       "periodChange": -15.63,
       "prices": [
         229000,
@@ -259,19 +265,19 @@
         "2026-11-30",
         "2026-12-01"
       ],
-      "volume": 0,
+      "volume": 17974311,
       "currency": "KRW",
       "state": "CLOSED",
       "market": "KR",
       "fundamentals": {
-        "marketCap": "1,138조 8,551억",
-        "per": "6.12배",
-        "pbr": "2.10배",
-        "cnsPer": "4.28배",
-        "divYield": "3.09%",
-        "foreignRatio": "46.00%",
+        "marketCap": "1,122조 4,855억",
+        "per": "6.04배",
+        "pbr": "2.07배",
+        "cnsPer": "4.22배",
+        "divYield": "3.06%",
+        "foreignRatio": "46.04%",
         "high52w": "380,000",
-        "low52w": "100,800",
+        "low52w": "102,700",
         "consensus": {
           "targetMean": 458182,
           "targetHigh": null,
@@ -285,11 +291,18 @@
       "investorFlow": {
         "items": [
           {
+            "date": "20261202",
+            "foreigner": 1255230,
+            "institution": 73179,
+            "individual": -1256141,
+            "foreignRatio": "46.06%"
+          },
+          {
             "date": "20261201",
             "foreigner": 3068233,
             "institution": -206008,
             "individual": -2697444,
-            "foreignRatio": "46.05%"
+            "foreignRatio": "46.04%"
           },
           {
             "date": "20261130",
@@ -346,22 +359,15 @@
             "institution": -186318,
             "individual": 735721,
             "foreignRatio": "45.90%"
-          },
-          {
-            "date": "20261118",
-            "foreigner": -869394,
-            "institution": 1104534,
-            "individual": -294766,
-            "foreignRatio": "45.91%"
           }
         ],
         "sum5d": {
-          "foreigner": 4462515,
-          "institution": 136122
+          "foreigner": 11480828,
+          "institution": 1157618
         },
         "sum10d": {
-          "foreigner": 3034688,
-          "institution": 976706
+          "foreigner": 5159312,
+          "institution": -54649
         }
       },
       "consensus": {
@@ -376,8 +382,8 @@
     },
     "000660": {
       "name": "SK하이닉스",
-      "px": 1260000,
-      "dayChange": 1.86,
+      "px": 1291000,
+      "dayChange": 2.46,
       "periodChange": -14.4,
       "prices": [
         1472000,
@@ -427,17 +433,17 @@
         "2026-11-30",
         "2026-12-01"
       ],
-      "volume": 0,
+      "volume": 3940186,
       "currency": "KRW",
       "state": "CLOSED",
       "market": "KR",
       "fundamentals": {
-        "marketCap": "908조 9,436억",
-        "per": "4.92배",
-        "pbr": "2.96배",
-        "cnsPer": "3.63배",
-        "divYield": "1.83%",
-        "foreignRatio": "49.48%",
+        "marketCap": "894조 1,009억",
+        "per": "4.84배",
+        "pbr": "2.92배",
+        "cnsPer": "3.57배",
+        "divYield": "1.80%",
+        "foreignRatio": "49.55%",
         "high52w": "3,002,000",
         "low52w": "525,000",
         "consensus": {
@@ -453,11 +459,18 @@
       "investorFlow": {
         "items": [
           {
+            "date": "20261202",
+            "foreigner": 282398,
+            "institution": -540347,
+            "individual": -424710,
+            "foreignRatio": "49.59%"
+          },
+          {
             "date": "20261201",
             "foreigner": 115734,
             "institution": -459637,
             "individual": -329826,
-            "foreignRatio": "49.49%"
+            "foreignRatio": "49.55%"
           },
           {
             "date": "20261130",
@@ -514,22 +527,15 @@
             "institution": -125618,
             "individual": -173110,
             "foreignRatio": "49.41%"
-          },
-          {
-            "date": "20261118",
-            "foreigner": -42531,
-            "institution": 27949,
-            "individual": -333230,
-            "foreignRatio": "49.41%"
           }
         ],
         "sum5d": {
-          "foreigner": 1478003,
-          "institution": -1519029
+          "foreigner": 2256849,
+          "institution": -2046037
         },
         "sum10d": {
-          "foreigner": 930507,
-          "institution": -1880529
+          "foreigner": 1255436,
+          "institution": -2448825
         }
       },
       "consensus": {
@@ -565,7 +571,8 @@
       -18.48,
       -16.29,
       -13.45,
-      -9.16
+      -9.16,
+      -9.08
     ],
     "kospi": [
       0,
@@ -588,7 +595,8 @@
       -19.83,
       -19.59,
       -16.1,
-      -10.89
+      -10.89,
+      -9.81
     ],
     "sp500": [
       0,
@@ -611,32 +619,33 @@
       -4.76,
       -3.23,
       -2.61,
+      -1.82,
       -1.82
     ]
   },
   "etfs": null,
   "projection": {
-    "asOf": "2026-12-01",
-    "base": 193200,
+    "asOf": "2026-12-02",
+    "base": 195500,
     "volAnnualPct": 76.4,
     "horizons": [
       {
         "days": 5,
         "label": "1주",
-        "bull": 215163.55,
-        "bear": 173478.45
+        "bull": 217725.03,
+        "bear": 175543.67
       },
       {
         "days": 21,
         "label": "1개월",
-        "bull": 240901.7,
-        "bear": 154943.87
+        "bull": 243769.57,
+        "bear": 156788.43
       },
       {
         "days": 63,
         "label": "3개월",
-        "bull": 283135.48,
-        "bear": 131831.73
+        "bull": 286506.14,
+        "bear": 133401.16
       }
     ]
   }

@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T18:16:17.494Z",
+  "updatedAt": "2026-12-08T06:15:21.867Z",
   "data": {
     "GOOGL": {
       "name": "알파벳(구글)",
-      "px": 289.311,
-      "dayChange": 1.45,
-      "periodChange": 0.4,
+      "px": 287.75,
+      "dayChange": 0.91,
+      "periodChange": -0.14,
       "prices": [
         288.15,
         287.38,
@@ -26,7 +26,7 @@
         291.63,
         291.71,
         285.39,
-        289.31
+        287.75
       ],
       "dates": [
         "2026-11-09",
@@ -50,23 +50,23 @@
         "2026-12-04",
         "2026-12-07"
       ],
-      "volume": 14071419,
+      "volume": 24460166,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 408.61,
         "low52w": 262.73,
-        "volume": 14071419
+        "volume": 24460166
       },
       "investorFlow": null,
       "consensus": null
     },
     "NVDA": {
       "name": "엔비디아",
-      "px": 130.005,
-      "dayChange": -6.34,
-      "periodChange": -27.23,
+      "px": 130.87,
+      "dayChange": -5.72,
+      "periodChange": -26.75,
       "prices": [
         178.67,
         168.89,
@@ -87,7 +87,7 @@
         151.72,
         150.57,
         138.81,
-        130.01
+        130.87
       ],
       "dates": [
         "2026-11-09",
@@ -111,23 +111,23 @@
         "2026-12-04",
         "2026-12-07"
       ],
-      "volume": 226509895,
+      "volume": 327375715,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 243.37,
         "low52w": 124.5,
-        "volume": 226509895
+        "volume": 327375715
       },
       "investorFlow": null,
       "consensus": null
     },
     "MSFT": {
       "name": "마이크로소프트",
-      "px": 452.29,
-      "dayChange": 0.51,
-      "periodChange": -17.04,
+      "px": 458.57,
+      "dayChange": 1.9,
+      "periodChange": -15.89,
       "prices": [
         545.18,
         533.16,
@@ -148,7 +148,7 @@
         476.54,
         467.11,
         450,
-        452.29
+        458.57
       ],
       "dates": [
         "2026-11-09",
@@ -172,23 +172,23 @@
         "2026-12-04",
         "2026-12-07"
       ],
-      "volume": 9620739,
+      "volume": 21706517,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 559.15,
         "low52w": 349.2,
-        "volume": 9620739
+        "volume": 21706517
       },
       "investorFlow": null,
       "consensus": null
     },
     "035420": {
       "name": "NAVER",
-      "px": 161300,
-      "dayChange": -0.56,
-      "periodChange": -13.31,
+      "px": 162700,
+      "dayChange": 0.87,
+      "periodChange": -13.04,
       "prices": [
         187100,
         193000,
@@ -209,7 +209,9 @@
         164600,
         166200,
         169600,
-        162200
+        162200,
+        161300,
+        162700
       ],
       "dates": [
         "2026-11-09",
@@ -231,19 +233,21 @@
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08"
       ],
-      "volume": 0,
+      "volume": 328057,
       "currency": "KRW",
       "state": "CLOSED",
       "market": "KR",
       "fundamentals": {
-        "marketCap": "25조 6,752억",
-        "per": "14.89배",
+        "marketCap": "25조 8,180억",
+        "per": "14.97배",
         "pbr": "0.88배",
-        "cnsPer": "14.04배",
-        "divYield": "1.62%",
-        "foreignRatio": "35.03%",
+        "cnsPer": "14.11배",
+        "divYield": "1.63%",
+        "foreignRatio": "35.09%",
         "high52w": "308,500",
         "low52w": "144,900",
         "consensus": {
@@ -362,29 +366,29 @@
       -9.62,
       -10,
       -12.52,
-      -14.29
+      -14.02
     ],
     "kospi": [
       0,
-      4.39,
-      7.1,
-      6.45,
-      5.41,
-      1.63,
-      -1,
-      0.97,
-      2.37,
-      -2.97,
-      -6.18,
-      -0.26,
-      -6.4,
-      -6.13,
-      -2.06,
-      4.03,
-      5.29,
-      6.58,
-      9.95,
-      4.44
+      -0.61,
+      -1.58,
+      -5.11,
+      -7.57,
+      -5.73,
+      -4.42,
+      -9.4,
+      -12.41,
+      -6.87,
+      -12.61,
+      -12.36,
+      -8.55,
+      -2.87,
+      -1.69,
+      -0.49,
+      2.66,
+      -2.49,
+      -2.82,
+      -1.26
     ],
     "sp500": [
       0,
@@ -406,15 +410,15 @@
       -1.97,
       -1.91,
       -3.35,
-      -4.5
+      -4.34
     ]
   },
   "etfs": {
     "BOTZ": {
       "name": "Global X Robotics & Artificial ",
-      "px": 29.785,
-      "dayChange": -1.99,
-      "periodChange": -6.59,
+      "px": 29.77,
+      "dayChange": -2.04,
+      "periodChange": -6.62,
       "prices": [
         31.88,
         31.57,
@@ -435,7 +439,7 @@
         31.17,
         31.44,
         30.39,
-        29.78
+        29.77
       ],
       "dates": [
         "2026-11-09",
@@ -459,23 +463,23 @@
         "2026-12-04",
         "2026-12-07"
       ],
-      "volume": 413501,
+      "volume": 692855,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 41.71,
         "low52w": 27.205,
-        "volume": 413501
+        "volume": 692855
       },
       "investorFlow": null,
       "consensus": null
     },
     "AIQ": {
       "name": "Global X Artificial Intelligenc",
-      "px": 55.23,
-      "dayChange": -1.92,
-      "periodChange": -6.02,
+      "px": 55.15,
+      "dayChange": -2.06,
+      "periodChange": -6.16,
       "prices": [
         58.77,
         58.4,
@@ -496,7 +500,7 @@
         57.28,
         57.9,
         56.31,
-        55.23
+        55.15
       ],
       "dates": [
         "2026-11-09",
@@ -520,14 +524,14 @@
         "2026-12-04",
         "2026-12-07"
       ],
-      "volume": 571296,
+      "volume": 1036269,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 70.26,
         "low52w": 44.46,
-        "volume": 571296
+        "volume": 1036269
       },
       "investorFlow": null,
       "consensus": null

@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T06:15:21.867Z",
+  "updatedAt": "2026-12-08T18:58:56.336Z",
   "data": {
     "GOOGL": {
       "name": "알파벳(구글)",
-      "px": 287.75,
-      "dayChange": 0.91,
-      "periodChange": -0.14,
+      "px": 286.65,
+      "dayChange": -0.38,
+      "periodChange": -0.52,
       "prices": [
         288.15,
         287.38,
@@ -26,7 +26,8 @@
         291.63,
         291.71,
         285.39,
-        287.75
+        287.75,
+        286.65
       ],
       "dates": [
         "2026-11-09",
@@ -48,25 +49,26 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
-      "volume": 24460166,
+      "volume": 13346089,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 408.61,
         "low52w": 262.73,
-        "volume": 24460166
+        "volume": 13346089
       },
       "investorFlow": null,
       "consensus": null
     },
     "NVDA": {
       "name": "엔비디아",
-      "px": 130.87,
-      "dayChange": -5.72,
-      "periodChange": -26.75,
+      "px": 130.95,
+      "dayChange": 0.06,
+      "periodChange": -26.71,
       "prices": [
         178.67,
         168.89,
@@ -87,7 +89,8 @@
         151.72,
         150.57,
         138.81,
-        130.87
+        130.87,
+        130.95
       ],
       "dates": [
         "2026-11-09",
@@ -109,25 +112,26 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
-      "volume": 327375715,
+      "volume": 151150062,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 243.37,
         "low52w": 124.5,
-        "volume": 327375715
+        "volume": 151150062
       },
       "investorFlow": null,
       "consensus": null
     },
     "MSFT": {
       "name": "마이크로소프트",
-      "px": 458.57,
-      "dayChange": 1.9,
-      "periodChange": -15.89,
+      "px": 473.21,
+      "dayChange": 3.19,
+      "periodChange": -13.2,
       "prices": [
         545.18,
         533.16,
@@ -148,7 +152,8 @@
         476.54,
         467.11,
         450,
-        458.57
+        458.57,
+        473.21
       ],
       "dates": [
         "2026-11-09",
@@ -170,25 +175,26 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
-      "volume": 21706517,
+      "volume": 12294206,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 559.15,
         "low52w": 349.2,
-        "volume": 21706517
+        "volume": 12294206
       },
       "investorFlow": null,
       "consensus": null
     },
     "035420": {
       "name": "NAVER",
-      "px": 162700,
-      "dayChange": 0.87,
-      "periodChange": -13.04,
+      "px": 162900,
+      "dayChange": 0.99,
+      "periodChange": -13.79,
       "prices": [
         187100,
         193000,
@@ -210,8 +216,7 @@
         166200,
         169600,
         162200,
-        161300,
-        162700
+        161300
       ],
       "dates": [
         "2026-11-09",
@@ -234,18 +239,17 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-07",
-        "2026-12-08"
+        "2026-12-07"
       ],
-      "volume": 328057,
+      "volume": 0,
       "currency": "KRW",
       "state": "CLOSED",
       "market": "KR",
       "fundamentals": {
-        "marketCap": "25조 8,180억",
-        "per": "14.97배",
-        "pbr": "0.88배",
-        "cnsPer": "14.11배",
+        "marketCap": "25조 8,498억",
+        "per": "14.99배",
+        "pbr": "0.89배",
+        "cnsPer": "14.13배",
         "divYield": "1.63%",
         "foreignRatio": "35.09%",
         "high52w": "308,500",
@@ -262,6 +266,13 @@
       },
       "investorFlow": {
         "items": [
+          {
+            "date": "20261208",
+            "foreigner": 77163,
+            "institution": -84266,
+            "individual": 15769,
+            "foreignRatio": "35.14%"
+          },
           {
             "date": "20261207",
             "foreigner": 90100,
@@ -324,22 +335,15 @@
             "institution": 108628,
             "individual": -320172,
             "foreignRatio": "36.28%"
-          },
-          {
-            "date": "20261124",
-            "foreigner": 60600,
-            "institution": 3732,
-            "individual": -61771,
-            "foreignRatio": "36.09%"
           }
         ],
         "sum5d": {
-          "foreigner": 233571,
-          "institution": -147339
+          "foreigner": 311214,
+          "institution": -226452
         },
         "sum10d": {
-          "foreigner": 476878,
-          "institution": -18703
+          "foreigner": 493441,
+          "institution": -106701
         }
       },
       "consensus": null
@@ -366,29 +370,31 @@
       -9.62,
       -10,
       -12.52,
-      -14.02
+      -14.02,
+      -13.55
     ],
     "kospi": [
       0,
-      -0.61,
-      -1.58,
-      -5.11,
-      -7.57,
-      -5.73,
-      -4.42,
-      -9.4,
-      -12.41,
-      -6.87,
-      -12.61,
-      -12.36,
-      -8.55,
-      -2.87,
-      -1.69,
-      -0.49,
-      2.66,
-      -2.49,
-      -2.82,
-      -1.26
+      4.39,
+      7.1,
+      6.45,
+      5.41,
+      1.63,
+      -1,
+      0.97,
+      2.37,
+      -2.97,
+      -6.18,
+      -0.26,
+      -6.4,
+      -6.13,
+      -2.06,
+      4.03,
+      5.29,
+      6.58,
+      9.95,
+      4.44,
+      4.09
     ],
     "sp500": [
       0,
@@ -410,15 +416,16 @@
       -1.97,
       -1.91,
       -3.35,
-      -4.34
+      -4.34,
+      -4.01
     ]
   },
   "etfs": {
     "BOTZ": {
       "name": "Global X Robotics & Artificial ",
-      "px": 29.77,
-      "dayChange": -2.04,
-      "periodChange": -6.62,
+      "px": 30.12,
+      "dayChange": 1.18,
+      "periodChange": -5.52,
       "prices": [
         31.88,
         31.57,
@@ -439,7 +446,8 @@
         31.17,
         31.44,
         30.39,
-        29.77
+        29.77,
+        30.12
       ],
       "dates": [
         "2026-11-09",
@@ -461,25 +469,26 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
-      "volume": 692855,
+      "volume": 696748,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 41.71,
         "low52w": 27.205,
-        "volume": 692855
+        "volume": 696748
       },
       "investorFlow": null,
       "consensus": null
     },
     "AIQ": {
       "name": "Global X Artificial Intelligenc",
-      "px": 55.15,
-      "dayChange": -2.06,
-      "periodChange": -6.16,
+      "px": 55.915,
+      "dayChange": 1.39,
+      "periodChange": -4.85,
       "prices": [
         58.77,
         58.4,
@@ -500,7 +509,8 @@
         57.28,
         57.9,
         56.31,
-        55.15
+        55.15,
+        55.92
       ],
       "dates": [
         "2026-11-09",
@@ -522,16 +532,17 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
-      "volume": 1036269,
+      "volume": 581385,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 70.26,
         "low52w": 44.46,
-        "volume": 1036269
+        "volume": 581385
       },
       "investorFlow": null,
       "consensus": null

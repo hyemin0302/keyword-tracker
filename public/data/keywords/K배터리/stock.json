@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T02:36:44.334Z",
+  "updatedAt": "2026-12-14T18:23:26.211Z",
   "data": {
     "247540": {
       "name": "에코프로비엠",
@@ -54,10 +54,10 @@
       "state": "CLOSED",
       "market": "KR",
       "fundamentals": {
-        "marketCap": "10조 6,546억",
-        "per": "890.99배",
-        "pbr": "6.06배",
-        "cnsPer": "-838.14배",
+        "marketCap": "10조 5,900억",
+        "per": "885.59배",
+        "pbr": "6.02배",
+        "cnsPer": "-833.05배",
         "divYield": "0.11%",
         "foreignRatio": "14.53%",
         "high52w": "260,000",
@@ -74,6 +74,13 @@
       },
       "investorFlow": {
         "items": [
+          {
+            "date": "20261214",
+            "foreigner": -31721,
+            "institution": 87474,
+            "individual": -55451,
+            "foreignRatio": "14.50%"
+          },
           {
             "date": "20261211",
             "foreigner": -26180,
@@ -136,31 +143,24 @@
             "institution": -53907,
             "individual": 15614,
             "foreignRatio": "14.25%"
-          },
-          {
-            "date": "20261130",
-            "foreigner": -42938,
-            "institution": 47256,
-            "individual": -4238,
-            "foreignRatio": "14.28%"
           }
         ],
         "sum5d": {
-          "foreigner": 212318,
-          "institution": -134894
+          "foreigner": 211627,
+          "institution": 7456
         },
         "sum10d": {
-          "foreigner": 278383,
-          "institution": -312224
+          "foreigner": 289600,
+          "institution": -272006
         }
       },
       "consensus": null
     },
     "373220": {
       "name": "LG에너지솔루션",
-      "px": 347000,
-      "dayChange": 5.15,
-      "periodChange": 8.95,
+      "px": 346000,
+      "dayChange": 4.85,
+      "periodChange": 3.61,
       "prices": [
         318500,
         305500,
@@ -181,8 +181,7 @@
         326000,
         332500,
         340000,
-        330000,
-        347000
+        330000
       ],
       "dates": [
         "2026-11-16",
@@ -204,18 +203,17 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11",
-        "2026-12-14"
+        "2026-12-11"
       ],
-      "volume": 127594,
+      "volume": 0,
       "currency": "KRW",
       "state": "CLOSED",
       "market": "KR",
       "fundamentals": {
-        "marketCap": "81조 5,490억",
+        "marketCap": "80조 2,620억",
         "per": "N/A",
-        "pbr": "4.33배",
-        "cnsPer": "-70.62배",
+        "pbr": "4.26배",
+        "cnsPer": "-69.50배",
         "divYield": "N/A",
         "foreignRatio": "5.54%",
         "high52w": "506,000",
@@ -232,6 +230,13 @@
       },
       "investorFlow": {
         "items": [
+          {
+            "date": "20261214",
+            "foreigner": -41502,
+            "institution": 79610,
+            "individual": -37903,
+            "foreignRatio": "5.53%"
+          },
           {
             "date": "20261211",
             "foreigner": 37418,
@@ -294,34 +299,25 @@
             "institution": 12905,
             "individual": -16466,
             "foreignRatio": "5.47%"
-          },
-          {
-            "date": "20261130",
-            "foreigner": -19807,
-            "institution": 18345,
-            "individual": 3014,
-            "foreignRatio": "5.46%"
           }
         ],
         "sum5d": {
-          "foreigner": 65798,
-          "institution": 59312
+          "foreigner": -36118,
+          "institution": 219400
         },
         "sum10d": {
-          "foreigner": 78886,
-          "institution": 65087
+          "foreigner": 57191,
+          "institution": 126352
         }
       },
       "consensus": null
     },
     "TSLA": {
       "name": "테슬라",
-      "px": 349.17,
-      "dayChange": 0.37,
-      "periodChange": -12.15,
+      "px": 362.81,
+      "dayChange": 3.91,
+      "periodChange": -4.46,
       "prices": [
-        397.45,
-        390.22,
         379.74,
         380.11,
         383.72,
@@ -340,11 +336,10 @@
         364.7,
         349.02,
         347.87,
-        349.17
+        349.17,
+        362.81
       ],
       "dates": [
-        "2026-11-12",
-        "2026-11-13",
         "2026-11-16",
         "2026-11-17",
         "2026-11-18",
@@ -363,28 +358,27 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ],
-      "volume": 31272601,
+      "volume": 26195111,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 498.83,
         "low52w": 297.38,
-        "volume": 31272601
+        "volume": 26195111
       },
       "investorFlow": null,
       "consensus": null
     },
     "GM": {
       "name": "GM",
-      "px": 84.13,
-      "dayChange": 2.94,
-      "periodChange": -2.46,
+      "px": 82.47,
+      "dayChange": -1.97,
+      "periodChange": -1.43,
       "prices": [
-        86.25,
-        86,
         83.67,
         84.05,
         82.13,
@@ -403,70 +397,8 @@
         83.71,
         83.08,
         81.73,
-        84.13
-      ],
-      "dates": [
-        "2026-11-12",
-        "2026-11-13",
-        "2026-11-16",
-        "2026-11-17",
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-20",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-27",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11"
-      ],
-      "volume": 7650916,
-      "currency": "USD",
-      "state": "CLOSED",
-      "market": "US",
-      "fundamentals": {
-        "high52w": 93.7,
-        "low52w": 70.43,
-        "volume": 7650916
-      },
-      "investorFlow": null,
-      "consensus": null
-    },
-    "051910": {
-      "name": "LG화학",
-      "px": 259500,
-      "dayChange": 5.49,
-      "periodChange": 14.32,
-      "prices": [
-        227000,
-        214500,
-        208000,
-        209500,
-        203000,
-        192600,
-        213500,
-        207000,
-        208500,
-        220500,
-        223500,
-        225000,
-        222000,
-        232000,
-        221000,
-        225000,
-        247500,
-        258000,
-        260000,
-        246000,
-        259500
+        84.13,
+        82.47
       ],
       "dates": [
         "2026-11-16",
@@ -477,7 +409,6 @@
         "2026-11-23",
         "2026-11-24",
         "2026-11-25",
-        "2026-11-26",
         "2026-11-27",
         "2026-11-30",
         "2026-12-01",
@@ -491,118 +422,23 @@
         "2026-12-11",
         "2026-12-14"
       ],
-      "volume": 101122,
-      "currency": "KRW",
+      "volume": 4449238,
+      "currency": "USD",
       "state": "CLOSED",
-      "market": "KR",
+      "market": "US",
       "fundamentals": {
-        "marketCap": "18조 3,893억",
-        "per": "N/A",
-        "pbr": "0.64배",
-        "cnsPer": "-30.43배",
-        "divYield": "0.81%",
-        "foreignRatio": "36.27%",
-        "high52w": "437,500",
-        "low52w": "187,800",
-        "consensus": {
-          "targetMean": 346583,
-          "targetHigh": null,
-          "targetLow": null,
-          "analysts": null,
-          "recommendation": "3.83",
-          "earningsDate": null,
-          "source": "naver"
-        }
+        "high52w": 93.7,
+        "low52w": 70.43,
+        "volume": 4449238
       },
-      "investorFlow": {
-        "items": [
-          {
-            "date": "20261211",
-            "foreigner": -28679,
-            "institution": 17926,
-            "individual": 10529,
-            "foreignRatio": "36.27%"
-          },
-          {
-            "date": "20261210",
-            "foreigner": -44000,
-            "institution": 68501,
-            "individual": -24086,
-            "foreignRatio": "36.31%"
-          },
-          {
-            "date": "20261209",
-            "foreigner": -30869,
-            "institution": 89534,
-            "individual": -57292,
-            "foreignRatio": "36.35%"
-          },
-          {
-            "date": "20261208",
-            "foreigner": -46330,
-            "institution": 118031,
-            "individual": -70830,
-            "foreignRatio": "36.37%"
-          },
-          {
-            "date": "20261207",
-            "foreigner": 18412,
-            "institution": -5523,
-            "individual": -12840,
-            "foreignRatio": "36.40%"
-          },
-          {
-            "date": "20261204",
-            "foreigner": 5452,
-            "institution": 282,
-            "individual": -5496,
-            "foreignRatio": "36.36%"
-          },
-          {
-            "date": "20261203",
-            "foreigner": 19852,
-            "institution": 1540,
-            "individual": -21413,
-            "foreignRatio": "36.39%"
-          },
-          {
-            "date": "20261202",
-            "foreigner": 39630,
-            "institution": -51104,
-            "individual": 10786,
-            "foreignRatio": "36.34%"
-          },
-          {
-            "date": "20261201",
-            "foreigner": 21452,
-            "institution": -10125,
-            "individual": -10737,
-            "foreignRatio": "36.28%"
-          },
-          {
-            "date": "20261130",
-            "foreigner": 26219,
-            "institution": -25038,
-            "individual": -717,
-            "foreignRatio": "36.18%"
-          }
-        ],
-        "sum5d": {
-          "foreigner": -131466,
-          "institution": 288469
-        },
-        "sum10d": {
-          "foreigner": -18861,
-          "institution": 204024
-        }
-      },
+      "investorFlow": null,
       "consensus": null
     },
     "006400": {
       "name": "삼성SDI",
       "px": 484500,
       "dayChange": 6.84,
-      "periodChange": 4.76,
+      "periodChange": -1.95,
       "prices": [
         462500,
         445000,
@@ -623,8 +459,7 @@
         474500,
         463000,
         473000,
-        453500,
-        484500
+        453500
       ],
       "dates": [
         "2026-11-16",
@@ -646,18 +481,17 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11",
-        "2026-12-14"
+        "2026-12-11"
       ],
-      "volume": 346536,
+      "volume": 0,
       "currency": "KRW",
       "state": "CLOSED",
       "market": "KR",
       "fundamentals": {
-        "marketCap": "39조 3,257억",
-        "per": "67.97배",
-        "pbr": "1.68배",
-        "cnsPer": "46.81배",
+        "marketCap": "38조 9,228억",
+        "per": "67.27배",
+        "pbr": "1.66배",
+        "cnsPer": "46.33배",
         "divYield": "N/A",
         "foreignRatio": "25.00%",
         "high52w": "820,000",
@@ -674,6 +508,13 @@
       },
       "investorFlow": {
         "items": [
+          {
+            "date": "20261214",
+            "foreigner": 80357,
+            "institution": 71661,
+            "individual": -152423,
+            "foreignRatio": "25.10%"
+          },
           {
             "date": "20261211",
             "foreigner": -1547,
@@ -736,22 +577,171 @@
             "institution": 85743,
             "individual": -81175,
             "foreignRatio": "24.51%"
-          },
-          {
-            "date": "20261130",
-            "foreigner": 22837,
-            "institution": 15630,
-            "individual": -40945,
-            "foreignRatio": "24.54%"
           }
         ],
         "sum5d": {
-          "foreigner": 330115,
-          "institution": -349677
+          "foreigner": 380983,
+          "institution": -211659
         },
         "sum10d": {
-          "foreigner": 466403,
-          "institution": -340107
+          "foreigner": 523923,
+          "institution": -284076
+        }
+      },
+      "consensus": null
+    },
+    "051910": {
+      "name": "LG화학",
+      "px": 261500,
+      "dayChange": 6.3,
+      "periodChange": 8.37,
+      "prices": [
+        227000,
+        214500,
+        208000,
+        209500,
+        203000,
+        192600,
+        213500,
+        207000,
+        208500,
+        220500,
+        223500,
+        225000,
+        222000,
+        232000,
+        221000,
+        225000,
+        247500,
+        258000,
+        260000,
+        246000
+      ],
+      "dates": [
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "volume": 0,
+      "currency": "KRW",
+      "state": "CLOSED",
+      "market": "KR",
+      "fundamentals": {
+        "marketCap": "18조 3,540억",
+        "per": "N/A",
+        "pbr": "0.64배",
+        "cnsPer": "-30.37배",
+        "divYield": "0.81%",
+        "foreignRatio": "36.27%",
+        "high52w": "437,500",
+        "low52w": "187,800",
+        "consensus": {
+          "targetMean": 346583,
+          "targetHigh": null,
+          "targetLow": null,
+          "analysts": null,
+          "recommendation": "3.83",
+          "earningsDate": null,
+          "source": "naver"
+        }
+      },
+      "investorFlow": {
+        "items": [
+          {
+            "date": "20261214",
+            "foreigner": -72769,
+            "institution": 84009,
+            "individual": -10381,
+            "foreignRatio": "36.17%"
+          },
+          {
+            "date": "20261211",
+            "foreigner": -28679,
+            "institution": 17926,
+            "individual": 10529,
+            "foreignRatio": "36.27%"
+          },
+          {
+            "date": "20261210",
+            "foreigner": -44000,
+            "institution": 68501,
+            "individual": -24086,
+            "foreignRatio": "36.31%"
+          },
+          {
+            "date": "20261209",
+            "foreigner": -30869,
+            "institution": 89534,
+            "individual": -57292,
+            "foreignRatio": "36.35%"
+          },
+          {
+            "date": "20261208",
+            "foreigner": -46330,
+            "institution": 118031,
+            "individual": -70830,
+            "foreignRatio": "36.37%"
+          },
+          {
+            "date": "20261207",
+            "foreigner": 18412,
+            "institution": -5523,
+            "individual": -12840,
+            "foreignRatio": "36.40%"
+          },
+          {
+            "date": "20261204",
+            "foreigner": 5452,
+            "institution": 282,
+            "individual": -5496,
+            "foreignRatio": "36.36%"
+          },
+          {
+            "date": "20261203",
+            "foreigner": 19852,
+            "institution": 1540,
+            "individual": -21413,
+            "foreignRatio": "36.39%"
+          },
+          {
+            "date": "20261202",
+            "foreigner": 39630,
+            "institution": -51104,
+            "individual": 10786,
+            "foreignRatio": "36.34%"
+          },
+          {
+            "date": "20261201",
+            "foreigner": 21452,
+            "institution": -10125,
+            "individual": -10737,
+            "foreignRatio": "36.28%"
+          }
+        ],
+        "sum5d": {
+          "foreigner": -222647,
+          "institution": 378001
+        },
+        "sum10d": {
+          "foreigner": -117849,
+          "institution": 313071
         }
       },
       "consensus": null
@@ -760,77 +750,77 @@
   "benchmark": {
     "theme": [
       0,
-      -2.83,
-      -4.45,
-      -4.39,
-      -6.93,
-      -9.45,
-      -4.81,
-      -5.32,
-      -6.07,
-      -0.94,
-      1.81,
-      2.22,
-      1.81,
-      3.47,
-      -0.43,
-      -1.36,
-      2.94,
-      3.37,
-      3.8,
-      0.13
+      -2.39,
+      -3.34,
+      -3.85,
+      -8.03,
+      -7.77,
+      -1.24,
+      -3.84,
+      -3.58,
+      1.86,
+      4.26,
+      3.5,
+      2.36,
+      4.68,
+      -1.05,
+      -2.21,
+      3.07,
+      3.45,
+      5.2,
+      2.11
     ],
     "kospi": [
       0,
-      1.99,
-      3.41,
-      -1.98,
-      -5.23,
-      0.76,
-      -5.45,
-      -5.18,
-      -1.06,
-      5.09,
-      6.36,
-      7.66,
-      11.07,
-      5.5,
-      5.14,
-      7.24,
-      5.89,
-      7.7,
-      1.93,
-      3.43
+      -2.59,
+      -0.65,
+      0.73,
+      -4.52,
+      -7.68,
+      -1.85,
+      -7.9,
+      -7.63,
+      -3.62,
+      2.37,
+      3.61,
+      4.87,
+      8.19,
+      2.77,
+      2.42,
+      4.47,
+      3.14,
+      4.91,
+      -0.71
     ],
     "sp500": [
       0,
-      -1.92,
-      -2.92,
+      -1.03,
+      -1.25,
+      -3.25,
+      -6.83,
+      -2.42,
+      -2.91,
       -3.15,
-      -5.1,
-      -8.61,
-      -4.29,
-      -4.77,
-      -5.01,
-      -3.49,
-      -2.87,
-      -2.08,
-      -2.12,
-      -2.06,
-      -3.5,
-      -4.48,
-      -4.03,
-      -4.01,
-      -6.81,
-      -6.55
+      -1.61,
+      -0.97,
+      -0.17,
+      -0.21,
+      -0.14,
+      -1.61,
+      -2.62,
+      -2.15,
+      -2.14,
+      -4.99,
+      -4.72,
+      -5.4
     ]
   },
   "etfs": {
     "305540": {
       "name": "TIGER SECONDARY CELL",
-      "px": 16435,
-      "dayChange": 3.36,
-      "periodChange": 4.92,
+      "px": 16415,
+      "dayChange": 3.24,
+      "periodChange": 4.79,
       "prices": [
         15665,
         15140,
@@ -852,7 +842,7 @@
         16360,
         16545,
         15900,
-        16435
+        16415
       ],
       "dates": [
         "2026-11-16",
@@ -877,7 +867,7 @@
         "2026-12-11",
         "2026-12-14"
       ],
-      "volume": 257829,
+      "volume": 0,
       "currency": "KRW",
       "state": "CLOSED",
       "market": "KR",
@@ -888,6 +878,13 @@
       },
       "investorFlow": {
         "items": [
+          {
+            "date": "20261214",
+            "foreigner": 50902,
+            "institution": -45866,
+            "individual": -4766,
+            "foreignRatio": "1.45%"
+          },
           {
             "date": "20261211",
             "foreigner": -76961,
@@ -950,31 +947,24 @@
             "institution": -64275,
             "individual": -102,
             "foreignRatio": "1.17%"
-          },
-          {
-            "date": "20261130",
-            "foreigner": -7163,
-            "institution": -10019,
-            "individual": 17167,
-            "foreignRatio": "1.05%"
           }
         ],
         "sum5d": {
-          "foreigner": -150185,
-          "institution": 182443
+          "foreigner": -40201,
+          "institution": 69698
         },
         "sum10d": {
-          "foreigner": 140912,
-          "institution": -151086
+          "foreigner": 198977,
+          "institution": -186933
         }
       },
       "consensus": null
     },
     "305720": {
       "name": "KODEX Secondary Battery Industr",
-      "px": 13265,
-      "dayChange": 4.12,
-      "periodChange": 6.63,
+      "px": 13310,
+      "dayChange": 4.47,
+      "periodChange": 6.99,
       "prices": [
         12440,
         11960,
@@ -996,7 +986,7 @@
         13065,
         13235,
         12740,
-        13265
+        13310
       ],
       "dates": [
         "2026-11-16",
@@ -1021,7 +1011,7 @@
         "2026-12-11",
         "2026-12-14"
       ],
-      "volume": 2184725,
+      "volume": 0,
       "currency": "KRW",
       "state": "CLOSED",
       "market": "KR",
@@ -1032,6 +1022,13 @@
       },
       "investorFlow": {
         "items": [
+          {
+            "date": "20261214",
+            "foreigner": 241708,
+            "institution": -214038,
+            "individual": -24247,
+            "foreignRatio": "0.43%"
+          },
           {
             "date": "20261211",
             "foreigner": -193421,
@@ -1094,34 +1091,25 @@
             "institution": 36280,
             "individual": -20017,
             "foreignRatio": "0.26%"
-          },
-          {
-            "date": "20261130",
-            "foreigner": -129009,
-            "institution": 91244,
-            "individual": 35468,
-            "foreignRatio": "0.28%"
           }
         ],
         "sum5d": {
-          "foreigner": -215198,
-          "institution": 281255
+          "foreigner": 284984,
+          "institution": -200539
         },
         "sum10d": {
-          "foreigner": -213640,
-          "institution": 295331
+          "foreigner": 157077,
+          "institution": -9951
         }
       },
       "consensus": null
     },
     "LIT": {
       "name": "Global X Lithium & Battery Tech",
-      "px": 54.34,
-      "dayChange": 0.67,
-      "periodChange": -8.56,
+      "px": 54.19,
+      "dayChange": -0.28,
+      "periodChange": -4.66,
       "prices": [
-        59.43,
-        58.76,
         56.84,
         56.42,
         55.57,
@@ -1140,11 +1128,10 @@
         54.86,
         55.24,
         53.98,
-        54.34
+        54.34,
+        54.19
       ],
       "dates": [
-        "2026-11-12",
-        "2026-11-13",
         "2026-11-16",
         "2026-11-17",
         "2026-11-18",
@@ -1163,16 +1150,17 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ],
-      "volume": 72285,
+      "volume": 104038,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 91.98,
         "low52w": 50.77,
-        "volume": 72285
+        "volume": 104038
       },
       "investorFlow": null,
       "consensus": null

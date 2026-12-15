@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T18:23:17.833Z",
+  "updatedAt": "2026-12-15T14:18:45.454Z",
   "data": {
     "TSLA": {
       "name": "테슬라",
-      "px": 362.81,
-      "dayChange": 3.91,
-      "periodChange": -4.46,
+      "px": 362.57,
+      "dayChange": 3.84,
+      "periodChange": -4.52,
       "prices": [
         379.74,
         380.11,
@@ -26,7 +26,7 @@
         349.02,
         347.87,
         349.17,
-        362.81
+        362.57
       ],
       "dates": [
         "2026-11-16",
@@ -50,23 +50,23 @@
         "2026-12-11",
         "2026-12-14"
       ],
-      "volume": 26195111,
+      "volume": 42531914,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 498.83,
         "low52w": 297.38,
-        "volume": 26195111
+        "volume": 42531914
       },
       "investorFlow": null,
       "consensus": null
     },
     "GM": {
       "name": "GM",
-      "px": 82.47,
-      "dayChange": -1.97,
-      "periodChange": -1.43,
+      "px": 83.2,
+      "dayChange": -1.1,
+      "periodChange": -0.56,
       "prices": [
         83.67,
         84.05,
@@ -87,7 +87,7 @@
         83.08,
         81.73,
         84.13,
-        82.47
+        83.2
       ],
       "dates": [
         "2026-11-16",
@@ -111,23 +111,23 @@
         "2026-12-11",
         "2026-12-14"
       ],
-      "volume": 4449238,
+      "volume": 8844736,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 93.7,
         "low52w": 70.43,
-        "volume": 4449238
+        "volume": 8844736
       },
       "investorFlow": null,
       "consensus": null
     },
     "F": {
       "name": "포드",
-      "px": 11.6,
-      "dayChange": -0.6,
-      "periodChange": 0.26,
+      "px": 11.58,
+      "dayChange": -0.77,
+      "periodChange": 0.09,
       "prices": [
         11.57,
         11.34,
@@ -148,7 +148,7 @@
         11.52,
         11.41,
         11.67,
-        11.6
+        11.58
       ],
       "dates": [
         "2026-11-16",
@@ -172,23 +172,23 @@
         "2026-12-11",
         "2026-12-14"
       ],
-      "volume": 27365628,
+      "volume": 48217493,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 17.78,
         "low52w": 11.05,
-        "volume": 27365628
+        "volume": 48217493
       },
       "investorFlow": null,
       "consensus": null
     },
     "005380": {
       "name": "현대차",
-      "px": 271000,
-      "dayChange": -0.18,
-      "periodChange": 2.26,
+      "px": 269000,
+      "dayChange": -0.74,
+      "periodChange": 1.32,
       "prices": [
         265500,
         259000,
@@ -209,7 +209,9 @@
         270500,
         274500,
         278000,
-        271500
+        271500,
+        271000,
+        269000
       ],
       "dates": [
         "2026-11-16",
@@ -231,19 +233,21 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15"
       ],
-      "volume": 0,
+      "volume": 504130,
       "currency": "KRW",
       "state": "CLOSED",
       "market": "KR",
       "fundamentals": {
-        "marketCap": "55조 1,394억",
-        "per": "9.47배",
-        "pbr": "0.61배",
-        "cnsPer": "8.24배",
-        "divYield": "3.68%",
-        "foreignRatio": "23.71%",
+        "marketCap": "54조 6,308억",
+        "per": "9.38배",
+        "pbr": "0.60배",
+        "cnsPer": "8.17배",
+        "divYield": "3.69%",
+        "foreignRatio": "23.66%",
         "high52w": "787,000",
         "low52w": "240,500",
         "consensus": {
@@ -259,11 +263,18 @@
       "investorFlow": {
         "items": [
           {
+            "date": "20261215",
+            "foreigner": -49155,
+            "institution": 37504,
+            "individual": 11112,
+            "foreignRatio": "23.64%"
+          },
+          {
             "date": "20261214",
             "foreigner": -80150,
             "institution": 42567,
             "individual": 42525,
-            "foreignRatio": "23.67%"
+            "foreignRatio": "23.66%"
           },
           {
             "date": "20261211",
@@ -320,31 +331,24 @@
             "institution": -165670,
             "individual": 165690,
             "foreignRatio": "23.77%"
-          },
-          {
-            "date": "20261201",
-            "foreigner": 33209,
-            "institution": -45846,
-            "individual": 13830,
-            "foreignRatio": "23.78%"
           }
         ],
         "sum5d": {
-          "foreigner": -256598,
-          "institution": 174439
+          "foreigner": -308277,
+          "institution": 215756
         },
         "sum10d": {
-          "foreigner": -322105,
-          "institution": -25229
+          "foreigner": -404469,
+          "institution": 58121
         }
       },
       "consensus": null
     },
     "005387": {
       "name": "현대차2우B",
-      "px": 149100,
-      "dayChange": 1.71,
-      "periodChange": 0.76,
+      "px": 145300,
+      "dayChange": -2.55,
+      "periodChange": -0.14,
       "prices": [
         145500,
         144500,
@@ -365,7 +369,9 @@
         145600,
         147700,
         150700,
-        146600
+        146600,
+        149100,
+        145300
       ],
       "dates": [
         "2026-11-16",
@@ -387,19 +393,21 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15"
       ],
-      "volume": 0,
+      "volume": 154958,
       "currency": "KRW",
       "state": "CLOSED",
       "market": "KR",
       "fundamentals": {
-        "marketCap": "5조 1,009억",
-        "per": "5.20배",
-        "pbr": "0.34배",
-        "cnsPer": "4.53배",
-        "divYield": "6.89%",
-        "foreignRatio": "53.38%",
+        "marketCap": "4조 9,638억",
+        "per": "5.06배",
+        "pbr": "0.33배",
+        "cnsPer": "4.41배",
+        "divYield": "6.77%",
+        "foreignRatio": "53.51%",
         "high52w": "332,000",
         "low52w": "131,500",
         "consensus": {
@@ -414,6 +422,13 @@
       },
       "investorFlow": {
         "items": [
+          {
+            "date": "20261215",
+            "foreigner": -16682,
+            "institution": 369,
+            "individual": 16267,
+            "foreignRatio": "53.46%"
+          },
           {
             "date": "20261214",
             "foreigner": 42839,
@@ -476,22 +491,15 @@
             "institution": -6248,
             "individual": -4600,
             "foreignRatio": "53.07%"
-          },
-          {
-            "date": "20261201",
-            "foreigner": 5489,
-            "institution": -16504,
-            "individual": 5346,
-            "foreignRatio": "53.05%"
           }
         ],
         "sum5d": {
-          "foreigner": 71478,
-          "institution": -5494
+          "foreigner": 60824,
+          "institution": 5588
         },
         "sum10d": {
-          "foreigner": 125579,
-          "institution": -44441
+          "foreigner": 103408,
+          "institution": -27568
         }
       },
       "consensus": null
@@ -518,29 +526,29 @@
       -1.46,
       -1.44,
       0.33,
-      -0.52
+      -0.4
     ],
     "kospi": [
       0,
-      -2.59,
-      -0.65,
-      0.73,
-      -4.52,
-      -7.68,
-      -1.85,
-      -7.9,
-      -7.63,
-      -3.62,
-      2.37,
-      3.61,
-      4.87,
-      8.19,
-      2.77,
-      2.42,
-      4.47,
-      3.14,
-      4.91,
-      -0.71
+      1.39,
+      -3.9,
+      -7.08,
+      -1.21,
+      -7.3,
+      -7.03,
+      -2.99,
+      3.03,
+      4.29,
+      5.55,
+      8.9,
+      3.44,
+      3.09,
+      5.15,
+      3.82,
+      5.6,
+      -0.06,
+      1.26,
+      -1.13
     ],
     "sp500": [
       0,
@@ -562,15 +570,15 @@
       -2.14,
       -4.99,
       -4.72,
-      -5.4
+      -5.82
     ]
   },
   "etfs": {
     "DRIV": {
       "name": "Global X Autonomous & Electric ",
-      "px": 25.895,
-      "dayChange": -0.67,
-      "periodChange": -5.3,
+      "px": 25.8,
+      "dayChange": -1.04,
+      "periodChange": -5.67,
       "prices": [
         27.35,
         27,
@@ -591,7 +599,7 @@
         26.41,
         25.66,
         26.07,
-        25.9
+        25.8
       ],
       "dates": [
         "2026-11-16",
@@ -615,23 +623,23 @@
         "2026-12-11",
         "2026-12-14"
       ],
-      "volume": 16917,
+      "volume": 24417,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 42.76,
         "low52w": 24.55,
-        "volume": 16917
+        "volume": 24417
       },
       "investorFlow": null,
       "consensus": null
     },
     "LIT": {
       "name": "Global X Lithium & Battery Tech",
-      "px": 54.19,
-      "dayChange": -0.28,
-      "periodChange": -4.66,
+      "px": 54.04,
+      "dayChange": -0.55,
+      "periodChange": -4.93,
       "prices": [
         56.84,
         56.42,
@@ -652,7 +660,7 @@
         55.24,
         53.98,
         54.34,
-        54.19
+        54.04
       ],
       "dates": [
         "2026-11-16",
@@ -676,23 +684,23 @@
         "2026-12-11",
         "2026-12-14"
       ],
-      "volume": 104038,
+      "volume": 182534,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 91.98,
         "low52w": 50.77,
-        "volume": 104038
+        "volume": 182534
       },
       "investorFlow": null,
       "consensus": null
     },
     "091180": {
       "name": "KODEX AUTOs",
-      "px": 23690,
-      "dayChange": 2.6,
-      "periodChange": 6.95,
+      "px": 23525,
+      "dayChange": -0.7,
+      "periodChange": 6.21,
       "prices": [
         22150,
         21510,
@@ -714,7 +722,8 @@
         23285,
         23485,
         23090,
-        23690
+        23690,
+        23525
       ],
       "dates": [
         "2026-11-16",
@@ -737,9 +746,10 @@
         "2026-12-09",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ],
-      "volume": 0,
+      "volume": 62044,
       "currency": "KRW",
       "state": "CLOSED",
       "market": "KR",
@@ -750,6 +760,13 @@
       },
       "investorFlow": {
         "items": [
+          {
+            "date": "20261215",
+            "foreigner": 2595,
+            "institution": 3400,
+            "individual": -5883,
+            "foreignRatio": "0.14%"
+          },
           {
             "date": "20261214",
             "foreigner": -6073,
@@ -812,22 +829,15 @@
             "institution": 2368,
             "individual": -8032,
             "foreignRatio": "0.17%"
-          },
-          {
-            "date": "20261201",
-            "foreigner": -29873,
-            "institution": 21327,
-            "individual": 8546,
-            "foreignRatio": "0.11%"
           }
         ],
         "sum5d": {
-          "foreigner": -10972,
-          "institution": 24928
+          "foreigner": -11624,
+          "institution": 29412
         },
         "sum10d": {
-          "foreigner": -28646,
-          "institution": 42801
+          "foreigner": 3822,
+          "institution": 24874
         }
       },
       "consensus": null

@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14T18:25:56.779Z",
+  "updatedAt": "2026-12-15T14:20:49.042Z",
   "data": {
     "274090": {
       "name": "켄코아에어로스페이스",
       "px": 11220,
       "dayChange": 0.36,
-      "periodChange": 9.31,
+      "periodChange": 10,
       "prices": [
         8700,
         8220,
@@ -26,7 +26,8 @@
         9480,
         9300,
         9540,
-        9510
+        9510,
+        9570
       ],
       "dates": [
         "2026-11-16",
@@ -48,24 +49,32 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ],
       "currency": "KRW",
       "state": "CLOSED",
       "market": "KR",
       "fundamentals": {
-        "marketCap": "1,317억",
+        "marketCap": "1,304억",
         "per": "N/A",
-        "pbr": "0.82배",
+        "pbr": "0.81배",
         "cnsPer": "N/A",
         "divYield": "N/A",
-        "foreignRatio": "4.08%",
+        "foreignRatio": "4.22%",
         "high52w": "39,600",
         "low52w": "7,300",
         "consensus": null
       },
       "investorFlow": {
         "items": [
+          {
+            "date": "20261215",
+            "foreigner": 10601,
+            "institution": 101,
+            "individual": -10702,
+            "foreignRatio": "4.29%"
+          },
           {
             "date": "20261214",
             "foreigner": 19678,
@@ -128,92 +137,24 @@
             "institution": -2816,
             "individual": -7050,
             "foreignRatio": "3.26%"
-          },
-          {
-            "date": "20261201",
-            "foreigner": 13687,
-            "institution": -3110,
-            "individual": -10577,
-            "foreignRatio": "3.20%"
           }
         ],
         "sum5d": {
-          "foreigner": 40510,
-          "institution": -51166
+          "foreigner": 58982,
+          "institution": -49948
         },
         "sum10d": {
-          "foreigner": 155703,
-          "institution": -61026
+          "foreigner": 152617,
+          "institution": -57815
         }
       },
       "consensus": null
     },
-    "RKLB": {
-      "name": "로켓랩",
-      "px": 56.75,
-      "dayChange": 1.63,
-      "periodChange": -1.08,
-      "prices": [
-        57.37,
-        55.05,
-        53.07,
-        50.99,
-        45.42,
-        49.63,
-        45.98,
-        47.02,
-        50.88,
-        54.27,
-        58.19,
-        58.56,
-        60.13,
-        55.93,
-        54.49,
-        57.14,
-        58.06,
-        56.67,
-        55.84,
-        56.75
-      ],
-      "dates": [
-        "2026-11-16",
-        "2026-11-17",
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-20",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-27",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-14"
-      ],
-      "volume": 10058787,
-      "currency": "USD",
-      "state": "CLOSED",
-      "market": "US",
-      "fundamentals": {
-        "high52w": 151,
-        "low52w": 42.12,
-        "volume": 10058787
-      },
-      "investorFlow": null,
-      "consensus": null
-    },
     "TSLA": {
       "name": "테슬라",
-      "px": 362.93,
-      "dayChange": 3.94,
-      "periodChange": -4.43,
+      "px": 362.57,
+      "dayChange": 3.84,
+      "periodChange": -4.52,
       "prices": [
         379.74,
         380.11,
@@ -234,7 +175,7 @@
         349.02,
         347.87,
         349.17,
-        362.93
+        362.57
       ],
       "dates": [
         "2026-11-16",
@@ -258,44 +199,44 @@
         "2026-12-11",
         "2026-12-14"
       ],
-      "volume": 26274641,
+      "volume": 42531914,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 498.83,
         "low52w": 297.38,
-        "volume": 26274641
+        "volume": 42531914
       },
       "investorFlow": null,
       "consensus": null
     },
-    "047810": {
-      "name": "한국항공우주",
-      "px": 101500,
-      "dayChange": -4.25,
-      "periodChange": -5.41,
+    "RKLB": {
+      "name": "로켓랩",
+      "px": 56.92,
+      "dayChange": 1.93,
+      "periodChange": -0.78,
       "prices": [
-        107300,
-        102000,
-        103000,
-        103900,
-        100400,
-        93100,
-        99800,
-        98100,
-        98900,
-        104200,
-        105000,
-        108300,
-        108900,
-        114200,
-        109100,
-        108200,
-        108700,
-        107200,
-        106000,
-        101500
+        57.37,
+        55.05,
+        53.07,
+        50.99,
+        45.42,
+        49.63,
+        45.98,
+        47.02,
+        50.88,
+        54.27,
+        58.19,
+        58.56,
+        60.13,
+        55.93,
+        54.49,
+        57.14,
+        58.06,
+        56.67,
+        55.84,
+        56.92
       ],
       "dates": [
         "2026-11-16",
@@ -306,7 +247,6 @@
         "2026-11-23",
         "2026-11-24",
         "2026-11-25",
-        "2026-11-26",
         "2026-11-27",
         "2026-11-30",
         "2026-12-01",
@@ -317,120 +257,26 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ],
-      "volume": 0,
-      "currency": "KRW",
+      "volume": 15660125,
+      "currency": "USD",
       "state": "CLOSED",
-      "market": "KR",
+      "market": "US",
       "fundamentals": {
-        "marketCap": "9조 9,132억",
-        "per": "62.39배",
-        "pbr": "5.18배",
-        "cnsPer": "48.87배",
-        "divYield": "0.49%",
-        "foreignRatio": "23.64%",
-        "high52w": "215,500",
-        "low52w": "93,000",
-        "consensus": {
-          "targetMean": 159435,
-          "targetHigh": null,
-          "targetLow": null,
-          "analysts": null,
-          "recommendation": "4.00",
-          "earningsDate": null,
-          "source": "naver"
-        }
+        "high52w": 151,
+        "low52w": 42.12,
+        "volume": 15660125
       },
-      "investorFlow": {
-        "items": [
-          {
-            "date": "20261214",
-            "foreigner": -13746,
-            "institution": 1359,
-            "individual": 13215,
-            "foreignRatio": "23.62%"
-          },
-          {
-            "date": "20261211",
-            "foreigner": 79409,
-            "institution": -105429,
-            "individual": 26212,
-            "foreignRatio": "23.64%"
-          },
-          {
-            "date": "20261210",
-            "foreigner": 50379,
-            "institution": -69841,
-            "individual": 19474,
-            "foreignRatio": "23.55%"
-          },
-          {
-            "date": "20261209",
-            "foreigner": 33416,
-            "institution": -50098,
-            "individual": 15398,
-            "foreignRatio": "23.65%"
-          },
-          {
-            "date": "20261208",
-            "foreigner": 14050,
-            "institution": -23772,
-            "individual": 9722,
-            "foreignRatio": "23.73%"
-          },
-          {
-            "date": "20261207",
-            "foreigner": 16503,
-            "institution": -1686,
-            "individual": -8523,
-            "foreignRatio": "23.61%"
-          },
-          {
-            "date": "20261204",
-            "foreigner": -21606,
-            "institution": 31374,
-            "individual": -11418,
-            "foreignRatio": "23.51%"
-          },
-          {
-            "date": "20261203",
-            "foreigner": -26664,
-            "institution": 62618,
-            "individual": -36108,
-            "foreignRatio": "23.51%"
-          },
-          {
-            "date": "20261202",
-            "foreigner": 4811,
-            "institution": 6134,
-            "individual": -11128,
-            "foreignRatio": "23.52%"
-          },
-          {
-            "date": "20261201",
-            "foreigner": -25024,
-            "institution": 63529,
-            "individual": -38128,
-            "foreignRatio": "23.55%"
-          }
-        ],
-        "sum5d": {
-          "foreigner": 163508,
-          "institution": -247781
-        },
-        "sum10d": {
-          "foreigner": 111528,
-          "institution": -85812
-        }
-      },
+      "investorFlow": null,
       "consensus": null
     },
     "012450": {
       "name": "한화에어로스페이스",
-      "px": 698000,
-      "dayChange": -0.29,
-      "periodChange": 7.86,
+      "px": 675000,
+      "dayChange": -3.29,
+      "periodChange": 4.01,
       "prices": [
         649000,
         623000,
@@ -451,7 +297,9 @@
         716000,
         716000,
         722000,
-        700000
+        700000,
+        698000,
+        675000
       ],
       "dates": [
         "2026-11-16",
@@ -473,23 +321,25 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15"
       ],
-      "volume": 0,
+      "volume": 134995,
       "currency": "KRW",
       "state": "CLOSED",
       "market": "KR",
       "fundamentals": {
-        "marketCap": "36조 428억",
-        "per": "24.64배",
-        "pbr": "3.23배",
-        "cnsPer": "22.13배",
+        "marketCap": "34조 8,053억",
+        "per": "23.80배",
+        "pbr": "3.12배",
+        "cnsPer": "21.87배",
         "divYield": "1.00%",
-        "foreignRatio": "45.10%",
+        "foreignRatio": "45.09%",
         "high52w": "1,713,000",
         "low52w": "567,000",
         "consensus": {
-          "targetMean": 1203810,
+          "targetMean": 1189000,
           "targetHigh": null,
           "targetLow": null,
           "analysts": null,
@@ -500,6 +350,13 @@
       },
       "investorFlow": {
         "items": [
+          {
+            "date": "20261215",
+            "foreigner": -15382,
+            "institution": 4635,
+            "individual": 10650,
+            "foreignRatio": "45.06%"
+          },
           {
             "date": "20261214",
             "foreigner": -2582,
@@ -562,22 +419,175 @@
             "institution": 4454,
             "individual": -4133,
             "foreignRatio": "44.84%"
-          },
-          {
-            "date": "20261201",
-            "foreigner": -363,
-            "institution": 4253,
-            "individual": -3734,
-            "foreignRatio": "44.85%"
           }
         ],
         "sum5d": {
-          "foreigner": 96459,
-          "institution": -97216
+          "foreigner": 72280,
+          "institution": -87772
         },
         "sum10d": {
-          "foreigner": 124754,
-          "institution": -89940
+          "foreigner": 109735,
+          "institution": -89558
+        }
+      },
+      "consensus": null
+    },
+    "047810": {
+      "name": "한국항공우주",
+      "px": 99600,
+      "dayChange": -1.87,
+      "periodChange": -7.18,
+      "prices": [
+        107300,
+        102000,
+        103000,
+        103900,
+        100400,
+        93100,
+        99800,
+        98100,
+        98900,
+        104200,
+        105000,
+        108300,
+        108900,
+        114200,
+        109100,
+        108200,
+        108700,
+        107200,
+        106000,
+        101500,
+        101500,
+        99600
+      ],
+      "dates": [
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15"
+      ],
+      "volume": 309363,
+      "currency": "KRW",
+      "state": "CLOSED",
+      "market": "KR",
+      "fundamentals": {
+        "marketCap": "9조 6,793억",
+        "per": "60.92배",
+        "pbr": "5.06배",
+        "cnsPer": "47.69배",
+        "divYield": "0.49%",
+        "foreignRatio": "23.62%",
+        "high52w": "215,500",
+        "low52w": "93,000",
+        "consensus": {
+          "targetMean": 158500,
+          "targetHigh": null,
+          "targetLow": null,
+          "analysts": null,
+          "recommendation": "4.00",
+          "earningsDate": null,
+          "source": "naver"
+        }
+      },
+      "investorFlow": {
+        "items": [
+          {
+            "date": "20261215",
+            "foreigner": -56852,
+            "institution": 24826,
+            "individual": 31731,
+            "foreignRatio": "23.56%"
+          },
+          {
+            "date": "20261214",
+            "foreigner": -13746,
+            "institution": 1359,
+            "individual": 13215,
+            "foreignRatio": "23.62%"
+          },
+          {
+            "date": "20261211",
+            "foreigner": 79409,
+            "institution": -105429,
+            "individual": 26212,
+            "foreignRatio": "23.64%"
+          },
+          {
+            "date": "20261210",
+            "foreigner": 50379,
+            "institution": -69841,
+            "individual": 19474,
+            "foreignRatio": "23.55%"
+          },
+          {
+            "date": "20261209",
+            "foreigner": 33416,
+            "institution": -50098,
+            "individual": 15398,
+            "foreignRatio": "23.65%"
+          },
+          {
+            "date": "20261208",
+            "foreigner": 14050,
+            "institution": -23772,
+            "individual": 9722,
+            "foreignRatio": "23.73%"
+          },
+          {
+            "date": "20261207",
+            "foreigner": 16503,
+            "institution": -1686,
+            "individual": -8523,
+            "foreignRatio": "23.61%"
+          },
+          {
+            "date": "20261204",
+            "foreigner": -21606,
+            "institution": 31374,
+            "individual": -11418,
+            "foreignRatio": "23.51%"
+          },
+          {
+            "date": "20261203",
+            "foreigner": -26664,
+            "institution": 62618,
+            "individual": -36108,
+            "foreignRatio": "23.51%"
+          },
+          {
+            "date": "20261202",
+            "foreigner": 4811,
+            "institution": 6134,
+            "individual": -11128,
+            "foreignRatio": "23.52%"
+          }
+        ],
+        "sum5d": {
+          "foreigner": 92606,
+          "institution": -199183
+        },
+        "sum10d": {
+          "foreigner": 79700,
+          "institution": -124515
         }
       },
       "consensus": null
@@ -604,29 +614,29 @@
       2.74,
       1.5,
       1.79,
-      1.25
+      1.29
     ],
     "kospi": [
       0,
-      -2.59,
-      -0.65,
-      0.73,
-      -4.52,
-      -7.68,
-      -1.85,
-      -7.9,
-      -7.63,
-      -3.62,
-      2.37,
-      3.61,
-      4.87,
-      8.19,
-      2.77,
-      2.42,
-      4.47,
-      3.14,
-      4.91,
-      -0.71
+      1.39,
+      -3.9,
+      -7.08,
+      -1.21,
+      -7.3,
+      -7.03,
+      -2.99,
+      3.03,
+      4.29,
+      5.55,
+      8.9,
+      3.44,
+      3.09,
+      5.15,
+      3.82,
+      5.6,
+      -0.06,
+      1.26,
+      -1.13
     ],
     "sp500": [
       0,
@@ -648,15 +658,15 @@
       -2.14,
       -4.99,
       -4.72,
-      -5.4
+      -5.82
     ]
   },
   "etfs": {
     "ARKX": {
       "name": "ARK Space & Defense Innovation ",
-      "px": 27.8,
-      "dayChange": -0.04,
-      "periodChange": -0.89,
+      "px": 27.69,
+      "dayChange": -0.43,
+      "periodChange": -1.28,
       "prices": [
         28.05,
         27.69,
@@ -677,7 +687,7 @@
         28.25,
         27.65,
         27.81,
-        27.8
+        27.69
       ],
       "dates": [
         "2026-11-16",
@@ -701,23 +711,23 @@
         "2026-12-11",
         "2026-12-14"
       ],
-      "volume": 142356,
+      "volume": 327153,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 37.89,
         "low52w": 24.475,
-        "volume": 142356
+        "volume": 327153
       },
       "investorFlow": null,
       "consensus": null
     },
     "UFO": {
       "name": "Procure Space ETF",
-      "px": 39.145,
-      "dayChange": -0.27,
-      "periodChange": -0.99,
+      "px": 39.17,
+      "dayChange": -0.2,
+      "periodChange": -0.94,
       "prices": [
         39.54,
         39.3,
@@ -738,7 +748,7 @@
         39.91,
         39.4,
         39.25,
-        39.15
+        39.17
       ],
       "dates": [
         "2026-11-16",
@@ -762,14 +772,14 @@
         "2026-12-11",
         "2026-12-14"
       ],
-      "volume": 91184,
+      "volume": 159585,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 68.212,
         "low52w": 35.04,
-        "volume": 91184
+        "volume": 159585
       },
       "investorFlow": null,
       "consensus": null

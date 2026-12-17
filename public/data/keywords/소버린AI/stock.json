@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:25:09.532Z",
+  "updatedAt": "2026-12-17T13:38:09.228Z",
   "data": {
     "NVDA": {
       "name": "엔비디아",
@@ -66,9 +66,9 @@
     },
     "035420": {
       "name": "NAVER",
-      "px": 149100,
-      "dayChange": 0.95,
-      "periodChange": -12.29,
+      "px": 149200,
+      "dayChange": 1.02,
+      "periodChange": -12.24,
       "prices": [
         170000,
         170300,
@@ -92,7 +92,7 @@
         159600,
         155900,
         147700,
-        149100
+        149200
       ],
       "dates": [
         "2026-11-17",
@@ -119,15 +119,15 @@
         "2026-12-16",
         "2026-12-17"
       ],
-      "volume": 655920,
+      "volume": 894072,
       "currency": "KRW",
       "state": "CLOSED",
       "market": "KR",
       "fundamentals": {
-        "marketCap": "23조 6,127억",
-        "per": "13.69배",
+        "marketCap": "23조 7,238억",
+        "per": "13.75배",
         "pbr": "0.81배",
-        "cnsPer": "12.91배",
+        "cnsPer": "12.97배",
         "divYield": "1.78%",
         "foreignRatio": "34.64%",
         "high52w": "308,500",
@@ -144,6 +144,13 @@
       },
       "investorFlow": {
         "items": [
+          {
+            "date": "20261217",
+            "foreigner": -33230,
+            "institution": -109565,
+            "individual": 145929,
+            "foreignRatio": "34.62%"
+          },
           {
             "date": "20261216",
             "foreigner": -155575,
@@ -206,31 +213,24 @@
             "institution": -65962,
             "individual": 38630,
             "foreignRatio": "35.03%"
-          },
-          {
-            "date": "20261203",
-            "foreigner": 91850,
-            "institution": 14124,
-            "individual": -111473,
-            "foreignRatio": "35.09%"
           }
         ],
         "sum5d": {
-          "foreigner": -456080,
-          "institution": -642524
+          "foreigner": -627771,
+          "institution": -572240
         },
         "sum10d": {
-          "foreigner": -148409,
-          "institution": -837495
+          "foreigner": -273489,
+          "institution": -961184
         }
       },
       "consensus": null
     },
     "017670": {
       "name": "SK텔레콤",
-      "px": 71600,
-      "dayChange": -0.42,
-      "periodChange": -13.63,
+      "px": 71900,
+      "dayChange": 0,
+      "periodChange": -13.27,
       "prices": [
         82900,
         82600,
@@ -254,7 +254,7 @@
         72800,
         72800,
         71900,
-        71600
+        71900
       ],
       "dates": [
         "2026-11-17",
@@ -281,15 +281,15 @@
         "2026-12-16",
         "2026-12-17"
       ],
-      "volume": 554257,
+      "volume": 741847,
       "currency": "KRW",
       "state": "CLOSED",
       "market": "KR",
       "fundamentals": {
-        "marketCap": "15조 4,219억",
-        "per": "11.69배",
-        "pbr": "0.99배",
-        "cnsPer": "10.83배",
+        "marketCap": "15조 5,293억",
+        "per": "11.78배",
+        "pbr": "1.00배",
+        "cnsPer": "10.90배",
         "divYield": "N/A",
         "foreignRatio": "70.56%",
         "high52w": "140,300",
@@ -306,6 +306,13 @@
       },
       "investorFlow": {
         "items": [
+          {
+            "date": "20261217",
+            "foreigner": 48268,
+            "institution": -33631,
+            "individual": -26836,
+            "foreignRatio": "34.60%"
+          },
           {
             "date": "20261216",
             "foreigner": -76230,
@@ -368,22 +375,15 @@
             "institution": 358639,
             "individual": 51384,
             "foreignRatio": "34.75%"
-          },
-          {
-            "date": "20261203",
-            "foreigner": -61314,
-            "institution": -54864,
-            "individual": 145555,
-            "foreignRatio": "34.99%"
           }
         ],
         "sum5d": {
-          "foreigner": -435252,
-          "institution": 917203
+          "foreigner": -268529,
+          "institution": 572325
         },
         "sum10d": {
-          "foreigner": -823626,
-          "institution": 1415748
+          "foreigner": -714044,
+          "institution": 1436981
         }
       },
       "consensus": null
@@ -434,7 +434,7 @@
       -0.13,
       -2.49,
       -1.91,
-      0.14
+      0.31
     ],
     "sp500": [
       0,

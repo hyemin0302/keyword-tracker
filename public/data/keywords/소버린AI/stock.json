@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-18T07:41:31.852Z",
+  "updatedAt": "2026-12-18T14:39:19.276Z",
   "data": {
     "NVDA": {
       "name": "엔비디아",
-      "px": 137.77,
-      "dayChange": 11.75,
-      "periodChange": -8.74,
+      "px": 136.88,
+      "dayChange": -0.65,
+      "periodChange": -9.33,
       "prices": [
         150.96,
         145.98,
@@ -27,7 +27,8 @@
         123.62,
         119.22,
         123.28,
-        137.77
+        137.77,
+        136.88
       ],
       "dates": [
         "2026-11-18",
@@ -50,16 +51,17 @@
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ],
-      "volume": 382040245,
+      "volume": 45891472,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 243.37,
         "low52w": 118.25,
-        "volume": 382040245
+        "volume": 45891472
       },
       "investorFlow": null,
       "consensus": null
@@ -119,15 +121,15 @@
         "2026-12-17",
         "2026-12-18"
       ],
-      "volume": 1257775,
+      "volume": 2093975,
       "currency": "KRW",
       "state": "CLOSED",
       "market": "KR",
       "fundamentals": {
-        "marketCap": "23조 8,666억",
-        "per": "13.84배",
+        "marketCap": "23조 9,142억",
+        "per": "13.87배",
         "pbr": "0.82배",
-        "cnsPer": "13.05배",
+        "cnsPer": "13.07배",
         "divYield": "1.76%",
         "foreignRatio": "34.57%",
         "high52w": "308,500",
@@ -144,6 +146,13 @@
       },
       "investorFlow": {
         "items": [
+          {
+            "date": "20261218",
+            "foreigner": 63983,
+            "institution": 46611,
+            "individual": -110065,
+            "foreignRatio": "34.61%"
+          },
           {
             "date": "20261217",
             "foreigner": -33230,
@@ -206,22 +215,15 @@
             "institution": -67811,
             "individual": -23737,
             "foreignRatio": "35.09%"
-          },
-          {
-            "date": "20261204",
-            "foreigner": 23714,
-            "institution": -65962,
-            "individual": 38630,
-            "foreignRatio": "35.03%"
           }
         ],
         "sum5d": {
-          "foreigner": -627771,
-          "institution": -572240
+          "foreigner": -334960,
+          "institution": -667357
         },
         "sum10d": {
-          "foreigner": -273489,
-          "institution": -961184
+          "foreigner": -233220,
+          "institution": -848611
         }
       },
       "consensus": null
@@ -281,15 +283,15 @@
         "2026-12-17",
         "2026-12-18"
       ],
-      "volume": 3007132,
+      "volume": 3153820,
       "currency": "KRW",
       "state": "CLOSED",
       "market": "KR",
       "fundamentals": {
-        "marketCap": "15조 4,434억",
-        "per": "11.71배",
+        "marketCap": "15조 4,864억",
+        "per": "11.74배",
         "pbr": "0.99배",
-        "cnsPer": "10.84배",
+        "cnsPer": "10.87배",
         "divYield": "N/A",
         "foreignRatio": "70.62%",
         "high52w": "140,300",
@@ -306,6 +308,13 @@
       },
       "investorFlow": {
         "items": [
+          {
+            "date": "20261218",
+            "foreigner": 249285,
+            "institution": -110181,
+            "individual": -136478,
+            "foreignRatio": "34.72%"
+          },
           {
             "date": "20261217",
             "foreigner": 48268,
@@ -368,22 +377,15 @@
             "institution": 254842,
             "individual": -221425,
             "foreignRatio": "34.73%"
-          },
-          {
-            "date": "20261204",
-            "foreigner": -416856,
-            "institution": 358639,
-            "individual": 51384,
-            "foreignRatio": "34.75%"
           }
         ],
         "sum5d": {
-          "foreigner": -268529,
-          "institution": 572325
+          "foreigner": 19415,
+          "institution": 324113
         },
         "sum10d": {
-          "foreigner": -714044,
-          "institution": 1436981
+          "foreigner": -47903,
+          "institution": 968161
         }
       },
       "consensus": null
@@ -411,30 +413,32 @@
       -12.61,
       -13.06,
       -12.89,
-      -11.65
+      -11.65,
+      -11.56
     ],
     "kospi": [
       0,
-      -3.31,
-      2.79,
-      -3.54,
-      -3.26,
-      0.94,
-      7.21,
-      8.51,
-      9.83,
-      13.31,
-      7.63,
-      7.27,
-      9.41,
-      8.03,
-      9.88,
-      3.99,
-      5.37,
-      2.88,
-      3.49,
-      5.83,
-      5.76
+      -5.21,
+      -8.36,
+      -2.57,
+      -8.57,
+      -8.3,
+      -4.32,
+      1.62,
+      2.86,
+      4.11,
+      7.4,
+      2.02,
+      1.67,
+      3.71,
+      2.39,
+      4.15,
+      -1.43,
+      -0.13,
+      -2.49,
+      -1.91,
+      0.31,
+      0.25
     ],
     "sp500": [
       0,
@@ -457,15 +461,16 @@
       -4.63,
       -5.87,
       -4.77,
-      -1.73
+      -1.73,
+      -1.69
     ]
   },
   "etfs": {
     "AIQ": {
       "name": "Global X Artificial Intelligenc",
-      "px": 58.15,
-      "dayChange": 4.3,
-      "periodChange": 4.16,
+      "px": 58.17,
+      "dayChange": 0.03,
+      "periodChange": 4.19,
       "prices": [
         55.83,
         54.42,
@@ -487,7 +492,8 @@
         54.9,
         54.69,
         55.75,
-        58.15
+        58.15,
+        58.17
       ],
       "dates": [
         "2026-11-18",
@@ -510,16 +516,17 @@
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ],
-      "volume": 1698604,
+      "volume": 116466,
       "currency": "USD",
       "state": "CLOSED",
       "market": "US",
       "fundamentals": {
         "high52w": 70.26,
         "low52w": 44.46,
-        "volume": 1698604
+        "volume": 116466
       },
       "investorFlow": null,
       "consensus": null

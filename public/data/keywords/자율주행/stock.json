@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:26:50.539Z",
+  "updatedAt": "2026-12-25T20:46:45.372Z",
   "data": {
     "TSLA": {
       "name": "테슬라",
@@ -60,6 +60,69 @@
         "high52w": 489.09,
         "low52w": 297.38,
         "volume": 13762933
+      },
+      "investorFlow": null,
+      "consensus": null
+    },
+    "GOOGL": {
+      "name": "알파벳(구글)",
+      "px": 292.91,
+      "dayChange": 1.21,
+      "periodChange": 7.25,
+      "prices": [
+        273.1,
+        274.96,
+        295.16,
+        299.98,
+        291.63,
+        291.71,
+        285.39,
+        287.75,
+        284.55,
+        282.54,
+        271.98,
+        268.85,
+        266.59,
+        262.57,
+        266,
+        279.92,
+        282.49,
+        290.16,
+        289.92,
+        289.42,
+        292.91
+      ],
+      "dates": [
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "volume": 13247148,
+      "currency": "USD",
+      "state": "CLOSED",
+      "market": "US",
+      "fundamentals": {
+        "high52w": 408.61,
+        "low52w": 259,
+        "volume": 13247148
       },
       "investorFlow": null,
       "consensus": null
@@ -127,36 +190,40 @@
       "investorFlow": null,
       "consensus": null
     },
-    "GOOGL": {
-      "name": "알파벳(구글)",
-      "px": 292.91,
-      "dayChange": 1.21,
-      "periodChange": 7.25,
+    "005380": {
+      "name": "현대차",
+      "px": 326500,
+      "dayChange": 3.16,
+      "periodChange": 18.73,
       "prices": [
-        273.1,
-        274.96,
-        295.16,
-        299.98,
-        291.63,
-        291.71,
-        285.39,
-        287.75,
-        284.55,
-        282.54,
-        271.98,
-        268.85,
-        266.59,
-        262.57,
-        266,
-        279.92,
-        282.49,
-        290.16,
-        289.92,
-        289.42,
-        292.91
+        275000,
+        269500,
+        259000,
+        269000,
+        282000,
+        280000,
+        273500,
+        280000,
+        269500,
+        268000,
+        270500,
+        274500,
+        278000,
+        271500,
+        271000,
+        269000,
+        266000,
+        265000,
+        272500,
+        314000,
+        316000,
+        316500,
+        326500
       ],
       "dates": [
+        "2026-11-24",
         "2026-11-25",
+        "2026-11-26",
         "2026-11-27",
         "2026-11-30",
         "2026-12-01",
@@ -178,16 +245,111 @@
         "2026-12-23",
         "2026-12-24"
       ],
-      "volume": 13247148,
-      "currency": "USD",
+      "volume": 1327648,
+      "currency": "KRW",
       "state": "CLOSED",
-      "market": "US",
+      "market": "KR",
       "fundamentals": {
-        "high52w": 408.61,
-        "low52w": 259,
-        "volume": 13247148
+        "marketCap": "66조 3,301억",
+        "per": "11.39배",
+        "pbr": "0.73배",
+        "cnsPer": "9.92배",
+        "divYield": "3.16%",
+        "foreignRatio": "23.70%",
+        "high52w": "787,000",
+        "low52w": "240,500",
+        "consensus": {
+          "targetMean": 473333,
+          "targetHigh": null,
+          "targetLow": null,
+          "analysts": null,
+          "recommendation": "4.00",
+          "earningsDate": null,
+          "source": "naver"
+        }
       },
-      "investorFlow": null,
+      "investorFlow": {
+        "items": [
+          {
+            "date": "20261224",
+            "foreigner": -14227,
+            "institution": 84681,
+            "individual": -76707,
+            "foreignRatio": "23.69%"
+          },
+          {
+            "date": "20261223",
+            "foreigner": -46955,
+            "institution": 75087,
+            "individual": -23791,
+            "foreignRatio": "23.70%"
+          },
+          {
+            "date": "20261222",
+            "foreigner": -148568,
+            "institution": 149708,
+            "individual": 5333,
+            "foreignRatio": "23.71%"
+          },
+          {
+            "date": "20261221",
+            "foreigner": 332060,
+            "institution": 167470,
+            "individual": -486422,
+            "foreignRatio": "23.83%"
+          },
+          {
+            "date": "20261218",
+            "foreigner": 36938,
+            "institution": 73582,
+            "individual": -106517,
+            "foreignRatio": "23.63%"
+          },
+          {
+            "date": "20261217",
+            "foreigner": 8687,
+            "institution": -67827,
+            "individual": 59918,
+            "foreignRatio": "23.59%"
+          },
+          {
+            "date": "20261216",
+            "foreigner": 15147,
+            "institution": -46029,
+            "individual": 29789,
+            "foreignRatio": "23.59%"
+          },
+          {
+            "date": "20261215",
+            "foreigner": -49155,
+            "institution": 37504,
+            "individual": 11112,
+            "foreignRatio": "23.63%"
+          },
+          {
+            "date": "20261214",
+            "foreigner": -80150,
+            "institution": 42567,
+            "individual": 42525,
+            "foreignRatio": "23.66%"
+          },
+          {
+            "date": "20261211",
+            "foreigner": -208035,
+            "institution": 224975,
+            "individual": -15263,
+            "foreignRatio": "23.71%"
+          }
+        ],
+        "sum5d": {
+          "foreigner": 159248,
+          "institution": 550528
+        },
+        "sum10d": {
+          "foreigner": -154258,
+          "institution": 741718
+        }
+      },
       "consensus": null
     },
     "011070": {
@@ -510,168 +672,6 @@
         "sum10d": {
           "foreigner": -451299,
           "institution": 882246
-        }
-      },
-      "consensus": null
-    },
-    "005380": {
-      "name": "현대차",
-      "px": 326500,
-      "dayChange": 3.16,
-      "periodChange": 18.73,
-      "prices": [
-        275000,
-        269500,
-        259000,
-        269000,
-        282000,
-        280000,
-        273500,
-        280000,
-        269500,
-        268000,
-        270500,
-        274500,
-        278000,
-        271500,
-        271000,
-        269000,
-        266000,
-        265000,
-        272500,
-        314000,
-        316000,
-        316500,
-        326500
-      ],
-      "dates": [
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-26",
-        "2026-11-27",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18",
-        "2026-12-21",
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24"
-      ],
-      "volume": 1327648,
-      "currency": "KRW",
-      "state": "CLOSED",
-      "market": "KR",
-      "fundamentals": {
-        "marketCap": "66조 3,301억",
-        "per": "11.39배",
-        "pbr": "0.73배",
-        "cnsPer": "9.92배",
-        "divYield": "3.16%",
-        "foreignRatio": "23.70%",
-        "high52w": "787,000",
-        "low52w": "240,500",
-        "consensus": {
-          "targetMean": 473333,
-          "targetHigh": null,
-          "targetLow": null,
-          "analysts": null,
-          "recommendation": "4.00",
-          "earningsDate": null,
-          "source": "naver"
-        }
-      },
-      "investorFlow": {
-        "items": [
-          {
-            "date": "20261224",
-            "foreigner": -14227,
-            "institution": 84681,
-            "individual": -76707,
-            "foreignRatio": "23.69%"
-          },
-          {
-            "date": "20261223",
-            "foreigner": -46955,
-            "institution": 75087,
-            "individual": -23791,
-            "foreignRatio": "23.70%"
-          },
-          {
-            "date": "20261222",
-            "foreigner": -148568,
-            "institution": 149708,
-            "individual": 5333,
-            "foreignRatio": "23.71%"
-          },
-          {
-            "date": "20261221",
-            "foreigner": 332060,
-            "institution": 167470,
-            "individual": -486422,
-            "foreignRatio": "23.83%"
-          },
-          {
-            "date": "20261218",
-            "foreigner": 36938,
-            "institution": 73582,
-            "individual": -106517,
-            "foreignRatio": "23.63%"
-          },
-          {
-            "date": "20261217",
-            "foreigner": 8687,
-            "institution": -67827,
-            "individual": 59918,
-            "foreignRatio": "23.59%"
-          },
-          {
-            "date": "20261216",
-            "foreigner": 15147,
-            "institution": -46029,
-            "individual": 29789,
-            "foreignRatio": "23.59%"
-          },
-          {
-            "date": "20261215",
-            "foreigner": -49155,
-            "institution": 37504,
-            "individual": 11112,
-            "foreignRatio": "23.63%"
-          },
-          {
-            "date": "20261214",
-            "foreigner": -80150,
-            "institution": 42567,
-            "individual": 42525,
-            "foreignRatio": "23.66%"
-          },
-          {
-            "date": "20261211",
-            "foreigner": -208035,
-            "institution": 224975,
-            "individual": -15263,
-            "foreignRatio": "23.71%"
-          }
-        ],
-        "sum5d": {
-          "foreigner": 159248,
-          "institution": 550528
-        },
-        "sum10d": {
-          "foreigner": -154258,
-          "institution": 741718
         }
       },
       "consensus": null

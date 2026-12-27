@@ -1,22 +1,23 @@
 {
-  "updatedAt": "2026-12-27T09:13:30.126Z",
+  "updatedAt": "2026-12-27T16:31:49.420Z",
   "count": 40,
   "stats": {
-    "today": 5,
+    "today": 4,
     "yesterday": 4,
-    "weekAvg": 3.4,
-    "sources": 26,
+    "weekAvg": 3,
+    "sources": 28,
     "heat": "warm"
   },
   "items": [
     {
-      "s": "전자신문",
-      "t": "[인사이트] 이준혁 KPST 대표 “AI 거버넌스 추론 엔진에 내장…보안·성능·기억 영속성 확보”",
-      "d": "“인공지능(AI) 거버넌스에 필요한 신원 확인과 보안 감시를 엔진에서 직접 하면서 성능과 기억의 영속성까지 함께 지킬 수 있습니다.” 이준혁 한국플랫폼서비스기술(KPST) 대표는 생성형 AI와 AI 에이전트가 기업 업무 시스템에 확산하면서 AI 인프라 경쟁 기준이 달라지고 있다고 강조했다. 모델 실행 속도와 함께 누가 어떤 데이터와 모델에 접근하는지, AI의 행동을 어떻게 통제하고 기록하는지가 중요해졌다는 것이다. KPST는 AI 거버넌스 기능",
-      "u": "https://www.etnews.com/20261227000063",
-      "m": "12. 27. AM 07:00",
-      "ts": 1798354800000,
-      "fullText": "전국 [인사이트] 이준혁 KPST 대표 “AI 거버넌스 추론 엔진에 내장…보안·성능·기억 영속성 확보” 발행일 : 2026-12-27 16:00 전자신문을 선호 매체로 추가 공유하기 페이스북 X(트위터) X(트위터) --> 메일 URL 복사 글자크기 설정 가 작게 가 보통 가 크게 이준혁 한국플랫폼서비스기술(KPST) 대표 “인공지능(AI) 거버넌스에 필요한 신원 확인과 보안 감시를 엔진에서 직접 하면서 성능과 기억의 영속성까지 함께 지킬 수 있습니다.” 이준혁 한국플랫폼서비스기술(KPST) 대표는 생성형 AI와 AI 에이전트가 기업 업무 시스템에 확산하면서 AI 인프라 경쟁 기준이 달라지고 있다고 강조했다. 모델 실행 속도와 함께 누가 어떤 데이터와 모델에 접근하는지, AI의 행동을 어떻게 통제하고 기록하는지가 중요해졌다는 것이다. KPST는 AI 거버넌스 기능을 추론 엔진에 내장한 서빙 엔진 'QML-engine'을 개발하고 12월 깃허브에 소스 코드를 공개했다. QML-engine은 그래픽처리장치(GPU)에서 대규모언어모델(LLM)을 실행하는 추론 엔진이다. 오픈AI 호환 API를 제공하며 이미지 이해(VLM), 로봇 제어(VLA), 영상·이미지·음악 생성 모델도 지원한다. 기존 추론 엔진은 사용자와 세션 식별, 권한 관리 등을 애플리케이션이나 별도 시스템에 의존하는 경우가 많다. QML-engine은 서버에서 대화 세션을 관리하고 이를 사용자 신원과 권한 정책에 연결한다. 이 대표는 “AI 에이전트가 외부 도구까지 실행하는 환경에서는 보안과 권한 통제를 애플리케이션에만 맡겨서는 안 된다”며 “엔진이 직접 신원을 확인하고 데이터 접근과 도구 실행을 통제해야 한다”고 강조했다. QML-engine은 신원 확인, 접근 권한, 사용 정책, 감사 기록, 데이터 수명주기 관리 등 5대 거버넌스 기능을 제공한다. 기관·사용자·에이전트·세션의 4단계 신원 체계를 적용하고 기관별로 모델과 도구 사용 권한을 구분한다. 외부 도구 호출에는 사전 승인과 1회용 권한 토큰을 적용한다. AES-256-GCM 세션 암호화와 HSM 기반 키 관리, 삭제 시 암호화 키를 파기하는 기능도 갖췄다. KPST 자체 측정 결과 QML-engine은 B200에서 Qwen4-35B-A3B 모델을 64명이 동시에 사용할 때 초당 5727토큰을 처리했다. 같은 조건에서 vLLM이 처리한 초당 5984토큰의 약 96% 수준이다. DeepSeek-V4.1-Flash 모델은 B200 2장에서 토큰당 1.80밀리초로 vLLM과 유사한 성능을 기록했다. KPST의 장기 대화 시험에서는 2만턴에 걸쳐 미리 설정한 정보 500개를 모두 정확하게 회상했고 3만2000토큰 규모 세션을 B200에서 58~130밀리초에 복원했다. KPST는 공공·국방·금융 시장을 우선 공략한다. 이 대표는 “외부로 데이터를 보내기 어려운 기관을 대상으로 내부망에서 AI를 운영할 수 있는 온프레미스 환경을 제공할 계획”이라며 “이후 제조업의 AI 에이전트와 업무 자동화, 여러 기관이 GPU를 공유하는 데이터센터 GPUaaS 시장으로 영역을 넓혀 나가겠다”고 밝혔다. 해외에서는 오픈소스로 개발자 생태계를 확보하고 기업에 상용 라이선스와 기술 지원을 제공할 방침이다. 이 대표는 “해외 기업과 기술검증(PoC)을 진행하고 현지 파트너와 협력해 시장에 진입, 2027년 QML-engine 1.0 정식 출시와 첫 해외 유상 계약이 목표”라고 말했다. 양승민 기자 sm104y@etnews.com 人사이트"
+      "s": "부산파이낸셜뉴스",
+      "t": "AI 에이전트 확산에도… 국가 승인 통계 7종 중 활용·관리 실태 조사 '0' [AI 에이전트 시대, 기로에 선 플랫폼 (하)]",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4enJOczFLQ0ptVmlVblo2eXA1QjFqNC1VQjJ3b0ZfQ0pBT1BkN29kd1dyS2otd1pPTHRVWTBxUEpXbFdqajluVEpUX3pVN3JvRXBhb2JIMVdZYXh1?oc=5",
+      "m": "12. 27. AM 09:18",
+      "ts": 1798363080000,
+      "_policy": true,
+      "fullText": "Google News"
     },
     {
       "s": "파이낸셜뉴스",
@@ -27,15 +28,6 @@
       "ts": 1798350531000,
       "_policy": true,
       "fullText": "Google News"
-    },
-    {
-      "s": "동아일보",
-      "t": "영상통화로 얼굴 훔친 北해커들…가상자산 4억달러 털어갔다",
-      "d": "북한 해커 조직이 인공지능(AI) 기술을 사용해 피해자의 얼굴 영상을 확보하고, 이를 범죄에 활용하고 있는 것으로 드러났다. 미국 연방수사국(FBI)은 이 수법을 ‘페이스스틸러(FaceStealer·얼굴 도둑)’ 로 명명하고 이 수법을 통해 4억 달러 이상의 암호화폐가 도난당했다고 밝혔다.월스트리트저널(WSJ)은 25일(현지 시간) 북한 해커 조직의 1년 치 검색 데이터를 분석한 결과, 이들이 1400명 이상의 피해자로부터 얼굴 영상과 개인 정보, 암호화폐 및 각종 파일 등을 탈취한 것으로 확인됐다고 보도했다. 해커 조직은 구글 제미나이, 챗GPT, 클로드, 그록 등 다양한 AI 도구를 광범위하게 사용했다. 해커는 우선 피해자의 지인인 것처럼 가장해 채팅창으로 연락을 취하고, 영상통화를 유도한다. 통화에 응",
-      "u": "https://www.donga.com/news/Inter/article/all/20261227/135270598/1",
-      "m": "12. 27. AM 04:45",
-      "ts": 1798346700000,
-      "fullText": "최지선 기자 구독"
     },
     {
       "s": "재경일보",
@@ -155,15 +147,6 @@
       "fullText": "Google News"
     },
     {
-      "s": "한경 IT",
-      "t": "AI 셜로킹 공포…\"오픈AI가 제품 다 죽였다\"",
-      "d": "",
-      "u": "https://www.hankyung.com/article/2026122387641",
-      "m": "12. 23. AM 08:37",
-      "ts": 1798015028000,
-      "fullText": "테크 한경 PREMIUM9 AI를 넘어서는 성공투자 구독하기 AI 추천 뉴스 AI 추천 뉴스 팝업 닫기 AI 셜로킹 공포…\"오픈AI가 제품 다 죽였다\" 입력 2026.12.23 17:37 수정 2026.12.24 01:41 지면 A14 뉴스 스크랩 뉴스 스크랩 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 댓글 댓글 광고 없이 보기 광고 없이 보기 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 기사 공유 공유 글자크기 조절 글자크기 프린트 프린트 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 김인엽 기자 구독하기 --> 구글 검색 선호 출처로 추가 Google 검색에서 한국경제 기사를 더 자주 볼 수 있습니다. 범용 AI가 성능 끌어올리면서 스타트업들 사업 기반 '흔들' &ldquo;말도 안돼. 엄청 빠르네.&rdquo; 지난 14일(현지시간) 한 방에 모여 오픈AI의 신제품 발표를 지켜보던 미국 인공지능(AI) 스타트업 보이스OS 공동창업자들 사이에서 허탈한 웃음이 터져 나왔다. 오픈AI가 이날 공개한 컴퓨터조작 AI &lsquo;스카이다이브&rsquo;가 자신들이 개발한 제품과 흡사해서다. 스카이다이브 출시 직후 보이스OS에는 창사 이래 가장 많은 구독 해지 신청이 몰렸다. 이틀 뒤 보이스OS는 소셜미디어에 &ldquo;우리는 수년간 사람과 대화할 수 있는 컴퓨터를 만들기 위해 노력해왔다&rdquo;며 &ldquo;오픈AI가 방금 우리 스타트업을 죽였다&rdquo;고 썼다. &lsquo;AI 셜로킹(Sherlocking)&rsquo; 공포가 실리콘밸리에서 확산하고 있다. 셜로킹은 거대 플랫폼 기업이 외부 개발사가 만든 애플리케이션의 핵심 기능을 자사 운영체제(OS)나 서비스에 기본 탑재해 해당 업체의 사업 기반을 뒤흔드는 현상이다. 2002년 애플이 29달러짜리 검색 프로그램 &lsquo;왓슨&rsquo;과 유사한 기능을 자사 검색 서비스 &lsquo;셜록3&rsquo;에 탑재한 데서 유래했다. AI로 웹사이트를 제작해주는 스타트업 로키빌드도 셜로킹의 직격탄을 맞았다. 지난 4월 앤트로픽이 디자인 제작 AI &lsquo;클로드 디자인&rsquo;을 공개하면서다. 로키빌드가 첫 기업 고객과 계약을 맺은 지 불과 2주 만이었다. 주말 동안 클로드 디자인을 써본 기업 고객은 잇달아 계약 해지를 통보했다. AI 시대 셜로킹은 과거와 근본적인 차이가 있다. AI 기업이 특정 시장에 진출할 의도가 없어도 발생할 수 있다는 점이다. 과거 애플이 왓슨의 기능을 흡수하려면 해당 기능을 직접 개발해 OS에 적용해야 했다. 반면 오픈AI와 앤트로픽은 범용 AI의 성능을 끌어올리는 것만으로도 수많은 스타트업의 사업 기반을 흔들 수 있다. AI의 추론 능력을 높이면 법률&middot;회계 서비스가, 시각 정보를 이해하는 능력을 높이면 디자인&middot;영상 분석 서비스가 동시에 대체 위협에 놓이는 식이다. 실리콘밸리에서 전자상거래용 AI에이전트를 개발하는 한 스타트업 관계자는 &ldquo;소상공인들이 챗GPT나 클로드를 직접 쓰는 경우가 눈에 띄게 많아졌다&rdquo;며 &ldquo;AI 모델 위에서 제품을 만드는 회사들이 AI 발전의 파도에 휩쓸리고 있다&rdquo;고 전했다. 벤처투자업계에선 오픈AI와 앤트로픽이 진출하기 어려운 영역을 찾는 게 주요 투자 기준으로 떠올랐다. 현지 한 벤처캐피털(VC) 관계자는 &ldquo;최근 스타트업들의 최대 화두는 &lsquo;오픈AI와 앤트로픽 피하기&rsquo;&rdquo;라고 말했다. 실리콘밸리=김인엽 특파원 inside@hankyung.com 좋아요 싫어요 후속기사 원해요 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. ⓒ 한경닷컴, 무단전재 및 재배포 금지 한국경제 구독신청 한경 프리미엄9 구독신청 김인엽 특파원 한국경제신문 실리콘밸리 김인엽 특파원입니다. 정치부, 국제부를 거쳐 테크앤사이언스부에 있습니다. 현재 실리콘밸리 빅테크와 스타트업, 캘리포니아에서 일어나는 흥미로운 일들을 취재하고 있습니다. ADVERTI"
-    },
-    {
       "s": "전자신문",
       "t": "“AI 에이전트, 개발보다 운영이 경쟁력”...'AgentOps 2027' 1월 14일 온라인 생중계",
       "d": "",
@@ -190,16 +173,6 @@
       "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85XzhoRW9aZklrRlJVWFpzaXpDTmNQQ1hUYXIxRC0yS29qdW5SNk1SMWpHYjJBZlRiQTI3ZEVhWHNoTC1FRVVOYkEzYXYxVU15X0g0SV9n?oc=5",
       "m": "12. 22. AM 05:28",
       "ts": 1797917280000,
-      "_policy": true,
-      "fullText": "Google News"
-    },
-    {
-      "s": "데일리시큐",
-      "t": "세일포인트 “2027년 통제되지 않은 AI 에이전트, 수십억 달러 규모 공급망 붕괴 초래할 수도”",
-      "d": "",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40RS0yejZIZDJURDJXY2xzbEEyTXZyUHBjVkVYSDRKaXl2ckZwNWRDV2M1U19vT2wxX0Y3QVEycW1pelUyWXNxb0o4Yk5mdUZtT0F3bWg4RmNYWlFOdVVaVU12a1NTMVBDcl9kRA?oc=5",
-      "m": "12. 22. AM 02:39",
-      "ts": 1797907148000,
       "_policy": true,
       "fullText": "Google News"
     },
@@ -243,16 +216,6 @@
       "fullText": "Google News"
     },
     {
-      "s": "IPDaily",
-      "t": "키프리스(KIPRIS)에 ‘AI 에이전트’ 탑재한… ‘Easy 특허정보 Agent’ 개통",
-      "d": "",
-      "u": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxORS1KQnBLc0JFeHdKRnBKcFBiMFctNkRLMjczYTZTZWM0RkhpbnE1N3JDdFNJX0VFX0hiWDhQbi1tN1lodFB3cDN2RV9qeUlJRDg5bm9ZNmNVSEpBODNHR2M3Ump2c19TQ1RrTnFGSDR1bzl3S3RKQ001S05tblZkTnRDX2tTdGF2QnJDUnVoZlRPM3FNd0lPNlhyVGVkVzgxZG44TUdfSmZfTWV1UG5QMzI0d1NKeW82Ry1DUEhNbGJobzZuT1Zwb01pWk91dWNHdnZldndhY1p1Y0dZdTJfRV9ITVpVd2xlV0xVNi1jWVB4N0FpcE5TMWVQeUM5Nm9XTXYyYlNDQ2VfZmI0QnR4V3dWYTZmVUFnaGVJdURURWNYdTctbzJGSFgzYnNsSWZpaExEa3psci0wMFpOdF9TYldRLU45ZFBpTVlYNURWQTRyUDZpeVY3aHozbw?oc=5",
-      "m": "12. 20. AM 12:41",
-      "ts": 1797727268000,
-      "_policy": true,
-      "fullText": "Google News"
-    },
-    {
       "s": "디지털데일리",
       "t": "[2026결산/AI정책] ‘모두의 AI’로 국민 1인 1에이전트 시대 열었다",
       "d": "",
@@ -278,7 +241,17 @@
       "u": "https://www.today.com/video/monica-barbaro-talks-artificial-taking-cast-on-tour-of-hometown-275439685961",
       "m": "12. 17. PM 02:40",
       "ts": 1797518427000,
-      "fullText": "TODAY Fan Fest is Coming to NYC! How to Get Tickets IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Shop the Show Gifts We Love Deals and Sales Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Women&#39;s Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life Monica Barbaro Talks ‘Artificial,’ Taking Cast on Tour of Hometown Dec. 17, 2026 04:18 UP NEXT See TODAY Fan Play ‘Suddenly Santa’ for a Tropical Vacation 03:16 Jesse Tyler Ferguson on Fatherhood, &#x27;Modern Family&#x27; Group Chat 09:26 Co-hosts of the 3rd Hour of TODAY Exchange Secret Santa Gifts 03:54 See the P"
+      "fullText": "TODAY Fan Fest is Coming to NYC! How to Get Tickets IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Shop the Show Gifts We Love Deals and Sales Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Women&#39;s Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life Monica Barbaro Talks ‘Artificial,’ Taking Cast on Tour of Hometown Dec. 17, 2026 04:18 UP NEXT Highs and Lows of 2026: FIFA Visitors, Bad Bunny, More 05:05 Look Back at Willie Geist’s Sunday Sitdowns of 2026 11:26 See TODAY Fan Play ‘Suddenly Santa’ for a Tropical Vacation 03:16 Jesse Tyler Ferguson on Fatherhood, &"
+    },
+    {
+      "s": "뉴스1",
+      "t": "AI 에이전트의 플랫폼 접근 어디까지…정부 \"규제보다 자율협력\"",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UaEtWemQzcjA2UVg2c2I0UFNOeXRicDlpN2V0SDFLWXdKRFRzV0tNeHR6RVVObmZ6ck5wazAzeXR1dXp3SHo3V0JVeEllTkZlN0dNZHhBNGJpSUdNOV9NeGpWcGJjSU1W?oc=5",
+      "m": "12. 17. AM 08:00",
+      "ts": 1797494400000,
+      "_policy": true,
+      "fullText": "Google News"
     },
     {
       "s": "뉴스1",
@@ -295,16 +268,6 @@
       "t": "피클이 쏘아올린 AI 에이전트 접근권 논쟁…정부 \"경쟁 배제 수단은 안 돼\"",
       "d": "",
       "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5seVBhOG1LejRqUkFBYmVnVUVFWFNFOGJBbkdzaTFyRU5hWHhEMnp0NC1uXzJwTjdsUVc1LVZ3MmJWbURMbFlOaGZpRk5DcDl1REVUOWg0SUpDZ3lXaXpXYtIBeEFVX3lxTE9uNXZrTEotbmpTY1VPaDJHYXhGRzI4eHdIYXdwbm1MYTAtQ082NzdaQTFscG5ja0w5R0xSUURlOE0yS0tzamJfNlg0cmdqR2hYNDBmT19GR2hsYnkzUWlrM2hMaHpKTG1qSDdpRlJEQ1pyQThzT2VWTg?oc=5",
-      "m": "12. 17. AM 08:00",
-      "ts": 1797494400000,
-      "_policy": true,
-      "fullText": "Google News"
-    },
-    {
-      "s": "뉴스1",
-      "t": "AI 에이전트의 플랫폼 접근 어디까지…정부 \"규제보다 자율협력\"",
-      "d": "",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UaEtWemQzcjA2UVg2c2I0UFNOeXRicDlpN2V0SDFLWXdKRFRzV0tNeHR6RVVObmZ6ck5wazAzeXR1dXp3SHo3V0JVeEllTkZlN0dNZHhBNGJpSUdNOV9NeGpWcGJjSU1W?oc=5",
       "m": "12. 17. AM 08:00",
       "ts": 1797494400000,
       "_policy": true,
@@ -338,6 +301,16 @@
       "m": "12. 16. PM 12:56",
       "ts": 1797425807000,
       "fullText": "TODAY Fan Fest is Coming to NYC! How to Get Tickets IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Shop the Show Gifts We Love Deals and Sales Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Women&#39;s Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life Four States Sue AI Giants to Stop Development of High-Risk Models Dec. 16, 2026 02:50 UP NEXT Is It Too Soon to Spend Christmas With My Partner’s Family? 03:50 Jalen Brunson Talks Family, Work Ethic, How He Handles Pressure 04:24 See TODAY Anchors Exchange Secret Santa Gifts 03:50 Look Back on How TODAY Has Marked C"
+    },
+    {
+      "s": "여성경제신문",
+      "t": "[법안돋보기] \"AI야, 예약하고 결제해 줘\"···네이버·카카오 규제 완화 추진",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VTWNfa3dLQ3dtWXFXMmZSZFczM1lxZ09tYTg1a1RKN1JROEp2UE5MMUM4bW5heVlldGtTVmNWcXJYU3kwRVMwdkg5ODd4dURFbU5wYUtJREN5cFdfMVlMRDVjelhqZXg5SjlRZUdUWExNMEE?oc=5",
+      "m": "12. 16. PM 12:54",
+      "ts": 1797425643000,
+      "_policy": true,
+      "fullText": "Google News"
     },
     {
       "s": "CNBC Tech",
@@ -389,12 +362,41 @@
       "fullText": "Google News"
     },
     {
-      "s": "디지털데일리",
-      "t": "“AI에이전트 시대, 인터넷은행 비대면·자동화 영업 규제 손봐야”",
+      "s": "NVIDIA공식",
+      "t": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "d": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots [&#8230;]",
+      "u": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "m": "12. 14. PM 05:00",
+      "ts": 1797267657000,
+      "fullText": "What Should Companies Invest in When AI Models Keep Getting Better? As models keep improving, the lasting advantage comes from continuously specializing open models on company data, tasks and workflows. December 14, 2026 by Joey Conway 0 Comments Share Share This Article X Facebook LinkedIn Copy link Link copied! Your browser doesn't support HTML5 video. Here is a link to the video instead. Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots to scalable AI agents. Models improve every few months, giving product teams a better foundation to build with. Putting a stronger model to work, however, depends on how well it’s adapted to a company’s own data, tasks and workflows. That’s why, as models grow more complex and keep evolving, a company’s knowledge, evaluations and workflows become its most valuable assets for post-training an open model to improve accuracy and lower costs. Those assets grow richer as models change, and open models let companies put them to work with more control over capability, costs, model risks and deployment. Shape Intelligence Around the Business Enterprise agents already work as systems of models : One plans a task, another reads a document or image, and another carries out a familiar action across company tools. The best model for each job is the one tuned to do that job well. Frontier models are strongest on difficult reasoning tasks. Open models excel at frequent, well-defined tasks by providing the ability to be adapted to any workflow. Many agents pair the two. The choice comes down to quality, cost and speed for each task. Open models give businesses flexibility on where a model runs, where data’s processed, how it’s adapted and when a "
+    },
+    {
+      "s": "서울경제TV",
+      "t": "[기획] “AI 비서인데요”…AI 에이전트, 법적 대리 권한 어디까지",
       "d": "",
-      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yYUN6SlFnXzZrMTRISVFid0ItdzRIcFQwNkVVYUZmdU5QM2xGT3lkU2ZMV1F4QWZNQ0NzbGg4dHY4XzBWdGgtemlmbG9RRG44Y09YdDBEZ19hbUpOQXJrMFpn?oc=5",
-      "m": "12. 15. AM 02:03",
-      "ts": 1797300235000,
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yY3RGU2xRRXZEbEg5YWhJcUlOQ3VSNFpwelN5Slozam1RczVvWWIwd2N1dlRWcXBmb29xcmFkUlVTa3ZsSVd1aWFfM1JTbU1HZHBPMEdrTW9SRGJBRVI0RDUzejU?oc=5",
+      "m": "12. 14. AM 08:00",
+      "ts": 1797235200000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "지디넷코리아",
+      "t": "[기고] AI 에이전트에 믿고 맡기려면 보상이 분명해야",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zQ1BaQ1RSQ2NtaXFhWVRUckF3VjY5Z2pzZlhmdXJXcndQYkN6VWtYdGZKemI0QWdnLWREQTVEWU81SjloWGhjRnlSZGNGV3ZUcWViNWNB?oc=5",
+      "m": "12. 14. AM 08:00",
+      "ts": 1797235200000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "법률신문",
+      "t": "AI agent와 통신사업의 변화 - 연결서비스에서 AI agent의 신뢰 인프라로",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IclhJYVlpTE5wYkhWTkFrdlZqMWhnODJ3bmFCMzNBMndUS3Zhbjh3SExlY1VtRXlmSzIzeVMyUTVEQkFnV1MwaEtzVWNsbTFkQk9mMDBQQ2x4LTNhYXNyN3Z5b3ZheE5Oa3VVQkd30gFyQVVfeXFMUEtYbVhSOEhYblh5bVVadHVxUWxrU2pGYkdEUEdMS2J5aXlZNmZnOUFvZjlQcE02cS0tbVd5WTk4NkF0RzBDOS14dTlWczdrWFpqc0JIR0cxS05IOTU2aEF5dlJZdDVUeWFWSl9tLWx0blRR?oc=5",
+      "m": "12. 14. AM 06:40",
+      "ts": 1797230445000,
       "_policy": true,
       "fullText": "Google News"
     }

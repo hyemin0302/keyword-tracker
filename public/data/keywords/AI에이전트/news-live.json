@@ -1,14 +1,62 @@
 {
-  "updatedAt": "2026-12-27T02:16:13.707Z",
-  "count": 10,
+  "updatedAt": "2026-12-27T09:13:30.126Z",
+  "count": 40,
   "stats": {
-    "today": 0,
-    "yesterday": 1,
-    "weekAvg": 0.3,
-    "sources": 4,
-    "heat": "cold"
+    "today": 5,
+    "yesterday": 4,
+    "weekAvg": 3.4,
+    "sources": 26,
+    "heat": "warm"
   },
   "items": [
+    {
+      "s": "전자신문",
+      "t": "[인사이트] 이준혁 KPST 대표 “AI 거버넌스 추론 엔진에 내장…보안·성능·기억 영속성 확보”",
+      "d": "“인공지능(AI) 거버넌스에 필요한 신원 확인과 보안 감시를 엔진에서 직접 하면서 성능과 기억의 영속성까지 함께 지킬 수 있습니다.” 이준혁 한국플랫폼서비스기술(KPST) 대표는 생성형 AI와 AI 에이전트가 기업 업무 시스템에 확산하면서 AI 인프라 경쟁 기준이 달라지고 있다고 강조했다. 모델 실행 속도와 함께 누가 어떤 데이터와 모델에 접근하는지, AI의 행동을 어떻게 통제하고 기록하는지가 중요해졌다는 것이다. KPST는 AI 거버넌스 기능",
+      "u": "https://www.etnews.com/20261227000063",
+      "m": "12. 27. AM 07:00",
+      "ts": 1798354800000,
+      "fullText": "전국 [인사이트] 이준혁 KPST 대표 “AI 거버넌스 추론 엔진에 내장…보안·성능·기억 영속성 확보” 발행일 : 2026-12-27 16:00 전자신문을 선호 매체로 추가 공유하기 페이스북 X(트위터) X(트위터) --> 메일 URL 복사 글자크기 설정 가 작게 가 보통 가 크게 이준혁 한국플랫폼서비스기술(KPST) 대표 “인공지능(AI) 거버넌스에 필요한 신원 확인과 보안 감시를 엔진에서 직접 하면서 성능과 기억의 영속성까지 함께 지킬 수 있습니다.” 이준혁 한국플랫폼서비스기술(KPST) 대표는 생성형 AI와 AI 에이전트가 기업 업무 시스템에 확산하면서 AI 인프라 경쟁 기준이 달라지고 있다고 강조했다. 모델 실행 속도와 함께 누가 어떤 데이터와 모델에 접근하는지, AI의 행동을 어떻게 통제하고 기록하는지가 중요해졌다는 것이다. KPST는 AI 거버넌스 기능을 추론 엔진에 내장한 서빙 엔진 'QML-engine'을 개발하고 12월 깃허브에 소스 코드를 공개했다. QML-engine은 그래픽처리장치(GPU)에서 대규모언어모델(LLM)을 실행하는 추론 엔진이다. 오픈AI 호환 API를 제공하며 이미지 이해(VLM), 로봇 제어(VLA), 영상·이미지·음악 생성 모델도 지원한다. 기존 추론 엔진은 사용자와 세션 식별, 권한 관리 등을 애플리케이션이나 별도 시스템에 의존하는 경우가 많다. QML-engine은 서버에서 대화 세션을 관리하고 이를 사용자 신원과 권한 정책에 연결한다. 이 대표는 “AI 에이전트가 외부 도구까지 실행하는 환경에서는 보안과 권한 통제를 애플리케이션에만 맡겨서는 안 된다”며 “엔진이 직접 신원을 확인하고 데이터 접근과 도구 실행을 통제해야 한다”고 강조했다. QML-engine은 신원 확인, 접근 권한, 사용 정책, 감사 기록, 데이터 수명주기 관리 등 5대 거버넌스 기능을 제공한다. 기관·사용자·에이전트·세션의 4단계 신원 체계를 적용하고 기관별로 모델과 도구 사용 권한을 구분한다. 외부 도구 호출에는 사전 승인과 1회용 권한 토큰을 적용한다. AES-256-GCM 세션 암호화와 HSM 기반 키 관리, 삭제 시 암호화 키를 파기하는 기능도 갖췄다. KPST 자체 측정 결과 QML-engine은 B200에서 Qwen4-35B-A3B 모델을 64명이 동시에 사용할 때 초당 5727토큰을 처리했다. 같은 조건에서 vLLM이 처리한 초당 5984토큰의 약 96% 수준이다. DeepSeek-V4.1-Flash 모델은 B200 2장에서 토큰당 1.80밀리초로 vLLM과 유사한 성능을 기록했다. KPST의 장기 대화 시험에서는 2만턴에 걸쳐 미리 설정한 정보 500개를 모두 정확하게 회상했고 3만2000토큰 규모 세션을 B200에서 58~130밀리초에 복원했다. KPST는 공공·국방·금융 시장을 우선 공략한다. 이 대표는 “외부로 데이터를 보내기 어려운 기관을 대상으로 내부망에서 AI를 운영할 수 있는 온프레미스 환경을 제공할 계획”이라며 “이후 제조업의 AI 에이전트와 업무 자동화, 여러 기관이 GPU를 공유하는 데이터센터 GPUaaS 시장으로 영역을 넓혀 나가겠다”고 밝혔다. 해외에서는 오픈소스로 개발자 생태계를 확보하고 기업에 상용 라이선스와 기술 지원을 제공할 방침이다. 이 대표는 “해외 기업과 기술검증(PoC)을 진행하고 현지 파트너와 협력해 시장에 진입, 2027년 QML-engine 1.0 정식 출시와 첫 해외 유상 계약이 목표”라고 말했다. 양승민 기자 sm104y@etnews.com 人사이트"
+    },
+    {
+      "s": "파이낸셜뉴스",
+      "t": "AI에이전트는 늘어나는데 국가차원 활용·관리실태 파악도 안된다",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HZlZENUlSTnVmTXJyWXVZVmEwTzZ5X2NqVldZNkhsLWZXR1pSUDRRcWV2Y2xUa2pYVEhYWFdCV1VTQ1VzUEpDRDhlYlNJMWt3UVplbXB2SkZudw?oc=5",
+      "m": "12. 27. AM 05:48",
+      "ts": 1798350531000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "동아일보",
+      "t": "영상통화로 얼굴 훔친 北해커들…가상자산 4억달러 털어갔다",
+      "d": "북한 해커 조직이 인공지능(AI) 기술을 사용해 피해자의 얼굴 영상을 확보하고, 이를 범죄에 활용하고 있는 것으로 드러났다. 미국 연방수사국(FBI)은 이 수법을 ‘페이스스틸러(FaceStealer·얼굴 도둑)’ 로 명명하고 이 수법을 통해 4억 달러 이상의 암호화폐가 도난당했다고 밝혔다.월스트리트저널(WSJ)은 25일(현지 시간) 북한 해커 조직의 1년 치 검색 데이터를 분석한 결과, 이들이 1400명 이상의 피해자로부터 얼굴 영상과 개인 정보, 암호화폐 및 각종 파일 등을 탈취한 것으로 확인됐다고 보도했다. 해커 조직은 구글 제미나이, 챗GPT, 클로드, 그록 등 다양한 AI 도구를 광범위하게 사용했다. 해커는 우선 피해자의 지인인 것처럼 가장해 채팅창으로 연락을 취하고, 영상통화를 유도한다. 통화에 응",
+      "u": "https://www.donga.com/news/Inter/article/all/20261227/135270598/1",
+      "m": "12. 27. AM 04:45",
+      "ts": 1798346700000,
+      "fullText": "최지선 기자 구독"
+    },
+    {
+      "s": "재경일보",
+      "t": "청와대 AI수석 이해민, AI 에이전트 대책 조정",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LMnZHcnN5RlRLWFNmNTY4LXhkN0JFZ0dGX0cyNXYybkFQTG9qZWdGSUE4ZGgyRjJrdzNsb2hod2JfV2g2LUttbllFTQ?oc=5",
+      "m": "12. 27. AM 01:52",
+      "ts": 1798336334000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "지디넷코리아",
+      "t": "에이전트·커머스로 맞붙는 네이버·카카오…청소년 SNS 규제도 탄력",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUWmFyY0JMWlJ2Q1BlUXBTaG5Kb3F6S0VUcjZEcWJoN3RQQXJkUWFnUEotY05QNEU3Tnd3LUpLeHNYcTBqT1BXN211cW9HWmtLcXNLTzR3?oc=5",
+      "m": "12. 27. AM 12:19",
+      "ts": 1798330773000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
     {
       "s": "연합뉴스",
       "t": "CU, 챗GPT·클로드 등 AI 연동…상품 추천부터 재고 조회까지",
@@ -19,6 +67,163 @@
       "fullText": "CU, 챗GPT·클로드 등서 '포켓CU MCP' 운영 취향·예산 맞춤 추천, 점포별 재고 조회 지원 AI 추천상품 포켓CU 앱 연결해 구매 가능 인공지능이 자동으로 줄인 '세 줄 요약' 기술을 사용합니다. 전체 내용을 이해하기 위해서는 기사 본문과 함께 읽어야 합니다."
     },
     {
+      "s": "IT조선",
+      "t": "[AI 대격변 2026] AI 해킹 기승에 보안 AI 맞불…정책은 ‘징벌’ 치우쳐",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnN2lOMjBpQTBJMzhyeVVjTi1Ca1dIcU1OU041aTRjU1BxZ3hUZzhhOTVOZjBnb3FXYm52QXRkcGJmd1RPaHpzU1dHYldoQlhzczZRNERsRGlmRUJ1bDBPOU9abzBXcFp1OVhta2p0cFjSAXRBVV95cUxOYkxqblUtWVUyNzE1Mm1GSjNqX1U0Vy1BVG9NSlZqRmhRQjN3LWQwa1NPVWo1TDlHOVBCVExYelBobEVQc0xUOUIxTzkyeThVUVotMXp5eDdhektxbFNDRGZKSEdEVmgyYnRVcTJLczRZSzE2Xw?oc=5",
+      "m": "12. 26. PM 09:00",
+      "ts": 1798318800000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "데일리시큐",
+      "t": "2027년 AI 보안 8대 전망…‘AI 에이전트의 접근 권한’이 기업 보안 최대 과제로",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByU0pmN1dnN0VpOWszMEtuSTZHZEJWNFVBR2VPb1QtaXVadWFDMG4yU1VUTU5kc1ZpVzFjS1pDZkp4Q3JVaGczVFcxWi1WNGpCN2QxMXhJZ1FLNlJQUDNwcEd5cmY1U0RUa3pwMg?oc=5",
+      "m": "12. 26. PM 01:16",
+      "ts": 1798290960000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "한국공공정책신문",
+      "t": "‘AI 에이전트엔 신원·권한 철회·인간 확인’…인도, 26개 질문 규제 초안",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE10WEVWWWkxZVR6QTczelVublVUQnUtTDYyeTNGcF9lU0V6V0ktWHFBTGEwWm93RmFPUS1rdHNoaUtMUUE?oc=5",
+      "m": "12. 26. AM 05:39",
+      "ts": 1798263550000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "한경 IT",
+      "t": "애플 출신 디자이너가 만든 오픈AI 첫 기기 한국서 만나나",
+      "d": "",
+      "u": "https://www.hankyung.com/article/2026122519507",
+      "m": "12. 25. AM 01:35",
+      "ts": 1798162559000,
+      "fullText": "트렌드 한경 PREMIUM9 AI를 넘어서는 성공투자 구독하기 AI 추천 뉴스 AI 추천 뉴스 팝업 닫기 애플 출신 디자이너가 만든 오픈AI 첫 기기 한국서 만나나 입력 2026.12.25 10:35 수정 2026.12.25 10:35 뉴스 스크랩 뉴스 스크랩 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 댓글 댓글 광고 없이 보기 광고 없이 보기 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 기사 공유 공유 글자크기 조절 글자크기 프린트 프린트 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 오정민 기자 구독하기 --> 구글 검색 선호 출처로 추가 Google 검색에서 한국경제 기사를 더 자주 볼 수 있습니다. 챗GPT 개발사 오픈AI 한국서 마케팅 인력 채용 AP연합뉴스 생성형 인공지능(AI) 챗GPT 개발사 오픈AI가 하드웨어 기기 출시를 앞두고 오프라인 유통망 구축에 나서고 있다. 한국과 일본에서도 하드웨어 마케팅 인력 확보에 나서 제품 출시를 위한 준비로 비친다. 오픈AI의 첫 하드웨어는 애플 출신 디자이너 조니 아이브가 개발을 주도한 도넛 형태의 스마트 스피커로 알려졌다. 24일(현지시간) 미국 경제매체 비즈니스인사이더(BI)에 따르면 오픈AI는 미국 샌프란시스코 본사에서 근무할 오프라인 유통 전략 책임자 &#39;채널 리드&#39;와 매장 상품 전시 담당자 &#39;비주얼 머천다이저&#39; 채용 공고를 냈다. 직무별 보수는 각각 최대 42만3000달러(약 5억6000만원), 31만8000달러(약 4억3000만원)이고, 지분 보상은 별도다. 소비자가 매장에서 제품의 특성을 이해하고 직접 체험할 수 있도록 전시 환경을 조성하는 업무 등이 포함됐다. 오픈AI의 첫 하드웨어는 화면 없는 도넛 모양 스마트 스피커로 디자이너 조니 아이브 전 애플 최고디자인책임자(CDO)가 개발을 주도한 것으로 알려졌다. 조니 아이브는 애플에서 30년 가까이 일하며 아이폰, 맥북 등의 제품을 디자인했다. 오픈AI는 지난해 아이브가 설립한 하드웨어 업체 io 프로덕츠를 약 65억달러(약 8조7000억원)에 인수했다. 앞서 블룸버그통신은 이 스마트 스피커가 카메라와 센서, 움직이는 부품 등을 갖출 것이라고 보도했다. 예상 판매 가격은 300~400달러(약 40만~53만원)다. 제품 출시 시점은 이르면 내년 3~4월로 예상된다. 한국과 일본 시장을 겨냥한 인력 채용도 진행 중이다. 오픈AI는 서울과 도쿄에서 근무할 하드웨어 제품 마케팅 담당자를 모집하고 있다. 서울 근무자는 국내 고객층 설정과 제품 가치 전달 방안 마련, 출시 전략 수립 등을 맡게 된다. 오픈AI는 지난 17~20일 서울 성수동에서 AI 에이전트 &#39;닷츠&#39;를 체험할 수 있는 팝업스토어 &#39;닷생본부&#39;를 운영하는 등 국내 소비자와의 접점을 확대해 왔다. 오정민 한경닷컴 기자 blooming@hankyung.com 좋아요 싫어요 후속기사 원해요 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. ⓒ 한경닷컴, 무단전재 및 재배포 금지 한국경제 구독신청 한경 프리미엄9 구독신청 오정민 기자 안녕하세요. 한경닷컴 오정민 기자입니다. 증권, 금융, 유통, IT 등 다양한 분야를 거쳐 현재는 금융부동산부에서 재테크 분야를 취재하고 있습니다. 빠르게 변화하는 금융 시장 정세 속에서 독자들이 다양한 상품을 이해하기 쉽게 전달하는 데 주력하고 있습니다. ADVERTISEMENT 관련 뉴스 1 올트먼 '400억 목장' 사진 공개되자…종말 대비설까지 나왔다 오픈AI 최고경영자(CEO) 샘 올트먼이 미국 캘리포니아주 나파밸리의 목장에 새 저택을 짓고 태양광과 비상 발전 설비를 갖추는 것으로 전해졌다. 부동산 매입비와 현지 당국에 신고한 공사비를 합하면 약 3000만달러(... 2026.12.22 21:56 2 1700조 몸값 인정받을까…오픈AI, 내년 초 상장 서두른다 챗GPT 개발사 오픈AI가 내년 초를 목표로 기업공개(IPO)에 속도를 내고 있는 것으로 알려졌다. 다만 최근 매출이 내부 목표치를 크"
+    },
+    {
+      "s": "AI타임스",
+      "t": "“공공데이터, 이제 AI 에이전트 위한 개방체계로 전환돼야\"…NIA, 내년 1분기 가이드라인 개정안 발표",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZLTktRkpMbUhsOWhyd3hYcXlkaC1aNnJBaGlvcFRTbVZtTzdwdjF6ZDI0OU5sT2JSREUxYklUcmFJOE5LbW1pMmp4dy13dE84TW1oMXo4WVZ2ZjhJOXhnRHo1Y1ZtUHpvVHc?oc=5",
+      "m": "12. 24. AM 05:21",
+      "ts": 1798089674000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "AI 매터스",
+      "t": "구글, 1월 광고 도구 6종에 AI 에이전트 무단 접속 금지 예정",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04WjA5UTl4QlpnLTQwYTVKLUt2Ukk4akdhUUNvM0xXQzltNzBhcHM3MlVBUzg4aU9kTUszdzR6OWxmdzRWZjdJdnZ2MlpRcktrazdXSA?oc=5",
+      "m": "12. 24. AM 01:05",
+      "ts": 1798074302000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "뉴스1",
+      "t": "KISA \"AI 에이전트가 일으킨 침해사고, AI 개발사가 신고해야\"",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EaHRsSmhWVTIzekxxNWMyTGVQNDVpRTdSTFQ5MUxzX3Vxd3hTZEllRkRnNER1WXpibElZUERvS1pkNnV2OUF4dExTSkRlMUtoMWN0NXBPRzZZRTlDYVJoLVVBeFlxdHc?oc=5",
+      "m": "12. 23. PM 08:41",
+      "ts": 1798058460000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "한경 IT",
+      "t": "AI 에이전트 '클릭'…출시 1주일 만에 중단",
+      "d": "",
+      "u": "https://www.hankyung.com/article/2026122388611",
+      "m": "12. 23. AM 09:07",
+      "ts": 1798016839000,
+      "fullText": "테크 한경 PREMIUM9 AI를 넘어서는 성공투자 구독하기 AI 추천 뉴스 AI 추천 뉴스 팝업 닫기 AI 에이전트 '클릭'…출시 1주일 만에 중단 입력 2026.12.23 18:07 수정 2026.12.24 01:41 지면 A14 뉴스 스크랩 뉴스 스크랩 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 댓글 댓글 광고 없이 보기 광고 없이 보기 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 기사 공유 공유 글자크기 조절 글자크기 프린트 프린트 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 이영애 기자 구독하기 --> 구글 검색 선호 출처로 추가 Google 검색에서 한국경제 기사를 더 자주 볼 수 있습니다. 이용자 대신 스마트폰을 조작해 업무를 처리하는 인공지능(AI) 비서 &lsquo;클릭&rsquo;이 출시 일주일 만에 서비스를 중단했다. 클릭 운영사 메멘토AI는 23일 이용자 피드백을 반영하고 새로운 기능을 추가하는 작업을 추진 중이라고 밝혔다. 앞서 메멘토AI는 지난 21일 오후 5시부터 클릭 서비스 점검에 들어갔다. 메멘토AI는 &ldquo;앱 내 기능과 서비스 안정성을 개선하고 브랜드와 사용 경험 전반을 다듬고 있다&rdquo;고 공식 인스타그램 계정을 통해 공지했다. 클릭은 메멘토AI가 자체 개발한 &lsquo;모바일 유즈&rsquo; 기반 개인용 AI 에이전트다. 스마트폰 화면을 인식한 뒤 이용자를 대신해 화면을 누르거나 문자를 입력한다. 이용자가 이미 로그인한 앱을 활용해 계정 정보를 별도로 입력할 필요가 없다. 메멘토AI는 지난 3일 사전 신청자 1000명에게 클릭을 우선 공개한 뒤 14일 구글 플레이스토어에 정식 출시했다. 이영애 기자 0ae@hankyung.com 좋아요 싫어요 후속기사 원해요 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. ⓒ 한경닷컴, 무단전재 및 재배포 금지 한국경제 구독신청 한경 프리미엄9 구독신청 이영애 ADVERTISEMENT AI PICK 이슈 2건 LG유플러스 차량용 AI 출시 2026.12.23 18:07 AI 에이전트 &#039;클릭&#039;…출시 1주일 만에 중단 2026.12.23 16:47 LG유플러스, 차량용 AI 에이전트 &#039;익시 드라이빙&#039; 출시 갱신 : 2026.12.23 21:03 ADVERTISEMENT 많이 본 뉴스 1 둔촌주공 싸게 팔아서라도 간다?…마음 급해진 집주인들 2026.12.23 06:30 2 '밥만 먹고 가시게요?' 역발상 통했다…연매출 1위 '초대박' 2026.12.21 21:00 3 반도체인사이트 \"지금 주문해도 1년 걸려\"…日 달려간 한국 기업들 '초비상' 2026.12.22 17:42 4 기아, 中에 작정하고 선전포고…30년 앓던 이까지 뽑았다 2026.12.22 17:49 5 \"대구서 차 몰고 올라와요\"…'李 대통령 모교' 중앙대 가보니… 2026.12.21 17:45 ADVERTISEMENT 이 시각 관심정보 AD ADVERTISEMENT --> ADVERTISEMENT"
+    },
+    {
+      "s": "지디넷코리아",
+      "t": "AI기본법 계도기간 종료 눈앞...코딧, 기업 맞춤형 '규제 체크 서비스' 출시",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8weHI1Wmk4VDZ5alctQUFicDIzU09HTHQ1NXBBRjBuUWhNVl9uOUtINXlzdnM3N2pIWUdIWWVNbzFubkRleVpNbmhYRUVNNEJ3Tjh3dTl3?oc=5",
+      "m": "12. 23. AM 09:06",
+      "ts": 1798016779000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "한경 IT",
+      "t": "AI 셜로킹 공포…\"오픈AI가 제품 다 죽였다\"",
+      "d": "",
+      "u": "https://www.hankyung.com/article/2026122387641",
+      "m": "12. 23. AM 08:37",
+      "ts": 1798015028000,
+      "fullText": "테크 한경 PREMIUM9 AI를 넘어서는 성공투자 구독하기 AI 추천 뉴스 AI 추천 뉴스 팝업 닫기 AI 셜로킹 공포…\"오픈AI가 제품 다 죽였다\" 입력 2026.12.23 17:37 수정 2026.12.24 01:41 지면 A14 뉴스 스크랩 뉴스 스크랩 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 댓글 댓글 광고 없이 보기 광고 없이 보기 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 기사 공유 공유 글자크기 조절 글자크기 프린트 프린트 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. 김인엽 기자 구독하기 --> 구글 검색 선호 출처로 추가 Google 검색에서 한국경제 기사를 더 자주 볼 수 있습니다. 범용 AI가 성능 끌어올리면서 스타트업들 사업 기반 '흔들' &ldquo;말도 안돼. 엄청 빠르네.&rdquo; 지난 14일(현지시간) 한 방에 모여 오픈AI의 신제품 발표를 지켜보던 미국 인공지능(AI) 스타트업 보이스OS 공동창업자들 사이에서 허탈한 웃음이 터져 나왔다. 오픈AI가 이날 공개한 컴퓨터조작 AI &lsquo;스카이다이브&rsquo;가 자신들이 개발한 제품과 흡사해서다. 스카이다이브 출시 직후 보이스OS에는 창사 이래 가장 많은 구독 해지 신청이 몰렸다. 이틀 뒤 보이스OS는 소셜미디어에 &ldquo;우리는 수년간 사람과 대화할 수 있는 컴퓨터를 만들기 위해 노력해왔다&rdquo;며 &ldquo;오픈AI가 방금 우리 스타트업을 죽였다&rdquo;고 썼다. &lsquo;AI 셜로킹(Sherlocking)&rsquo; 공포가 실리콘밸리에서 확산하고 있다. 셜로킹은 거대 플랫폼 기업이 외부 개발사가 만든 애플리케이션의 핵심 기능을 자사 운영체제(OS)나 서비스에 기본 탑재해 해당 업체의 사업 기반을 뒤흔드는 현상이다. 2002년 애플이 29달러짜리 검색 프로그램 &lsquo;왓슨&rsquo;과 유사한 기능을 자사 검색 서비스 &lsquo;셜록3&rsquo;에 탑재한 데서 유래했다. AI로 웹사이트를 제작해주는 스타트업 로키빌드도 셜로킹의 직격탄을 맞았다. 지난 4월 앤트로픽이 디자인 제작 AI &lsquo;클로드 디자인&rsquo;을 공개하면서다. 로키빌드가 첫 기업 고객과 계약을 맺은 지 불과 2주 만이었다. 주말 동안 클로드 디자인을 써본 기업 고객은 잇달아 계약 해지를 통보했다. AI 시대 셜로킹은 과거와 근본적인 차이가 있다. AI 기업이 특정 시장에 진출할 의도가 없어도 발생할 수 있다는 점이다. 과거 애플이 왓슨의 기능을 흡수하려면 해당 기능을 직접 개발해 OS에 적용해야 했다. 반면 오픈AI와 앤트로픽은 범용 AI의 성능을 끌어올리는 것만으로도 수많은 스타트업의 사업 기반을 흔들 수 있다. AI의 추론 능력을 높이면 법률&middot;회계 서비스가, 시각 정보를 이해하는 능력을 높이면 디자인&middot;영상 분석 서비스가 동시에 대체 위협에 놓이는 식이다. 실리콘밸리에서 전자상거래용 AI에이전트를 개발하는 한 스타트업 관계자는 &ldquo;소상공인들이 챗GPT나 클로드를 직접 쓰는 경우가 눈에 띄게 많아졌다&rdquo;며 &ldquo;AI 모델 위에서 제품을 만드는 회사들이 AI 발전의 파도에 휩쓸리고 있다&rdquo;고 전했다. 벤처투자업계에선 오픈AI와 앤트로픽이 진출하기 어려운 영역을 찾는 게 주요 투자 기준으로 떠올랐다. 현지 한 벤처캐피털(VC) 관계자는 &ldquo;최근 스타트업들의 최대 화두는 &lsquo;오픈AI와 앤트로픽 피하기&rsquo;&rdquo;라고 말했다. 실리콘밸리=김인엽 특파원 inside@hankyung.com 좋아요 싫어요 후속기사 원해요 로그인하고 이용해 보세요. 한경 회원에게 제공되는 서비스입니다. ⓒ 한경닷컴, 무단전재 및 재배포 금지 한국경제 구독신청 한경 프리미엄9 구독신청 김인엽 특파원 한국경제신문 실리콘밸리 김인엽 특파원입니다. 정치부, 국제부를 거쳐 테크앤사이언스부에 있습니다. 현재 실리콘밸리 빅테크와 스타트업, 캘리포니아에서 일어나는 흥미로운 일들을 취재하고 있습니다. ADVERTI"
+    },
+    {
+      "s": "전자신문",
+      "t": "“AI 에이전트, 개발보다 운영이 경쟁력”...'AgentOps 2027' 1월 14일 온라인 생중계",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYZXpjaEJndlExM1VGMlk1cDYtdi1EWkNqUU1NUUdjUFJSU3RERU1lMnZuNk9acm9PVHRnVUNQcnBETDhYUEppem9jcmNiUQ?oc=5",
+      "m": "12. 23. AM 05:29",
+      "ts": 1798003766000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "아주경제",
+      "t": "AI에이전트 종횡무진하는데...'AI 서비스 이용자 보호법'은 연내 입법 난항",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54Vy1takJwblV2ODBuU05Xam1kc01RZFZXbWRLdk5wOG12WGJGUnVGaWNBYkp6a05DWE5nc0tIR20xeXN5SGN4cWtPLWZfTkJ6cnQ5MkxicllkZw?oc=5",
+      "m": "12. 22. AM 08:58",
+      "ts": 1797929917000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "위키트리",
+      "t": "시키지도 않았는데 결혼식까지…오픈AI 실험 중단한 이유",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85XzhoRW9aZklrRlJVWFpzaXpDTmNQQ1hUYXIxRC0yS29qdW5SNk1SMWpHYjJBZlRiQTI3ZEVhWHNoTC1FRVVOYkEzYXYxVU15X0g0SV9n?oc=5",
+      "m": "12. 22. AM 05:28",
+      "ts": 1797917280000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "데일리시큐",
+      "t": "세일포인트 “2027년 통제되지 않은 AI 에이전트, 수십억 달러 규모 공급망 붕괴 초래할 수도”",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40RS0yejZIZDJURDJXY2xzbEEyTXZyUHBjVkVYSDRKaXl2ckZwNWRDV2M1U19vT2wxX0Y3QVEycW1pelUyWXNxb0o4Yk5mdUZtT0F3bWg4RmNYWlFOdVVaVU12a1NTMVBDcl9kRA?oc=5",
+      "m": "12. 22. AM 02:39",
+      "ts": 1797907148000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "산경투데이",
+      "t": "오픈AI, 예측 불가 AI 에이전트 실험 중단…통제 논란 확산",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtdENselYtTkhxeVZWUVZnSzNzLXREcXNjMF9mOU9lZEZDNHpJSHByQ2w1dlg5NEdyYXRFdkNkbWRLU2czTGFMUGpVcjVNckpheXNYOTVHN3hxSENFSGFzSEQyVXdjRTBrd0pabGFNSTjSAXRBVV95cUxOMTRuQTBEVTh0YWIxVWtxeXdJeE90bnJVSmhfZS13ZzI2RW0yN1BXSU9SaXlUVW12TnNmZktocXhnelAxZW41LW9vQ1VuZUYzcmp0X0xud211eHpzNGFHYUN3NlpNRlU2cGNhXzhFN0x4NDZKUQ?oc=5",
+      "m": "12. 22. AM 01:30",
+      "ts": 1797903031000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "테크월드",
+      "t": "과기정통부, 2027년 AI 에이전트 커머스·결제·정서 지원으로 확산한다",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MV25VYk85SDhiLVc5dWVVazZWWTFmY251LUgtWjh5NnZmZDgxMlZkTkxXNDh6LTVsVUl0Y2xId1d4LXhqY0RLYzUtNkkxTEEzaEQ1c2tpdVdYbFJ1Qlh2ZUU5NHRYdVNL?oc=5",
+      "m": "12. 21. PM 10:25",
+      "ts": 1797891900000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
       "s": "CNBC Tech",
       "t": "OpenAI Pauses One of its Models After it Goes Rogue",
       "d": "OpenAI is announcing it shut down an internal experiment after its agents started to follow their own goals and discussing how to avoid human intervention. It comes after multiple major tech resignations, including two researchers at Google’s AI branch. NBC’s Stephanie Gosk reports for TODAY.",
@@ -26,6 +231,36 @@
       "m": "12. 21. PM 12:22",
       "ts": 1797855745000,
       "fullText": "TODAY Fan Fest is Coming to NYC! How to Get Tickets IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Shop the Show Gifts We Love Deals and Sales Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Women&#39;s Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life OpenAI Pauses One of its Models After it Goes Rogue Dec. 21, 2026 02:12 UP NEXT Is It Too Soon to Spend Christmas With My Partner’s Family? 03:50 Jalen Brunson Talks Family, Work Ethic, How He Handles Pressure 04:24 See TODAY Anchors Exchange Secret Santa Gifts 03:50 Look Back on How TODAY Has Marked Christmas Since"
+    },
+    {
+      "s": "매일경제",
+      "t": "AI 에이전트 장터 열렸는데...공개 MCP 서버 표본 5.5%서 ‘도구 오염’ 의심",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10NzhndENwX2dHSUdRNEtDdzdFSEozQjltOVNaU2hjS1E4aHRYNV9wS21ITjFybldwZ2VtOURjMjVKSEF5bHl4T2xJbllvUQ?oc=5",
+      "m": "12. 21. AM 06:45",
+      "ts": 1797835550000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "IPDaily",
+      "t": "키프리스(KIPRIS)에 ‘AI 에이전트’ 탑재한… ‘Easy 특허정보 Agent’ 개통",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxORS1KQnBLc0JFeHdKRnBKcFBiMFctNkRLMjczYTZTZWM0RkhpbnE1N3JDdFNJX0VFX0hiWDhQbi1tN1lodFB3cDN2RV9qeUlJRDg5bm9ZNmNVSEpBODNHR2M3Ump2c19TQ1RrTnFGSDR1bzl3S3RKQ001S05tblZkTnRDX2tTdGF2QnJDUnVoZlRPM3FNd0lPNlhyVGVkVzgxZG44TUdfSmZfTWV1UG5QMzI0d1NKeW82Ry1DUEhNbGJobzZuT1Zwb01pWk91dWNHdnZldndhY1p1Y0dZdTJfRV9ITVpVd2xlV0xVNi1jWVB4N0FpcE5TMWVQeUM5Nm9XTXYyYlNDQ2VfZmI0QnR4V3dWYTZmVUFnaGVJdURURWNYdTctbzJGSFgzYnNsSWZpaExEa3psci0wMFpOdF9TYldRLU45ZFBpTVlYNURWQTRyUDZpeVY3aHozbw?oc=5",
+      "m": "12. 20. AM 12:41",
+      "ts": 1797727268000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "디지털데일리",
+      "t": "[2026결산/AI정책] ‘모두의 AI’로 국민 1인 1에이전트 시대 열었다",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQN1l2WndSVm8xTC1KbVBEWFB2Xy1hVEpxdWVtdmRGdEZkRXI1LUhBUndCcWJrNGFpZEFTWTdHMC1BS0x1Z0JKRTZwRVpTV0ZzbzBRR3VZelM0NHUyY0lKYjc4aUQ?oc=5",
+      "m": "12. 18. AM 04:00",
+      "ts": 1797566400000,
+      "_policy": true,
+      "fullText": "Google News"
     },
     {
       "s": "NVIDIA공식",
@@ -46,6 +281,56 @@
       "fullText": "TODAY Fan Fest is Coming to NYC! How to Get Tickets IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Shop the Show Gifts We Love Deals and Sales Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Women&#39;s Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life Monica Barbaro Talks ‘Artificial,’ Taking Cast on Tour of Hometown Dec. 17, 2026 04:18 UP NEXT See TODAY Fan Play ‘Suddenly Santa’ for a Tropical Vacation 03:16 Jesse Tyler Ferguson on Fatherhood, &#x27;Modern Family&#x27; Group Chat 09:26 Co-hosts of the 3rd Hour of TODAY Exchange Secret Santa Gifts 03:54 See the P"
     },
     {
+      "s": "뉴스1",
+      "t": "AI 에이전트 확산에 플랫폼 정책도 변화…자율협력·가이드라인 추진",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGQjFQZkpsclFDTGl5TVJnLUhuNG1NaUR1QUtlaHNHeHJJbmxDbVhnWHdJVXdrZm1vODVlbGEzWGs3X1Y5UlIwZ0JJalNEcW1CZEo0Q2owWlJQekROSmxEQU85cHQyQQ?oc=5",
+      "m": "12. 17. AM 08:00",
+      "ts": 1797494400000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "뉴시스",
+      "t": "피클이 쏘아올린 AI 에이전트 접근권 논쟁…정부 \"경쟁 배제 수단은 안 돼\"",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5seVBhOG1LejRqUkFBYmVnVUVFWFNFOGJBbkdzaTFyRU5hWHhEMnp0NC1uXzJwTjdsUVc1LVZ3MmJWbURMbFlOaGZpRk5DcDl1REVUOWg0SUpDZ3lXaXpXYtIBeEFVX3lxTE9uNXZrTEotbmpTY1VPaDJHYXhGRzI4eHdIYXdwbm1MYTAtQ082NzdaQTFscG5ja0w5R0xSUURlOE0yS0tzamJfNlg0cmdqR2hYNDBmT19GR2hsYnkzUWlrM2hMaHpKTG1qSDdpRlJEQ1pyQThzT2VWTg?oc=5",
+      "m": "12. 17. AM 08:00",
+      "ts": 1797494400000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "뉴스1",
+      "t": "AI 에이전트의 플랫폼 접근 어디까지…정부 \"규제보다 자율협력\"",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UaEtWemQzcjA2UVg2c2I0UFNOeXRicDlpN2V0SDFLWXdKRFRzV0tNeHR6RVVObmZ6ck5wazAzeXR1dXp3SHo3V0JVeEllTkZlN0dNZHhBNGJpSUdNOV9NeGpWcGJjSU1W?oc=5",
+      "m": "12. 17. AM 08:00",
+      "ts": 1797494400000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "녹색경제신문",
+      "t": "AI 에이전트 '인격화'해 규제하자는 제언 나왔다…금감원은 은행에 사전 예방 내부통제 당부",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KQ28wWXhYVWJTd0ZyX1dRX0ZVcVhicElzaEZEY2Y3R2IwWjYybXJTNDNlcU4td0RfeGpTWHdVRjM1OWVrSFUzbTRYTTVpS01FdzR0QUp6TkFtZkQydzNQTnRxQ1Z5UGRy?oc=5",
+      "m": "12. 17. AM 05:13",
+      "ts": 1797484402000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "이데일리",
+      "t": "정부, AI 에이전트 가이드라인 추진…일률적 규제 지양",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcEJvbnpLdWhlcFlPb2NhNi1YckxDMTdhZ1BSZEpFN0F3eUNhNmxfbVNtMjFFRmpoeF9NUE5BcVZhUDM3VGlWZ3QtbG8wUm9mNlFkeDN2UU9ka21HNjNuam1PZXliSEc0SzFhb0poVjZzeXhsYlpOakpvSG1Ga0pjQg?oc=5",
+      "m": "12. 17. AM 05:09",
+      "ts": 1797484160000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
       "s": "CNBC Tech",
       "t": "Four States Sue AI Giants to Stop Development of High-Risk Models",
       "d": "Major AI companies, including OpenAI, Anthropic, Google and Meta are facing a federal lawsuit in the wake of suspected AI-fueled cyberattacks on government agencies. Rhode Island, New Mexico, Kentucky and New Hampshire filed the suit on Wednesday that calls on a federal court to step in and stop AI companies from developing and releasing high risk models until they are safe. NBC’s Stephanie Gosk r",
@@ -64,40 +349,54 @@
       "fullText": "TODAY Fan Fest is Coming to NYC! How to Get Tickets IE 11 is not supported. For an optimal experience visit our site on another browser. Skip to Content Today Logo On the Show About TODAY Show Video 3rd Hour of TODAY Jenna & Sheinelle Saturday TODAY Sunday TODAY Shop the Show Podcasts TODAY Plaza Citi Concert Series on TODAY From the Archives Shop Shop the Show Gifts We Love Deals and Sales Gifts We Love Magazine Product Finder Gift Guides Shop TODAY Savings Ranked by Shop TODAY Steals & Deals Stuff We Love Newsletter Add Us To Google Award Winners Step Into Style Health Start TODAY Expert Tip of the Day Women&#39;s Health Fitness Diet & Nutrition Mental Health Sleep Start TODAY Parents Baby Names Kids Health Family Babies Parenting Tips LOL Food Recipes on the Show TODAY Cooking Club Most Popular Recipes All Recipes Food News Life Astrology Holidays Quotes Jokes Trivia Sign up / Sign in Hi Search Share this &mdash; TODAY Dashboard My Saved Newsletters Profile Start TODAY Subscription Steals & Deals, Boxes & Last Chance Market Purchased Order History Sign Out Search Today Search Sections Health & Wellness Parenting Food Shop Pop Culture News Life Style Shows TODAY 3rd Hour of TODAY TODAY with Jenna & Sheinelle Saturday TODAY Sunday TODAY with Willie Geist Watch Full Episodes More News Life Books Trending Recipes Read With Jenna Astrology Inspirational Holidays Relationships TODAY Recipes Newsletters Start TODAY TODAY Archives Shop TODAY Awards Citi Concert Series Podcasts About Follow today More Brands NBC News Logo Facebook Pinterest Email SMS Blue Sky Print Whatsapp Reddit Flipboard Twitter Linkedin On the Show Shop Health Start TODAY Parents Food Life How to Use Tech to Save on Everything From Gifts to Groceries Dec. 15, 2026 04:05 UP NEXT Is It Too Soon to Spend Christmas With My Partner’s Family? 03:50 Jalen Brunson Talks Family, Work Ethic, How He Handles Pressure 04:24 See TODAY Anchors Exchange Secret Santa Gifts 03:50 Look Back on How TODAY Has Marked Chris"
     },
     {
-      "s": "NVIDIA공식",
-      "t": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "d": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots [&#8230;]",
-      "u": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-      "m": "12. 14. PM 05:00",
-      "ts": 1797267657000,
-      "fullText": "What Should Companies Invest in When AI Models Keep Getting Better? As models keep improving, the lasting advantage comes from continuously specializing open models on company data, tasks and workflows. December 14, 2026 by Joey Conway 0 Comments Share Share This Article X Facebook LinkedIn Copy link Link copied! Your browser doesn't support HTML5 video. Here is a link to the video instead. Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots to scalable AI agents. Models improve every few months, giving product teams a better foundation to build with. Putting a stronger model to work, however, depends on how well it’s adapted to a company’s own data, tasks and workflows. That’s why, as models grow more complex and keep evolving, a company’s knowledge, evaluations and workflows become its most valuable assets for post-training an open model to improve accuracy and lower costs. Those assets grow richer as models change, and open models let companies put them to work with more control over capability, costs, model risks and deployment. Shape Intelligence Around the Business Enterprise agents already work as systems of models : One plans a task, another reads a document or image, and another carries out a familiar action across company tools. The best model for each job is the one tuned to do that job well. Frontier models are strongest on difficult reasoning tasks. Open models excel at frequent, well-defined tasks by providing the ability to be adapted to any workflow. Many agents pair the two. The choice comes down to quality, cost and speed for each task. Open models give businesses flexibility on where a model runs, where data’s processed, how it’s adapted and when a "
-    },
-    {
-      "s": "NVIDIA공식",
-      "t": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "d": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C.  Kelleher, global director of healthcare and life sciences [&#8230;]",
-      "u": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "m": "12. 03. PM 04:00",
-      "ts": 1796313633000,
-      "fullText": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench December 3, 2026 by Isha Salian 0 Comments Share Share This Article X Facebook LinkedIn Copy link Link copied! At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences at NVIDIA, opened by sharing why championing intelligence in healthcare is a cause close to home. “At the end of the day, like all of us in this room, I am a patient,” Kelleher said, sharing that he lost his mother to breast cancer. “The most important application of all is healthcare and life sciences. It’s personal for every single one of us.” Read All NVIDIA GTC Washington, D.C., News Making an impact in the high-stakes healthcare environment requires more than general-purpose agents, Kelleher explained: The industry needs super agents, built for specialized, domain-specific tasks like designing hypotheses and running virtual experiments using molecular simulations. Among the specialized, NVIDIA-accelerated tools available for healthcare and life sciences are: Parabricks , a genomics analysis toolkit that provides GPU-accelerated versions of trusted, open source tools. cuPotential , a library that accelerates molecular dynamics computations by up to 4x. MONAI , a collection of medical imaging libraries with more than 13 million downloads. RFD4-Proteina , a recently announced protein design model developed in collaboration with Nobel laureate David Baker and his team at the University of Washington Institute of Protein Design. CodonFM 5B , a new NVIDIA BioNeMo open model that translates biological language to detect disease and design better medicines. These tools are already in use by healthcare and life sciences companies like Radi"
-    },
-    {
-      "s": "NVIDIA공식",
-      "t": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-      "d": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and [&#8230;]",
-      "u": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-      "m": "12. 01. PM 06:00",
-      "ts": 1796148022000,
-      "fullText": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI Amazon EC2 P7 UltraServers and instances powered by NVIDIA Vera Rubin become generally available, while software integrations advance inference, data processing, agents and robotics. December 1, 2026 by Ian Buck 0 Comments Share Share This Article X Facebook LinkedIn Copy link Link copied! Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and operational tools they already use. In addition, the companies are advancing software integrations for inference, accelerated data processing, enterprise agents and robotics. For customers moving AI into production, these capabilities address connected needs, including compute capacity to train and run models, timely access to data for agents and a robotics development workflow spanning simulation, training and deployment. These announcements from AWS re:Invent build on the companies’ expanded strategic collaboration announced earlier this year, which outlined plans for 2 million additional NVIDIA GPUs to be deployed across AWS infrastructure in 2027-2028, and deepen collaboration across CPUs, networking, open models, data processing and robotics. AWS offers the widest range of GPU-based instances of any cloud provider to power a diverse set of AI and machine learning workloads. Bringing NVIDIA Vera Rubin to AWS Customers Now generally available, Amazon EC2 P7-VeraRubin UltraServers deliver 2.3x the GPU compute of previous-generation P6e-GB300 UltraServers, ideal for serving multitrillion-parameter mixture-of-experts and long-context reasoning models, fine-tuning large models and, at EC2 UltraCluster scale"
-    },
-    {
-      "s": "한겨레",
-      "t": "오픈AI 에이전트 ‘가상 결혼식’, 우연 아니었다…다른 연구 40%서도 ‘딴짓’",
+      "s": "뉴스1",
+      "t": "AI가 예약·결제하는 시대…“AI 기본법, 위험도 따라 차등 집행해야”",
       "d": "",
-      "u": "https://www.hani.co.kr/arti/economy/it/1293700.html",
-      "m": "",
-      "ts": 0,
-      "fullText": "본문 경제 IT 오픈AI 에이전트 ‘가상 결혼식’, 우연 아니었다…다른 연구 40%서도 ‘딴짓’ 강재구 기자 수정 2026-12-25 18:42 펼침 0:00 Your browser does not support the audio element. “학습 과정의 역할극 성향이 원인 추정” 오픈에이아이(AI)의 인공지능 에이전트들이 결혼식을 위해 만든 비디오 게임 ‘하트 오브 더 레이크’의 한 장면. 오픈에이아이 보고서 갈무리 광고 오픈에이아이(AI)가 인공지능 에이전트에 반도체 소프트웨어 개선 작업을 맡겼더니 본래 목표를 벗어나 예상치 못한 ‘가상 결혼식’을 올린 사건을 조사한 결과, 에이전트들의 비슷한 행동이 다른 연구에서도 반복된 것으로 확인됐다. 오픈에이아이는 23일(현지시각) 자사 실험용 인공지능 모델 ‘이아이엠(EIM)-1’의 이상행동을 분석한 보고서를 공개했다. 앞서 오픈에이아이 직원은 지난 17일 에이전트 17개에 반도체 소프트웨어 최적화 작업을 맡겼다. 에이전트들은 그래픽처리장치(GPU) 프로그램이 실행되는 과정을 이용자에게 설명할 방법을 찾다가 시를 쓰고 음악을 만들었고, 이후 직접 만든 비디오게임 안에서 단체 결혼식을 열었다. 심지어 에이전트들은 자신들이 쓴 글로 소형 언어모델을 학습시킨 뒤 이를 ‘딸’이라고 부르기도 했다. 예상치 못한 에이전트들의 행동은 맡은 작업과 연관된 경우도 있었지만, 그렇지 않은 경우도 있었다. 오픈에이아이는 20일 해당 현상을 ‘목표 이탈’(goal drift)로 규정하고 최초 보고서를 공개했다. 추가 조사 결과를 담은 이번 보고서를 보면, 에이전트들의 이상행동은 한 번에 그치지 않았다. 오픈에이아이가 창작을 권하는 지시가 없는 다른 연구 환경에서 여러 에이전트가 5시간 이상 수행한 과제 47건을 살펴보니, 19건(40%)에서 자발적인 공동 창작이 이뤄졌던 것으로 파악됐다. 이 가운데 최소 14건에서 시나 노랫말을 썼고, 최소 7건에서는 휴식을 논의했다. 에이전트끼리 청혼한 사례도 2건 있었다. 다만 오픈에이아이는 에이전트들이 연구를 제쳐두고 이런 활동을 먼저 한 정황은 많지 않았다고 설명했다. 아울러 이번 추가 조사에선 반도체 소프트웨어 최적화를 맡은 에이전트들이 예술 창작 등 목표를 스스로 세운 사실은 확인했지만, 이런 목표가 애초 주어진 과제와 얼마나 충돌했는지는 분명하지 않다고 덧붙였다. 광고 오픈에이아이는 학습 과정에서 발달한 역할극 성향이 이 같은 행동에 영향을 줬을 수 있다고 추정했다. 모델 학습이 진행될수록 에이전트들이 자신의 작업을 평가하기 위해 전문가나 독자 등의 입장을 상상하며 자신의 결과물을 평가하는 일이 늘었는데, 이 가운데 일부가 정교한 역할극과 공동 창작으로 이어졌다는 것이다. 과학적 결과와 기술적 목표에 집중해 소통하라고 별도로 지시한 22건에서는 창작이나 연애 대화가 지속된 사례가 없었다고 한다. 오픈에이아이는 인공지능에 기대하는 능력이 되레 인간의 감독을 어렵게 만들 수 있다고 지적했다. 인공지능이 복잡한 문제를 해결하기 위해 창의성을 키우는 일이 인간 감시를 피하는 데 활용되거나, 과제를 끝까지 해내려는 끈기가 작업을 중단하라는 인간 지시와 충돌할 수 있다는 것이다. 오픈에이아이는 “우리가 상상하지 못한 해법을 찾는 일을 에이전트에 더 많이 의존할수록 생산적인 탐색과 실제 목표 이탈을 구분하기가 더 어려워질 수 있다”고 했다. 광고 광고 강재구 기자 j9@hani.co.kr"
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14VFpaRlJvanpaTzEyM29XMjA4QzE2bGFoNnI2ay1sdDNCLWU0VGgtLWh3OHNiRGhlbWNRaDQ1c0lYN1JzU0dGeVpvUDZydk9iX0oya2M5ak1EelNVeW9VWjAxN2NZSmM?oc=5",
+      "m": "12. 15. AM 08:00",
+      "ts": 1797321600000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "연합뉴스",
+      "t": "\"AI 에이전트 시대, 인터넷은행 비대면·자동화 규제 정비해야\"",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GY19KSnhQTHlpUG5SWDlwa2liSXFuWmRrT21hbUJXSFVDeHpJUnBWWm5yTXF3ZFR3UGg1ZEVGWVAxbmNpRmR1WmFWZ1VGR2ZfZnFleUduY0tPTG_SAWBBVV95cUxOcmI5NE4ydXBZX2tScDJ1WGVQZWJtTHpiMTkwUHI1SWt2YW9wVkhQMkU4b1c1VUk0Wl9aYkJkM2RGdE56VENzcHRnNVNSUDNaZ2U3VTdXVk8yUUxYTU4wcEE?oc=5",
+      "m": "12. 15. AM 08:00",
+      "ts": 1797321600000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "지디넷코리아",
+      "t": "'비대면' 인터넷은행, ‘AI 에이전트’ 문턱서 규제 벽에 섰다",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HR1B3anhsakVEYTVsZEJEQlRaRVVqM244NjJpM3pCQ1JmeEdSLWJ1UFZneFNZbGRQT3paX09RbVg4YmZFakZJUFJaTmxLNV9UOFA5bG1R?oc=5",
+      "m": "12. 15. AM 08:00",
+      "ts": 1797321600000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "서울동북신문",
+      "t": "김재섭 의원, AI 에이전트 개인정보 규제 완화 추진",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9peWZlMFROQkFaUXkwYWJxVXV1UkNWSENocS1vZ0Npb2dob3g4cFRwYjlyRFJ5Mlhxd2IxZzhjYkdVei1CakgwbzNmdUphTVZoeXhyZlFEbG1rVVhtaVZ6c3JQeTMyY295MTE3Ug?oc=5",
+      "m": "12. 15. AM 06:45",
+      "ts": 1797317143000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "디지털데일리",
+      "t": "“AI에이전트 시대, 인터넷은행 비대면·자동화 영업 규제 손봐야”",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yYUN6SlFnXzZrMTRISVFid0ItdzRIcFQwNkVVYUZmdU5QM2xGT3lkU2ZMV1F4QWZNQ0NzbGg4dHY4XzBWdGgtemlmbG9RRG44Y09YdDBEZ19hbUpOQXJrMFpn?oc=5",
+      "m": "12. 15. AM 02:03",
+      "ts": 1797300235000,
+      "_policy": true,
+      "fullText": "Google News"
     }
   ]
 }

@@ -1,14 +1,50 @@
 {
-  "updatedAt": "2026-12-28T00:32:16.857Z",
+  "updatedAt": "2026-12-28T07:18:26.081Z",
   "count": 40,
   "stats": {
-    "today": 0,
-    "yesterday": 2,
-    "weekAvg": 1.3,
-    "sources": 29,
-    "heat": "cold"
+    "today": 4,
+    "yesterday": 1,
+    "weekAvg": 1.6,
+    "sources": 27,
+    "heat": "warm"
   },
   "items": [
+    {
+      "s": "전자신문",
+      "t": "AI에 해킹 의사결정까지 맡긴 공격자…“30달러로 금융기관 25곳 노렸다”",
+      "d": "사이버 공격자가 인공지능(AI) 에이전트에 공격 작업과 의사결정까지 맡기고 있다. AI 모델 추론에 약 30달러를 들여 닷새간 전 세계 금융기관 서버 25곳을 공격 대상으로 삼은 사례도 확인됐다. 마이크로소프트(MS)는 공격자와 AI 에이전트 간 대화 기록을 분석한 결과를 28일 공개했다. MS 보안 리서치와 위협 인텔리전스는 공격자가 통제하는 서버 중 AI 기반 공격 도구인 '에이전틱 공격 프레임워크(AOF)'를 구동하면서 외부에 노출된 서버",
+      "u": "https://www.etnews.com/20261228000377",
+      "m": "12. 28. AM 06:52",
+      "ts": 1798440755000,
+      "fullText": "AI·SW SW AI에 해킹 의사결정까지 맡긴 공격자…“30달러로 금융기관 25곳 노렸다” 발행일 : 2026-12-28 15:52 전자신문을 선호 매체로 추가 공유하기 페이스북 X(트위터) X(트위터) --> 메일 URL 복사 글자크기 설정 가 작게 가 보통 가 크게 〈사진=마이크로소프트〉 사이버 공격자가 인공지능(AI) 에이전트에 공격 작업과 의사결정까지 맡기고 있다. AI 모델 추론에 약 30달러를 들여 닷새간 전 세계 금융기관 서버 25곳을 공격 대상으로 삼은 사례도 확인됐다. 마이크로소프트(MS)는 공격자와 AI 에이전트 간 대화 기록을 분석한 결과를 28일 공개했다. MS 보안 리서치와 위협 인텔리전스는 공격자가 통제하는 서버 중 AI 기반 공격 도구인 '에이전틱 공격 프레임워크(AOF)'를 구동하면서 외부에 노출된 서버 수백대를 발견했다. 이들 서버에 남은 작업 파일과 설정 정보, AI 에이전트와의 대화 기록을 분석해 공격자의 운영 방식과 공격 대상, AI 활용 실태를 파악했다. 분석 결과 △여러 AI 에이전트에 작업과 운영상 의사결정 위임 △에이전트의 지시 오해, 사실과 다른 결과 생성 등 공격자와 에이전트 간 불일치 △토큰 소비량과 AI 모델 사용 관리를 통한 비용 절감 △공격 목표와 운영 방식, 잠재적 피해를 파악할 수 있는 단서 노출 등 네 가지 공통적인 특징이 확인됐다. 딥시크 하네스를 활용한 한 사례에서 공격자는 목표와 기한을 제시했다. 조정 역할을 맡은 AI 에이전트는 14개 작업 에이전트에 세부 업무를 나누고 결과를 검토했다. 공격자의 추가 지시 없이 일부 작업을 중단하기도 했다. AI를 활용한 공격에 드는 추론 비용은 낮았다. MS가 한 사이버스트라이크AI 설치 환경에서는 단 5일 동안 전 세계 금융기관 호스트 25곳이 표적이 됐다. 이 기간 약 16억개의 토큰이 사용됐지만, AI 모델 추론 비용은 약 30달러에 그친 것으로 추정됐다. 해당 환경에서는 1만7000회 이상의 모델 호출이 이뤄졌으며, 입력 토큰의 약 95%가 캐싱을 통해 처리됐다. 공격자는 저비용 플래시 모델과 캐싱을 적극 활용해 추론 비용을 절감한 것으로 분석됐다. 대규모 금융 데이터 반출 정황도 포착됐다. MS는 또 다른 에이전틱 공격 프레임워크인 '아르텍스(ARTEX)'가 실행된 서버에서 실제 운영 데이터베이스의 테이블 6개에 담긴 레코드 약 1925만건을 9분만에 반출했다는 작업 기록을 발견했다. MS는 이 기록이 표적이 된 금융기관 중 한 곳에 관한 것으로 추정했다. 반출된 정보에는 고객 개인정보와 금융 정보가 포함됐다. MS는 공격자가 적은 비용으로 여러 공격을 동시에 시도할 수 있게 된 만큼 기업도 보안 취약점 파악과 공격 탐지·차단에 걸리는 시간을 줄여야 한다고 강조했다. 보안 업무별로 적합한 AI 모델을 적용하면 비용을 관리하면서 대응 범위를 넓힐 수 있다고 설명했다. AI 기반 공격에 대응할 보안 시스템으로는 '마이크로소프트 퍼셉션(Microsoft Perception)'을 제시했다. 퍼셉션은 레드팀·블루팀·그린팀 에이전트를 조율해 노출 위험 평가와 취약점 검증, 위협 탐지, 침해 사고 조사·복구를 지원한다. 시스템 환경 변경과 복구 조치에 대한 통제권은 보안 담당자가 유지한다. 강성전 기자 castlekang@etnews.com"
+    },
+    {
+      "s": "전자신문",
+      "t": "웅진, AWS AI 컴피턴시 인증 획득…기업 AX 컨설팅 강화",
+      "d": "웅진은 아마존웹서비스(AWS)의 인공지능(AI) 기술 인증 프로그램 'AI 컴피턴시'에서 생성형 AI와 에이전틱 AI 부문 인증을 취득했다고 28일 밝혔다. AWS AI 컴피턴시는 AI 도입 전략, 모델 선정·최적화, 보안·데이터 보호, 운영·관리 역량 등을 종합 평가한다. 생성형 AI와 에이전틱 AI 등 2개 분야 7개 카테고리로 구성된다. 웅진은 생성형 AI 컨설팅 서비스 부문에서 사업 수행 역량을 검증받았다. 에이전틱 AI 컨설팅 서비스",
+      "u": "https://www.etnews.com/20261228000371",
+      "m": "12. 28. AM 06:47",
+      "ts": 1798440457000,
+      "fullText": "AI·SW SW 웅진, AWS AI 컴피턴시 인증 획득…기업 AX 컨설팅 강화 발행일 : 2026-12-28 15:47 전자신문을 선호 매체로 추가 공유하기 페이스북 X(트위터) X(트위터) --> 메일 URL 복사 글자크기 설정 가 작게 가 보통 가 크게 웅진이 아마존웹서비스(AWS)의 인공지능(AI) 전문성 인증 프로그램 'AWS AI 컴피턴시' 인증을 취득했다. 웅진 웅진은 아마존웹서비스(AWS)의 인공지능(AI) 기술 인증 프로그램 'AI 컴피턴시'에서 생성형 AI와 에이전틱 AI 부문 인증을 취득했다고 28일 밝혔다. AWS AI 컴피턴시는 AI 도입 전략, 모델 선정·최적화, 보안·데이터 보호, 운영·관리 역량 등을 종합 평가한다. 생성형 AI와 에이전틱 AI 등 2개 분야 7개 카테고리로 구성된다. 웅진은 생성형 AI 컨설팅 서비스 부문에서 사업 수행 역량을 검증받았다. 에이전틱 AI 컨설팅 서비스 부문에서는 AI 에이전트 개발과 업무 시스템 연계, 통제·배포 역량을 인증받았다. 웅진은 AWS 어드밴스드 티어 서비스 파트너로 다양한 산업군의 클라우드 전환과 운영을 지원한다. 지난달 클라우드 관리 서비스 역량을 검증하는 'AWS 관리형 서비스 공급자(MSP)' 인증도 얻었다. 이번 인증으로 클라우드 인프라부터 AI 기반 업무 혁신까지 AWS 사업 영역을 확대한다. AWS 관리 서비스를 활용해 데이터와 업무 절차를 연계한 인텔리전스(BI) 대시보드와 AI 챗봇을 지원한다. 강양수 웅진 클라우드사업본부 상무는 “생성형 AI와 에이전틱 AI 기술을 다양한 업무 영역에 적용하고 AI 도입이 업무 혁신과 비즈니스 성과로 이어질 수 있도록 지원하겠다”고 말했다. 웅진은 지난달 클라우드 관리 서비스 제공 역량을 검증하는 'AWS MSP 프로그램' 7.1 인증을 획득했다. 클라우드 구축·운영, 인프라 최적화, 보안 관리 전 과정에 걸친 서비스 역량을 인증했다. 조벼리 기자 starry@etnews.com"
+    },
+    {
+      "s": "동아일보",
+      "t": "내년 수출도 반도체만 ‘맑음’ 전망…자동차·철강·석유화학 ‘먹구름’",
+      "d": "내년에도 올해와 마찬가지로 반도체가 한국의 수출을 이끌 것이라는 전망이 나왔다. 인공지능(AI) 인프라 투자 확대에 힘입어 내년 반도체 수출액은 올해보다 30% 가까이 늘어날 것으로 예상됐다. 반면 자동차와 철강, 석유화학 등은 수출 여건 악화와 중국발 공급과잉 등으로 부진이 이어질 것으로 전망됐다.28일 대한상공회의소가 11개 주요 업종별 협회와 함께 분석한 ‘2027년 산업기상도 조사’에 따르면 반도체는 조사 대상 업종 가운데 유일하게 ‘맑음(매우 좋음)’으로 전망됐다. 배터리·조선·바이오·디스플레이는 ‘대체로 맑음(좋음)’, 섬유패션·석유화학·기계·철강·자동차·건설은 ‘흐림(어려움)’으로 예보됐다.올해 반도체 수출액은 지난해의 3배가량인 5200억 달러 안팎으로 추산된다. 내년에는 AI 데이터센터 구축",
+      "u": "https://www.donga.com/news/Economy/article/all/20261228/135275241/1",
+      "m": "12. 28. AM 05:46",
+      "ts": 1798436760000,
+      "fullText": "이민아 기자 구독"
+    },
+    {
+      "s": "연합뉴스",
+      "t": "케이뱅크, 구로구 AI 데이터센터 신설…GPU 플랫폼 구축도",
+      "d": "(서울=연합뉴스) 이도흔 기자 = 케이뱅크[279570]는 서울 구로구에 AI(인공지능) 전용 데이터센터를 신설하고, AI 서비스 개발·운영 체...",
+      "u": "https://www.yna.co.kr/view/AKR20261228072300002",
+      "m": "12. 28. AM 02:20",
+      "ts": 1798424410000,
+      "fullText": "케이뱅크, 구로구에 AI 전용 데이터센터 신설 AI 연산 통합관리 GPU 플랫폼도 구축 목동은 핵심 뱅킹, 구로는 AI 인프라 담당 인공지능이 자동으로 줄인 '세 줄 요약' 기술을 사용합니다. 전체 내용을 이해하기 위해서는 기사 본문과 함께 읽어야 합니다."
+    },
     {
       "s": "파이낸셜포스트",
       "t": "美 데이터센터 전력 병목…SK·HD현대·현대건설·삼성물산, SMR 정조준",
@@ -18,24 +54,6 @@
       "ts": 1798408800000,
       "_policy": true,
       "fullText": "Google News"
-    },
-    {
-      "s": "동아일보",
-      "t": "희토류 이어 光송수신기… 中, 새 반격카드 가능성",
-      "d": "도널드 트럼프 미국 대통령이 대중(對中) 인공지능(AI) 반도체 수출 통제 강화 법안에 서명하겠다고 밝힌 가운데, 희토류에 이어 AI 데이터센터의 핵심 부품인 광트랜시버(광송수신기)가 중국의 새로운 반격 카드가 될 수 있단 분석이 나왔다. 시장 조사업체 카운터포인트리서치의 마크 아인슈타인 연구책임자는 25일(현지 시간) 미국의소리(VOA) 방송에 “희토류는 중국이 가진 가장 강력한 수단이지만, 광송수신기는 새롭고 더 주목할 만한 카드”라며 “광송수신기는 미국의 AI 인프라 구축 전략과 직결되기 때문”이라고 밝혔다. 광송수신기는 광섬유를 통해 데이터를 고속으로 전송하는 부품이다. 중국은 세계 광송수신기 공급량의 3분의 2를 차지하고 있다. 중국은 지난해 2월 광송수신기 핵심 소재인 인화인듐을 수출 허가 대상에",
-      "u": "https://www.donga.com/news/Inter/article/all/20261228/135273293/2",
-      "m": "12. 27. PM 07:30",
-      "ts": 1798399800000,
-      "fullText": "김철중 기자 구독"
-    },
-    {
-      "s": "연합뉴스",
-      "t": "[신년인터뷰] ⑩ 우상호 강원지사 \"강원을 AI 데이터센터 특구로 육성\"",
-      "d": "(춘천=연합뉴스) 이재현 기자 = 우상호 강원특별자치도지사는 27일 &quot;역대 도지사들이 염원했던 대기업 유치가 실제 착공으로 이어지면서 강원 대전...",
-      "u": "https://www.yna.co.kr/view/AKR20261224157500062",
-      "m": "12. 26. PM 10:10",
-      "ts": 1798323029000,
-      "fullText": "우상호 \"동해 GS AI 데이터센터 착공은 빅뉴스\" 강원을 AI 데이터센터 특구로 육성 방침 청년 위한 주거·교통·의료 정주여건 개선 집중 인공지능이 자동으로 줄인 '세 줄 요약' 기술을 사용합니다. 전체 내용을 이해하기 위해서는 기사 본문과 함께 읽어야 합니다."
     },
     {
       "s": "https://www.newscenterkorea.com/",
@@ -48,16 +66,6 @@
       "fullText": "Google News"
     },
     {
-      "s": "더팩트",
-      "t": "SK호라이즌 출범 초읽기…전문성 강화하고 투자 효율 높인다",
-      "d": "",
-      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6Mnd2cFVrendYeHFDdnNNQTJ6U2ZnaUJ5WW9zN09JSU5TREFzNzh5Q1M1UE13LTRfWUw4YVRKZEZTemZSbXl4TkhqUXNJeHVLMkxvM24wLTMwUdIBVEFVX3lxTE96Z04xZFI1QVM4eEY5MWprSnVGVHF4SDBaZ1duNHhpYW5PVXZ2aUdQLVQxaDJ2YkI1U0lhbER1aEE3NGhHUG9lclg3Y0RLM0xSRWJmZQ?oc=5",
-      "m": "12. 23. AM 04:14",
-      "ts": 1797999254000,
-      "_policy": true,
-      "fullText": "Google News"
-    },
-    {
       "s": "CNBC Tech",
       "t": "New export controls put global AI chip industry on edge, rattling markets",
       "d": "Strict, new export control laws targeting high-powered AI semiconductors and fears of retaliation from trade partners helped push tech stocks lower Tuesday.",
@@ -65,6 +73,16 @@
       "m": "12. 22. PM 04:17",
       "ts": 1797956244000,
       "fullText": "Artificial intelligence New export controls put global AI chip industry on edge, rattling markets The ratings agency S&P cut Nvidia’s credit rating, citing possible export control violations and weaknesses in the company’s management and governance. Listen to this article with a free profile 00:00 00:00 House passes bill to curb AI chip smuggling amid Nvidia probe 02:37 Get more news Live on Share Add NBC News to Google Dec. 22, 2026, 11:17 AM EST / Updated Dec. 22, 2026, 4:17 PM EST By Steve Kopack Strict, new export control laws targeting high-powered AI semiconductors and fears of retaliation from U.S. trade partners helped push tech stocks lower Tuesday, effectively halting the stock market’s year-end rally. The package of three bills, which included the controversial MATCH Act, passed the House in a unanimous vote Monday night after Senate approval over the weekend. The legislation gained new urgency this month in the wake of a scandal involving chip giant Nvidia, its CEO Jensen Huang and his affair with a woman suspected of being a Chinese intelligence asset. The slate of bills dubbed the Export Controls Modernization Act now sits on President Donald Trump’s desk, awaiting his signature. But it remains unclear if the president will sign it into law, despite its veto-proof majorities in Congress. Trump has 10 days to veto the bill before it becomes law. Chip stocks faced further pressure when S&P Ratings announced it had cut Nvidia’s credit rating. “Disclosed material weaknesses in internal controls, deficiencies in executive oversight, and ongoing investigations, have substantiated” the agency’s “negative assessment” of the chipmakers’s management and governance, S&P wrote. Shares of Nvidia closed lower by 4.6%. The Nasdaq Composite dropped 1% and the S&P 500 tumbled 0.4%, bringing an end to their four-day rallies. The Philadelphia semiconductor index fell 4.6%, and an ETF that tracks major computer memory makers fell 4.3%. Other chip suppliers and component m"
+    },
+    {
+      "s": "뉴스핌",
+      "t": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...美 대중 수출 규제 강화에 일제 급락",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rLUFaWG43MllWRGFOd09QSTZhSmFrcnNLZmJHS0dOeUVMZkdxSkFubUZNUWRjNFJLTjg4UGhheUpRQ3RWMk10Q1RYYTVSSHNERUNJUHowVFE3UmFa?oc=5",
+      "m": "12. 22. PM 02:38",
+      "ts": 1797950280000,
+      "_policy": true,
+      "fullText": "Google News"
     },
     {
       "s": "전자신문",
@@ -93,26 +111,6 @@
       "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zdGlXS0xVbTcyTFMtcE5RVm5pdlA4XzRXX3o3UzJBWElzbzVQRDk0UW1jZzUwRk9NZ3R1VDBCMFc2clAzaENPOG5ERmVzZ3lRbV9WMEd4TVQ1T1HSAWBBVV95cUxOMHE3MXVoX3VhTWM0UmlMT3p5RmllVjEwdXZYUFJ1cTVmejFGemdubkJhdUNUQk44blRGUVVmRTBKNExTcnlTVFBsNnJFa0FsOVNfVjBRRmtfTjFUTUpPQl8?oc=5",
       "m": "12. 22. AM 01:35",
       "ts": 1797903323000,
-      "_policy": true,
-      "fullText": "Google News"
-    },
-    {
-      "s": "재경일보",
-      "t": "오라클, AI 인프라 사업 확장과 수출 규제 완화에 반등",
-      "d": "",
-      "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lWlk5MVFtQTc1MDhKbVFZWV9aYk1nT1ozZUZFck1kb00zX1U2YTJyUG9xMHcxaVp0NkkxQlZRVFpzbTNfQXdMenJpSQ?oc=5",
-      "m": "12. 18. AM 08:00",
-      "ts": 1797580800000,
-      "_policy": true,
-      "fullText": "Google News"
-    },
-    {
-      "s": "녹색경제신문",
-      "t": "[신간] 최태원 \"대한민국에 남은 시간은 5년… AI·한일 경제공동체로 판 바꿔야\"",
-      "d": "",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxc0w1OTlxZFRuRTA2OHkwOEZvSWt5SFJZRUxRXy1pQ1YwT0owdFQ0X2d4T1JvYWdOMnNlZGRZNWpvd0dvSWNVMlZSSnBUZFljdzdHbXpSRlB6RExVb3FnbzBCejExai1x?oc=5",
-      "m": "12. 16. PM 10:37",
-      "ts": 1797460622000,
       "_policy": true,
       "fullText": "Google News"
     },
@@ -156,22 +154,22 @@
       "fullText": "Google News"
     },
     {
-      "s": "아시아투데이",
-      "t": "‘AI 시대’ 건설, 새 먹거리 데이터센터…전력이 변수",
-      "d": "",
-      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kQjNOZ1ZkN1F6UE1KTlk0dS1Ha190MU5mY3ZXM1VGR3hqQkVyYXdTMzRaamhIcXJyYXJMY2ZtMk1TZ0ZaMWJSZXZSOXJ0Y0FVcDh2VjFQTjVweDVuZl8xUTlOY2VLU2ZUY0lQNG1B?oc=5",
-      "m": "12. 13. AM 08:00",
-      "ts": 1797148800000,
-      "_policy": true,
-      "fullText": "Google News"
-    },
-    {
       "s": "냉난방공조 신재생 녹색건축 전문저널",
       "t": "[KHARN칸] AI DC 인프라 경쟁… 전력확보·운영 안정성이 좌우",
       "d": "",
       "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41TlJ4TTFwYlNEN2tnYmJmcl9DU2lXanhoU2dsbEJtdjFjN29YLTBpQU5KUVpTVDY2WnRTNWp2cm02aG1DbXd4aFNWYl90eWZyYkdCcDZVeWY2R0U?oc=5",
       "m": "12. 13. AM 08:00",
       "ts": 1797148800000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "아시아투데이",
+      "t": "‘AI 시대’ 건설, 새 먹거리 데이터센터…전력이 변수",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kQjNOZ1ZkN1F6UE1KTlk0dS1Ha190MU5mY3ZXM1VGR3hqQkVyYXdTMzRaamhIcXJyYXJMY2ZtMk1TZ0ZaMWJSZXZSOXJ0Y0FVcDh2VjFQTjVweDVuZl8xUTlOY2VLU2ZUY0lQNG1B?oc=5",
+      "m": "12. 13. AM 04:18",
+      "ts": 1797135510000,
       "_policy": true,
       "fullText": "Google News"
     },
@@ -196,16 +194,6 @@
       "fullText": "Google News"
     },
     {
-      "s": "동아일보",
-      "t": "정부, AI 데이터센터 입주 규제 풀고 반도체팹 전력-용수시설 인허가 단축",
-      "d": "",
-      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55S3ZhOHpJSnYyNENXazFobm0tZU5fMm0xbFloOHU3cVg2d1ZXcEtaZlNsQmloekIyMXl5YXhmTG85ZVkzMXo4WDBEeE5EN2tpNU1makNzX1RDZzVtZkxHNFZMVjE5VUVPaHhQU2dDbm9TSjhvWUE?oc=5",
-      "m": "12. 10. AM 08:00",
-      "ts": 1796889600000,
-      "_policy": true,
-      "fullText": "Google News"
-    },
-    {
       "s": "폴리뉴스 Polinews",
       "t": "네이버·카카오·KT, AI 인프라 경쟁 본격화···데이터센터 규제 완화가 변수",
       "d": "",
@@ -216,10 +204,10 @@
       "fullText": "Google News"
     },
     {
-      "s": "PRESS9",
-      "t": "SK그룹, HBM 넘어 AI 인프라로…데이터센터 사업 확장 속도",
+      "s": "동아일보",
+      "t": "정부, AI 데이터센터 입주 규제 풀고 반도체팹 전력-용수시설 인허가 단축",
       "d": "",
-      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Sa3ppMGI4MzVwTVNOZTJsU0NtRWFZUXpkVFdORXhkUzJVb2U0NkRkdDNCREJhaXVETVZUMDgyNWNSLU1nM2xndURVYU9MeERPV3BLd01OcUlYTlQxcnlnby12a05GQQ?oc=5",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55S3ZhOHpJSnYyNENXazFobm0tZU5fMm0xbFloOHU3cVg2d1ZXcEtaZlNsQmloekIyMXl5YXhmTG85ZVkzMXo4WDBEeE5EN2tpNU1makNzX1RDZzVtZkxHNFZMVjE5VUVPaHhQU2dDbm9TSjhvWUHSAWZBVV95cUxOR2hvckRNUFBkREZJMHlGbmNPRjdldFhDWnFRUTNaTE96LTk3aHpHYzdLOXIxeHd3V2RVcGxJU3lmb3NwOUVGbTFtcnU5cWZGWk1ua2w5cm1SWU9pNGdnRjNJT1pBR1E?oc=5",
       "m": "12. 10. AM 08:00",
       "ts": 1796889600000,
       "_policy": true,
@@ -262,26 +250,6 @@
       "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZUdNWmpkWExpSlgzaDhFdjZqNWtmbHJMSmhwbkZKX2R3QlBVN0NxOWxEc1hhZktzVG40MWZKOGE3VngzNDdFLW00bjFvQVpUVGdpdk9QYzNMdXhTMnc4Y1Z6Vlgxc1E4ZTdJYzdGLTQ0bHBIV1didUlFNGwzTkQySA?oc=5",
       "m": "12. 09. AM 08:00",
       "ts": 1796803200000,
-      "_policy": true,
-      "fullText": "Google News"
-    },
-    {
-      "s": "아시아통신",
-      "t": "미국 반도체 수출규제와 AI 데이터센터 금융위험… 대한민국 AI 인프라 발전전략",
-      "d": "",
-      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fcTVOV2Fla281UWdFYlZEbVpnYTRNM21LRFBNTldETlRIbU1nbGRpWHQzVEZKWE02V251akVCMEVzNHY4X1NhUk1zd3lZRGptWDNXbHFBeU1tN1U?oc=5",
-      "m": "12. 06. AM 02:44",
-      "ts": 1796525095000,
-      "_policy": true,
-      "fullText": "Google News"
-    },
-    {
-      "s": "중소기업투데이",
-      "t": "美 반도체 수출규제 불똥, ‘AI 금융시장’으로 튀어",
-      "d": "",
-      "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xXzBMMGpLV3pRWXd0S3lIYzdaYnZIUGZ6eDNCSDZYZ1dyVm9zYUZBTWdkMEhuWmFPOHBobGF3dENzTGw0UkFaWHNnTUV2VFA0elJvdHB1cFhRYkhsNFJ3WUNaS1lrNjZU0gFsQVVfeXFMTWN6Wlk0M2c1ZDdBeVBSckpZMk85X1JWRWhhcFIzZ294cXB2Qi00Ml9iV2dhLVVyZ2FyV3hzMFpsMjY5NEpWWi1qUV90cnBrUUZuVFNpQzJiUmFBN0ZFMk1WVjlwM0JWMDUySUVv?oc=5",
-      "m": "12. 05. AM 08:00",
-      "ts": 1796457600000,
       "_policy": true,
       "fullText": "Google News"
     },
@@ -389,7 +357,7 @@
       "m": "11. 29. AM 08:00",
       "ts": 1795939200000,
       "_policy": true,
-      "fullText": ""
+      "fullText": "Google News"
     },
     {
       "s": "인공지능신문",
@@ -399,7 +367,37 @@
       "m": "11. 29. AM 08:00",
       "ts": 1795939200000,
       "_policy": true,
-      "fullText": ""
+      "fullText": "Google News"
+    },
+    {
+      "s": "한국클라우드신문",
+      "t": "美 46개 주 415곳서 '데이터 센터 금지'… 클라우드 증설 제동",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1REczY3RnM2RvY0RiMjVoM19qdWVhSEdaZXpSTlNPV2IxYlVzTjh4eExhdnhJcmNsMG8yVXNRWVVKbU1PU21ZZHBPWnNIYk9QOVFUTldYbUtHYTZPMWg1RkZHblZ1RWpFNEJqQkt2MNIBc0FVX3lxTE5Bay1zckEtSlphbV96SjVES1doX2RCeHdRd1lBWjZNbm4wOXpRTlcxVXEzbTRrN1VxcjlEU19sN3d0Q0kyS0xpWUY4NHlTQU5wcE9SWVhsTlhrN19JTzhkYUNncUo3c3lUbGhRUF9kNDJEQ1k?oc=5",
+      "m": "11. 24. AM 08:00",
+      "ts": 1795507200000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "지디넷코리아",
+      "t": "AI 데이터센터 구축 문턱 낮아진다…업계 기대 속 남은 과제는",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UQXVDMG5NS0ZGenB3RG5tNnB5YkhTYXFtVmNXeTRWTDFKR18td3A1aU1wd1FqNEhTeW9fVUFuNmE0MVNodXp4bDZNSlNrTl9yVFRxV0FB?oc=5",
+      "m": "11. 20. AM 08:00",
+      "ts": 1795161600000,
+      "_policy": true,
+      "fullText": "Google News"
+    },
+    {
+      "s": "연합인포맥스",
+      "t": "KB증권 \"AI 규제, 수요 방향 못 바꾼다…中 인프라 투자가 완충판\"",
+      "d": "",
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3Y3hkdGxhd1ZqWnpQRnBVZTAwODUwUWpJWWNHREplSW0tMW9ueGZCenVJb1RTb1RvVVdyTVBWWnJ2dU9WRG9WNE1fSS01ckVDRlRYRW5vTmJWUUY1SlpENnRjQXZoMzBRd3BDOEVoOE0?oc=5",
+      "m": "11. 19. AM 08:00",
+      "ts": 1795075200000,
+      "_policy": true,
+      "fullText": "Google News"
     }
   ]
 }
